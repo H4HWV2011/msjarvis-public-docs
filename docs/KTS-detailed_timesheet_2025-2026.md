@@ -1,7 +1,7 @@
 # Kidd's Technical Services
 ## Donated Technical Contribution Record for Harmony for Hope, Inc.
 ### MountainShares / ALLIS Community Infrastructure
-#### Detailed Timesheet: March 23, 2025 – September 10, 2026
+#### Detailed Timesheet: March 23, 2025 – December 10, 2026
 
 *Prepared for:* Harmony for Hope, Inc.  
 *Contributed by:* Carrie Ann Kidd d/b/a Kidd's Technical Services  
@@ -2274,3 +2274,150 @@ September 10, 2026 — Distribution: Thurmond Historic District Economic Outlook
 - **Current MountainShares cash/revenue/receivable recognized from those hours:** $0.00.
 - Any later MountainShares recognition, issuance, conversion, accounting, or payment must follow the applicable governance terms and must not duplicate recognition of the same contributed time.
 - Any use of these hours as grant match or cost share is subject to the specific funder's rules, approved project period, valuation requirements, and acceptance of third-party in-kind professional services.
+
+
+---
+
+## Extension: September 11 – December 10, 2026
+
+**Record basis:** Founder-reported continuation of the established 16-hour daily technical-contribution schedule through December 10, 2026, inclusive, excluding December 2–4 (vacation). Daily activity allocations and clock times for this extension have not been separately supplied or independently verified; no individual task descriptions are inferred. The existing protected non-billable care treatment and no-double-counting requirements remain applicable. The original September 10 checkpoint above is preserved.
+
+### September 2026 (September 11–30)
+
+| Date | Day | Reported hours | Record basis |
+|---|---|---:|---|
+| 2026-09-11 | Friday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-09-12 | Saturday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-09-13 | Sunday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-09-14 | Monday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-09-15 | Tuesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-09-16 | Wednesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-09-17 | Thursday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-09-18 | Friday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-09-19 | Saturday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-09-20 | Sunday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-09-21 | Monday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-09-22 | Tuesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-09-23 | Wednesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-09-24 | Thursday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-09-25 | Friday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-09-26 | Saturday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-09-27 | Sunday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-09-28 | Monday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-09-29 | Tuesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-09-30 | Wednesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| **Period total** | | **320.0** | |
+
+**Period in-kind valuation:** $48,000  
+**Running total:** 8,215.0 hours / $1,232,250
+
+### October 2026 (October 1–31)
+
+| Date | Day | Reported hours | Record basis |
+|---|---|---:|---|
+| 2026-10-01 | Thursday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-02 | Friday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-03 | Saturday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-04 | Sunday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-05 | Monday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-06 | Tuesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-07 | Wednesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-08 | Thursday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-09 | Friday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-10 | Saturday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-11 | Sunday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-12 | Monday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-13 | Tuesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-14 | Wednesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-15 | Thursday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-16 | Friday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-17 | Saturday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-18 | Sunday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-19 | Monday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-20 | Tuesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-21 | Wednesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-22 | Thursday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-23 | Friday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-24 | Saturday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-25 | Sunday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-26 | Monday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-27 | Tuesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-28 | Wednesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-29 | Thursday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-30 | Friday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-10-31 | Saturday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| **Period total** | | **496.0** | |
+
+**Period in-kind valuation:** $74,400  
+**Running total:** 8,711.0 hours / $1,306,650
+
+### November 2026 (November 1–30)
+
+| Date | Day | Reported hours | Record basis |
+|---|---|---:|---|
+| 2026-11-01 | Sunday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-02 | Monday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-03 | Tuesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-04 | Wednesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-05 | Thursday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-06 | Friday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-07 | Saturday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-08 | Sunday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-09 | Monday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-10 | Tuesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-11 | Wednesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-12 | Thursday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-13 | Friday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-14 | Saturday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-15 | Sunday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-16 | Monday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-17 | Tuesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-18 | Wednesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-19 | Thursday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-20 | Friday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-21 | Saturday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-22 | Sunday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-23 | Monday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-24 | Tuesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-25 | Wednesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-26 | Thursday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-27 | Friday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-28 | Saturday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-29 | Sunday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-11-30 | Monday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| **Period total** | | **480.0** | |
+
+**Period in-kind valuation:** $72,000  
+**Running total:** 9,191.0 hours / $1,378,650
+
+### December 2026 (December 1–10)
+
+| Date | Day | Reported hours | Record basis |
+|---|---|---:|---|
+| 2026-12-01 | Tuesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-12-02 | Wednesday | 0.0 | Vacation — excluded |
+| 2026-12-03 | Thursday | 0.0 | Vacation — excluded |
+| 2026-12-04 | Friday | 0.0 | Vacation — excluded |
+| 2026-12-05 | Saturday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-12-06 | Sunday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-12-07 | Monday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-12-08 | Tuesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-12-09 | Wednesday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| 2026-12-10 | Thursday | 16.0 | Founder-reported continuation; task allocation pending corroboration |
+| **Period total** | | **112.0** | |
+
+**Period in-kind valuation:** $16,800  
+**Running total:** 9,303.0 hours / $1,395,450
+
+## Updated cumulative contribution and founder-value reconciliation — December 10, 2026
+
+| Record component | Hours | H4H in-kind value @ $150/hr |
+|---|---:|---:|
+| Recorded checkpoint through September 10 | 7,895.0 | $1,184,250 |
+| September 11–30 | 320.0 | $48,000 |
+| October 1–31 | 496.0 | $74,400 |
+| November 1–30 | 480.0 | $72,000 |
+| December 1–10 (December 2–4 excluded) | 112.0 | $16,800 |
+| **Total through December 10** | **9,303.0** | **$1,395,450** |
+
+The extension adds 88 reported working days and 1,408.0 hours, valued at $211,200 on the charitable side. The [FTIS-001 Founder's Technical Investment Statement v1.1](contract/H4H/FTIS-001%20Founder's%20Technical%20Investment%20Statement.md) establishes a $300/hour internal technical valuation, split $150/hour to H4H and $150/hour as separately tracked private founder value. Applying this draft framework to the current cumulative hours, subject to eligibility and classification review, produces $2,790,900 aggregate reference value: $1,395,450 charitable in-kind and $1,395,450 contingent private founder-capital reference. The private amount is not donated to H4H and is not a present equity instrument, cash, receivable, participant EMS, treasury reserve, or automatic payment obligation. No hours or value are counted twice; the two amounts are portions of the same underlying effort. This updated calculation does not amend FTIS-001 or independently certify its proposed rates or create an enforceable claim. No new grant-match eligibility, asset ownership, or current cash value is established by this extension.
