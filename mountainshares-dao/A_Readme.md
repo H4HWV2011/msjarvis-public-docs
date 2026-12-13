@@ -9,6 +9,12 @@ This folder contains the complete specification, governance, legal, and operatio
 
 ---
 
+## Institutional origins and acknowledgment
+
+Harmony for Hope's Community Champions program was adapted from Active Southern West Virginia's Community Captain model with reported permission to use its notebook as a template for artists and musicians, provided the adaptation did not detract from Active SWV's work. Firsthand Community Captain training and an award informed Harmony for Hope's subsequent use of charms as an alternative to certificates.
+
+Active SWV deserves recognition for this original influence. Its subsequent wellness and participation incentives and the later MountainShares economic, technological and governance development are distinct institutional efforts. See the [primary historical acknowledgment](https://github.com/H4HWV2011/harmony-in-action-/blob/main/common-ground/organizations/active-southern-west-virginia/README.md) for the firsthand account and evidence boundaries. No current partnership, endorsement, economic qualification or change to program rules is implied.
+
 ## What MountainShares Is
 
 MountainShares operates as a **community-governed economic commons** — a deliberately designed system in which:
