@@ -1,6 +1,14 @@
 
 ---
 
+## Historical acknowledgment: contribution recognition
+
+Harmony for Hope acknowledges Active Southern West Virginia's Community Captain program as an original influence on its Community Champions program. According to the co-founder's firsthand account, the Community Captain notebook was adapted with permission for arts and music programming, subject to respect for Active SWV's existing work. Community Captain training and receipt of a volunteer award subsequently inspired Harmony for Hope's use of charms as an alternative to certificates.
+
+The later MountainShares digital contribution recognition, ranks, badges and proposed economic mechanisms are distinct developments. Active SWV's subsequent incentive programs are likewise its own work. See the [primary institutional acknowledgment](https://github.com/H4HWV2011/harmony-in-action-/blob/main/common-ground/organizations/active-southern-west-virginia/README.md) for the historical account, evidence limitations and boundaries. This attribution does not change the contribution rules or imply a current partnership or endorsement.
+
+---
+
 ## Appendix B: Definitions
 
 - **EMS Hour:** One verified hour of qualifying community work, logged in the recognition ledger with UEI, geo, org, and timestamp. Permanent, non-transferable, non-spendable as recognition units. Securities-law treatment under review by securities counsel; this document makes no representation as to whether EMS is or is not a security.
