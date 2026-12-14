@@ -16,7 +16,7 @@
 **Date:** December 13, 2026
 **Status:** DAO Governance Document — Structural Rewrite (securities framing + money-services relocation + connectivity allocation)
 **Scope:** West Virginia Statewide (Phase 3); Reserved for activation upon Phase 2 graduation
-**Related documents:** Phase 0 Specification, Phase 1 Specification, Phase 2 Specification, Program Rules, Program Rules – Parameter Tables, DAO Governance Charter, KPI Specification v3.0, Participation Map, FA-001 Fee Amendment, EMS Securities Treatment — Counsel Prep, Money-Services Entity Relocation Map
+**Related documents:** Phase 0 Specification, Phase 1 Specification, Phase 2 Specification, [Phase 4 DUNA Transition Specification](MountainShares%20Phase%204%20-%20DUNA%20Transition%20Specification.md), Program Rules, Program Rules – Parameter Tables, DAO Governance Charter, KPI Specification v3.0, Participation Map, FA-001 Fee Amendment, EMS Securities Treatment — Counsel Prep, Money-Services Entity Relocation Map
 
  > **Entity Status Notice:** June 2026 records describe KTS as an individual trade name. The December public portfolio identifies separate KTS corporate records. Current formation, assignment and executed license status require documentary confirmation; no entity formation or transfer of rights is presumed.
 
@@ -67,7 +67,7 @@ Phase 3 requires a demonstrated, mature statewide Commons economy before its com
 - A living, verified data layer with ≥ 5,000 place records at ≥ 65% recency
 - A statewide network of free public internet nodes (Wi-Fi and LoRa community mesh) deployed across activated counties and funded by fee-allocation Buckets 4 and 5
 - A DAO with ≥ 40% quorum governance participation and a demonstrated multi-year track record
-- All required WV and federal money-services registrations and licenses (held by the DUNA) confirmed current and in good standing; H4H nonprofit standing current
+- All required WV and federal money-services authorizations and registrations of the actual operator confirmed current and in good standing; H4H nonprofit standing current. Phase 4 formation and transfer remain separate gates under the [Phase 4 DUNA Transition Specification](MountainShares%20Phase%204%20-%20DUNA%20Transition%20Specification.md)
 - A treasury that has grown above and beyond the 300% band through sustained fee revenue, merchant transaction volume, and community participation
 - EMS buying-power expansion conditionally active at Phase 2 rate (1 EMS = $10) with reversion mechanics documented and audited
 
@@ -355,7 +355,7 @@ Final calculations run 72 hours before distribution fires. If final calculations
 
 ### 6.4 Allocation Form
 
-Distributions are issued in one of three forms, elected by the participant. USD and M$ distributions are executed through the DUNA's licensed money-services rails:
+Subject to legal qualification of the community-benefit design, distributions may be issued in one of three forms elected by the participant. USD and M$ distributions require the actual operator's authorized money-services arrangements. DUNA status alone does not authorize member distributions; see the [Phase 4 DUNA Transition Specification](MountainShares%20Phase%204%20-%20DUNA%20Transition%20Specification.md):
 
 - **M$ balance credit (elective):** Requires informed election, separate principal backing and added prospective reserve coverage. No automatic monetary credit.
 - **USD cash-out (optional):** Available for UEIs who choose to convert their distribution to USD within 90 days of distribution, executed through the DUNA's licensed money-services rails, subject to applicable fees and Benefits-Sensitive Account protections. Unclaimed elections remain pending under approved lawful disposition rules; no automatic M$ credit.
