@@ -29,7 +29,7 @@ That is what this project is building.
 This project is not just software. It is three systems working together:
 
 ### 1. Ms. Allis — The AI Steward
-An artificial learning & location based AI assistant designed to make hidden patterns of power, ownership, and resource flow visible to the community that lives with them. It reasons from 5.4 million georeferenced beliefs about West Virginia — parcels, buildings, roads, census blocks, infrastructure, and public data — not from generic global training data. Every answer is tied to a real place. Every constraint is published. Every step is traceable.
+An Administrative Learning and Location Intelligence System designed to make hidden patterns of power, ownership, and resource flow visible to the community that lives with them. It reasons from 5.4 million georeferenced beliefs about West Virginia — parcels, buildings, roads, census blocks, infrastructure, and public data — not from generic global training data. Every answer is tied to a real place. Every constraint is published. Every step is traceable.
 
 ### 2. MountainShares DAO — The Economic Instrument
 A closed-loop community economy governed by a democratic DAO structure, designed to keep value circulating within Fayette County rather than extracting outward to absentee owners. MountainShares tokens represent community contributions — labor, knowledge, care, participation — and are redeemable within the local economy. The system is explicitly designed to be safe for participants on public benefits (SNAP, SSI, Medicaid).
