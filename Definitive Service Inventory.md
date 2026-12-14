@@ -1,4 +1,4 @@
-# Ms. Jarvis — Definitive Service Inventory
+# ALLIS — Definitive Service Inventory
 **Audit Date**: March 18, 2026 (updated from March 2–3, 2026)
 **Platform**: Lenovo Legion 5 16IRX9 (Intel i9, NVIDIA RTX 4050, 29 GB RAM)
 **Audit method**: `docker ps`, health endpoint probes, `docker inspect`, host PostgreSQL queries
