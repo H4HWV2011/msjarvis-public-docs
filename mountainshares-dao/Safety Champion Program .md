@@ -170,7 +170,7 @@ Champion work EMS recognition follows all governing EMS rules without exception.
 - Aggregated institutional EMS (Safety Champion Organization UEI) is subject to institutional-scale caps defined in the Safety Champion Agreement — it does not accumulate unbounded
 - Benefits-Sensitive Account rules apply to Champion participants who carry BSA flags — Champion status does not exempt a participant from BSA protections
 
-Champion EMS recognition is not income and not wages. It is recognition of verified community contribution to the commons, documented in the EMS ledger, visible on the participant's dashboard, and governed by all Program Rules. Any benefits or tax consequences of EMS recognition are under benefits-counsel review; no MountainShares-specific PLR has been obtained.
+Champion EMS records verified contributions; income, wage and employment classification depends on applicable law and the facts of participation. It is recognition of verified community contribution to the commons, documented in the EMS ledger, visible on the participant's dashboard, and governed by all Program Rules. Any benefits or tax consequences of EMS recognition are under benefits-counsel review; no MountainShares-specific PLR has been obtained.
 
 ---
 
@@ -206,7 +206,7 @@ Any material change to Champion recognition rates, reporting SLAs, scope of acce
 - **Safety Champion:** An individual serving in a formal role at a Safety Champion Organization who participates as a Community Champion and provides deeper technical, legal, or research-level safety review.
 - **Safety Champion Organization:** A WV-grounded institution that signs a Safety Champion Agreement and authorizes its staff, students, or affiliates to serve as Safety Champions.
 - **Safety Champion Agreement:** The governing document for institutional participation in the program. Defines scope, access, EMS aggregation terms, conflict-of-interest disclosure, and reporting obligations.
-- **EMS (Earned MountainShares):** Recognition credits for verified community contribution. Community EMS holders receive no equity, ownership, or profit-participation rights in H4H or KTS. Securities-law treatment of EMS is under review by securities counsel; this document makes no representation as to whether EMS is or is not a security. Subject to all Program Rules and phase conditions. Not wages, not income.
+- **EMS (Earned MountainShares):** Recognition credits for verified community contribution. Community EMS holders receive no equity, ownership, or profit-participation rights in H4H or KTS. Securities-law treatment of EMS is under review by securities counsel; this document makes no representation as to whether EMS is or is not a security. Subject to all Program Rules and phase conditions. Wage, income and benefits classification remains subject to applicable law and individual review.
 - **Resident Red Team:** The Community Champion role, framed as a structured adversarial review function — participants are specifically looking for what is wrong, missing, or harmful, not just confirming that things are working.
 - **Steward Team:** The H4H-designated operational team responsible for Champion report triage, response, and escalation.
 - **Non-Retaliation Guarantee:** H4H Board policy protecting Champions from adverse program consequences for submitting safety reports. Not subject to DAO override.
