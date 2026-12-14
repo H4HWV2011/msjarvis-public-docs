@@ -7,7 +7,7 @@
 
 ## 43.1 Purpose of Role-Gated Access
 
-This chapter describes how Ms. Jarvis governs who can see and do what inside its knowledge system.
+This chapter describes how ALLIS governs who can see and do what inside its knowledge system.
 
 The architecture has two distinct access-control domains:
 
@@ -557,7 +557,7 @@ To use or reason about role-gated access:
 
 ## 43.15 Closing
 
-Role-gated knowledge access is the backbone of Ms. Jarvis’s privacy and governance story. By defining what `postgres`, `runtime_governance_role`, and `public_instrument_role` can and cannot do, the system keeps sensitive state behind appropriate database gates and exposes only governed, admissible evidence to public tools.
+Role-gated knowledge access is the backbone of ALLIS’s privacy and governance story. By defining what `postgres`, `runtime_governance_role`, and `public_instrument_role` can and cannot do, the system keeps sensitive state behind appropriate database gates and exposes only governed, admissible evidence to public tools.
 
 Ordinary application access should be governed through RBAC, ABAC, tenant scoping, and assignment-based relationships. Those controls make it possible for participants, mentors, support workers, auditors, organization administrators, and platform administrators to perform legitimate work without broad or cross-tenant access.
 
