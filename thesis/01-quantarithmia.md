@@ -85,7 +85,7 @@ just stated as a value.
 | P1 | Every where is entangled | GBIM + Hilbert-state/Phi model economic, digital, and spatial realities as intertwined |
 | P3 | Power has a geometry | Maximopolies and megaopolies are represented in GBIM entities keyed to WV blockgroup GEOIDs |
 | P5 | Design is a geographic act | GBIM corpus, H_geo bridge, PIA-governed people-space, and per-user subspaces are explicit spatial justice design choices |
-| P12 | Intelligence with a ZIP code | Ms. Jarvis is ZIP- and county-grounded through GBIM and H_geo, not a floating placeless model |
+| P12 | Intelligence with a ZIP code | ALLIS is ZIP- and county-grounded through GBIM and H_geo, not a floating placeless model |
 | P16 | Power accountable to place | Every public claim carries `spatial_unit_id`, `spatial_unit_kind`, `valid_time_start`, and `under_whose_authority` or it is not emitted |
 
 ---
@@ -158,7 +158,7 @@ In the July 2026 stack these are not just words. They appear as:
 - GBIM entities and beliefs about land, corporations, and infrastructures
   (Chapter 2), tied to specific WV counties and block groups via
   `spatial_unit_id` and `spatial_unit_kind`
-- H_geo tensor bridge (Chapters 45 and 46), which lets Ms. Jarvis express
+- H_geo tensor bridge (Chapters 45 and 46), which lets ALLIS express
   what/where interactions in a shared Hilbert-geo frame
 - Commons vs. private splits (Chapters 48, 50, 51), which distinguish between
   local per-user experience and aggregated community signals
@@ -291,9 +291,9 @@ as an intention and spatial grounding as enforcement.
 
 ---
 
-## 1.9 Quantarithmia's Role in Ms. Jarvis and MountainShares
+## 1.9 Quantarithmia's Role in ALLIS and MountainShares
 
-**For Ms. Jarvis (the steward system):**
+**For ALLIS (the steward system):**
 
 - Provides the justice and reciprocity criteria that shape GBIM design,
   PIA review, per-user memory boundaries, and commons aggregation rules
@@ -311,7 +311,7 @@ as an intention and spatial grounding as enforcement.
   justice stance, not just a privacy detail
 
 This chapter does not claim that Quantarithmia is completely implemented. It
-claims that key parts of the Ms. Jarvis and MountainShares stack have been closed
+claims that key parts of the ALLIS and MountainShares stack have been closed
 as working mechanisms, and that those mechanisms were designed under
 Quantarithmia's theoretical guidance.
 
@@ -321,7 +321,7 @@ Quantarithmia's theoretical guidance.
 
 To respect the gate, the following must be stated explicitly:
 
-- Ms. Jarvis is not universally intelligent, sentient, or an AGI
+- ALLIS is not universally intelligent, sentient, or an AGI
 - The theory is not proven in a mathematical or metaphysical sense
 - No institution, court, or clinic has endorsed these mechanisms
 - No human or community can safely outsource all judgment to the system
@@ -379,7 +379,7 @@ Under the July 2026 gate, Chapter 1 no longer claims that the experiment is
 fully complete or universally proven.
 
 It claims that Quantarithmia is a place-rooted theory of power and reciprocity,
-and that Ms. Jarvis and MountainShares now contain a set of closed, governed
+and that ALLIS and MountainShares now contain a set of closed, governed
 mechanisms — GBIM, Hilbert/Phi, BBB/PQ, H_geo, Hilbert People Space, temporal
 and commons layers, per-user direct sums, and recurrent validation loops — that
 begin to make that theory operational in West Virginia.
