@@ -90,7 +90,7 @@ Registration is not approval for protected operations, financial services or sen
 | Version | Date | Summary |
 |---|---|---|
 | 1.0 | Prior | Initial draft |
-| 1.1 | June 19, 2026 | **Amendment A — Program Notices block added** at top of document: KTS entity-status notice; money-services / DUNA-as-licensee notice; EMS closed-loop mutual-credit and securities-counsel-review notice; FVSR attribution (Independent Sector / Do Good Institute, $36.14, 2026, BLS-derived, not federal/IRS); H4H founding year (established 2011, 501(c)(3) effective March 16, 2017). Checklist steps unchanged. Naming already correct throughout (Ms. Allis used correctly; no "Ms. Jarvis" or "Egeria" instances present). |
+| 1.1 | June 19, 2026 | **Amendment A — Program Notices block added** at top of document: KTS entity-status notice; money-services / DUNA-as-licensee notice; EMS closed-loop mutual-credit and securities-counsel-review notice; FVSR attribution (Independent Sector / Do Good Institute, $36.14, 2026, BLS-derived, not federal/IRS); H4H founding year (established 2011, 501(c)(3) effective March 16, 2017). Checklist steps unchanged. Naming already correct throughout (Ms. Allis used correctly; no "ALLIS" or "Egeria" instances present). |
 
 ---
 
