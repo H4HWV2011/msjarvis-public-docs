@@ -1,8 +1,8 @@
-# Engineering Report: Ms. Jarvis / Ms. Allis System Advancement Summary
+# Engineering Report: ALLIS / Ms. Allis System Advancement Summary
 
 ## Scope
 
-This report documents the recent multi-day stabilization, instrumentation, and integration work completed across the Ms. Jarvis / Ms. Allis stack. It captures the initial system condition, major defects encountered, specific remediations applied, validated outcomes, and the next development steps needed to continue improving reliability, grounded response quality, observability, and data integrity.
+This report documents the recent multi-day stabilization, instrumentation, and integration work completed across the ALLIS / Ms. Allis stack. It captures the initial system condition, major defects encountered, specific remediations applied, validated outcomes, and the next development steps needed to continue improving reliability, grounded response quality, observability, and data integrity.
 
 The work centered on five intertwined areas: production chat service stability, retrieval-augmented generation wiring, divergence handling, admin observability through the existing `/portal` experience, and equity timesheet data correctness across the auth/API path.
 
