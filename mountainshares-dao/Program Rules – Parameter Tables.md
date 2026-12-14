@@ -1,6 +1,6 @@
 # Program Rules – Parameter Tables
 
-> **Institutional review — December 13, 2026:** Proposed amendments for board, counsel, financial and technical review. No adoption, license, operational activation or contractual amendment is represented. Phase 0 development proceeds within available resources and lawful limits; financial permissions remain separately gated. Historical changelog entries are retained.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding. Later financial functions require applicable qualification, legal authority and operational clearance.
 
 > **Disciplinary Context: Appalachian Economic Commons**
 > This document instantiates Polymathmatic Geography principles P1, P9, P16, and related axioms for the Appalachian economic commons:
@@ -11,13 +11,13 @@
 > - **Bounty and corrective programs:** Promo-pool parameters and governance thresholds encode how targeted bonuses or "bounty-like" incentives can be safely activated or throttled in response to reserve bands and community decisions.
 
 **Version:** 3.2
-**Date:** June 19, 2026
+**Date:** December 13, 2026
 **Status:** DAO Governance Document — Structural Rewrite (securities framing + money-services relocation + connectivity allocation)
 **Scope:** West Virginia Statewide (Phase 1 baseline; Phase 2 and Phase 3 parameters included)
 **Related documents:** Phase 1 Specification, Phase 2 Specification, Phase 3 Specification, Program Rules, DAO Governance Charter, KPI Specification v3.0, EMS Securities Treatment — Counsel Prep, Money-Services Entity Relocation Map
 
 > **DRAFT – LIVE PARAMETERS SUBJECT TO CHANGE**
-> This document presents the current operational parameters for MountainShares across all active phases (West Virginia pilot). It is incorporated by reference into `Program Rules.md` and each Phase Specification. In case of conflict, the applicable Phase Specification and Terms and Conditions control.
+> This document presents the revised design parameters for the West Virginia pilot. It is incorporated by reference into `Program Rules.md` and each Phase Specification. In case of conflict, the applicable Phase Specification and Terms and Conditions control.
 
  > **Entity Status Notice:** June 2026 records describe KTS as an individual trade name. The December public portfolio identifies separate KTS corporate records. Current formation, assignment and executed license status require documentary confirmation; no entity formation or transfer of rights is presumed.
 
@@ -63,7 +63,7 @@ This document operates within the three-box entity structure governing MountainS
 | **Phase 2** | 0.50 M$ / EMS hour | 2.00 M$ / EMS hour | Operational Reserve Ratio ≥ 3.0 for 30+ consecutive days |
 | **Phase 3** | 1.00 M$ / EMS hour | 3.00 M$ / EMS hour | Operational Reserve Ratio ≥ 5.0 for 30+ consecutive days; Treasury Reserve Solvency Ratio ≥ 500% |
 
-Ms. Allis recalculates the reserve ratio daily and applies the appropriate band at the next epoch. The ceiling rate in each phase is unlocked only via DAO vote at the applicable reserve threshold — it is not automatic.
+Ms. Allis recalculates the reserve ratio daily and applies the appropriate band at the next epoch. Legacy internal rate bands require reconciliation with the phase-gated conversion schedule before implementation; they do not authorize monetary conversion in Phase 0/1 or substitute Phase 2/3 valuation.
 
 ### 1.2 Per-User Convertible Caps (Spendable M$ per Month)
 
@@ -100,7 +100,7 @@ Issuance is separate: maximum 12 verified physical and 8 verified digital hours 
 
 ### 2.1 Reserve Metrics
 
-**Proposed prospective reserve test:** `E_p = r_p × (outstanding ordinary EMS + outstanding founder EMS) + outstanding PMS principal`; `F_2 = 3 × E_2` at $10/EMS; `F_3 = 5 × E_3` at the Phase 3 activation-date FVSR. Eligible liquid treasury excludes separately protected PMS backing, held bond security and loan principal; maintain 100% PMS principal backing separately. Treasury solvency is eligible treasury divided by the applicable dollar exposure, not a sum of hours and dollars. Operating liquidity and statutory permissible-investment tests remain separate; legal definitions and zero-exposure handling require approval.
+**Prospective reserve test:** `E_p = r_p × (outstanding ordinary EMS + outstanding founder EMS) + outstanding PMS principal`; `F_2 = 3 × E_2` at $10/EMS; `F_3 = 5 × E_3` at the Phase 3 activation-date FVSR. Eligible liquid treasury excludes separately protected PMS backing, held bond security and loan principal; maintain 100% PMS principal backing separately. Treasury solvency is eligible treasury divided by the applicable dollar exposure, not a sum of hours and dollars. Operating liquidity and statutory permissible-investment tests remain separate; legal definitions and zero-exposure handling require approval.
 
 **Operational Reserve Ratio** governs day-to-day continuity of service, per-user caps, and phase commerce feature unlocks:
 
@@ -173,7 +173,7 @@ Both metrics are calculated daily by Ms. Allis, published on the dashboard with 
 
 ### 4.1 Standard Fees
 
-| Fee Type | Proposed Rate | Applies To |
+| Fee Type | Rate | Applies To |
 |---|---|---|
 | PMS load | 2.55% (2.00% standard + 0.55% direct reserve) | Authorized paid loads |
 | Online purchase | 2.55% (2.00% standard + 0.55% direct reserve) | Authorized online sales, Phase 0 limited tests and Phase 1+ |
@@ -292,7 +292,7 @@ BSA is voluntary and private; no safe-harbor benefit claim. Permanent recognitio
 
 ## 9. Phase Graduation Criteria (Summary)
 
-Proposed controlling references: Phase 1 §10.2 for Phase 2 entry; Phase 2 §11 for Phase 3 entry. Resolve the legacy 20% EMS opt-in criterion expressly; no forced conversion. Preserve all stricter operating, legal, county, security and voting requirements until approved.
+Controlling phase references: Phase 1 §10.2 for Phase 2 entry; Phase 2 §11 for Phase 3 entry. Resolve the legacy 20% EMS opt-in criterion expressly; no forced conversion. Preserve all stricter operating, legal, county, security and voting requirements until approved.
 
 > Full binding criteria are defined in each Phase Specification. This table is a navigation aid only.
 
@@ -322,7 +322,7 @@ Proposed controlling references: Phase 1 §10.2 for Phase 2 entry; Phase 2 §11 
 - **Compliance Draw:** Governed, transparent, bounded draw for documented and verified compliance costs; Stream N (H4H nonprofit) or Stream M (DUNA money-services); governed by Section 7A of each Phase Specification.
 - **Deferral Queue:** Ms. Allis-managed queue of approved but reserve-floor-constrained Compliance Draws that fire automatically when the treasury can accommodate them without breaching the applicable floor.
 - **Benefits-Sensitive Account (BSA):** A participant account flagged for enhanced protections due to the participant's receipt of means-tested benefits. PMS cash-out disabled by default; conversion timing participant-controlled; Phase 3 adds advance notice and EMS Recognition Bonus election option.
-- **EMS Recognition Bonus:** An optional Phase 3 distribution form in which a participant elects to convert their dividend into permanent EMS recognition hours rather than M$ or USD. Irrevocable once elected for a given distribution event; income/asset treatment under benefits-counsel review; no MountainShares-specific PLR obtained.
+- **EMS Recognition Bonus:** A voluntary permanent nonfinancial PNG/GIF badge and service-history entry, separate from outstanding convertible EMS, with no redemption right. Election in lieu of monetary benefits requires informed consent and lawful treatment; no automatic surrender or guaranteed benefit exclusion.
 - **Hard Trigger:** A system rule enforced automatically by Ms. Allis and the Phase Management Controller that cannot be overridden by any DAO vote at any threshold. Hard triggers protect the structural integrity of the commons.
 - **Stage 3 Full Commerce:** Amazon-style full-commerce feature set of The Commons platform, unlocked when Operational Reserve Ratio ≥ 3.0 for 30+ consecutive days. Locks automatically if ratio drops below 2.0 for 7 consecutive days.
 - **WV Money Transmitter License (MTL) / FinCEN MSB Registration:** The state license and federal registration for money transmission; held by the MountainShares DAO / DUNA, not H4H.

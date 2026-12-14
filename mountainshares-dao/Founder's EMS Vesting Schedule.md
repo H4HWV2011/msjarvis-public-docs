@@ -1,12 +1,12 @@
 # Founder Pre-Launch EMS Recognition and Governance Schedule
 
-> **Institutional review — December 13, 2026:** Proposed amendments for board, counsel, financial and technical review. No adoption, license, operational activation or contractual amendment is represented. Phase 0 development proceeds within available resources and lawful limits; financial permissions remain separately gated. Historical changelog entries are retained.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding. Later financial functions require applicable qualification, legal authority and operational clearance.
 
 ## Kidd's Technical Services, LLC / Carrie Ann Kidd
 ### MountainShares DAO — Harmony for Hope, Inc.
 
 **Version:** 1.1
-**Date:** April 18, 2026
+**Date:** December 13, 2026
 **Amended:** June 19, 2026
 **Status:** Draft — For Board and DAO Governance Review Prior to Phase 0 Activation
 **Related Documents:** Founder's Technical Investment Statement (FTIS-001), MountainShares DAO Governance Charter, Program Rules – Parameter Tables, MountainShares Phase 1 Economic Safety Specification, MountainShares Phase 3 Surplus Distribution Specification, Risks and Limits, Conflict-of-Interest and Recusal Policy (COI-001)
@@ -67,7 +67,7 @@ Founder governance weight is understood as **stewardship** of the commons, not o
 
 ## 2. EMS Conversion and Phase Gates (Founder Account)
 
-This section governs the proposed protective release schedule for verified founder EMS only, not private KTS capital.
+This section governs the protective release schedule for verified founder EMS only, not private KTS capital.
 
 ### 2.1 Phase 0 and Phase 1
 
@@ -116,7 +116,7 @@ This schedule governs **only** EMS treatment inside the MountainShares program a
 The founder participates in the MountainShares program under benefits-sensitive circumstances. This section describes design intent only and is not legal, tax, or benefits advice.
 
 - EMS is designed as a closed-loop community mutual-credit system with explicit benefits-safety protections, applied equally to founder and non-founder accounts. Its securities-law treatment is under review by securities counsel; this document makes no representation as to whether it is or is not a security.
-- The founder's EMS is subject to ordinary safety and BSA protections plus the proposed founder lock and release restrictions; final cap interaction requires approval.
+- The founder's EMS is subject to ordinary safety and BSA protections plus the founder lock and release restrictions; final cap interaction requires approval.
 - Any separate income, distributions, or equity returns outside EMS (for example, from KTS or other sources) are governed by separate instruments and applicable benefits rules, not by EMS or this schedule.
 
 Participants, including the founder, are encouraged to seek professional benefits and legal counsel before making decisions involving conversions or other financial steps.

@@ -1,8 +1,8 @@
 # MountainShares Phase 1: Economic Safety Specification
 
-> **Institutional review — December 13, 2026:** Proposed amendments for board, counsel, financial and technical review. No adoption, license, operational activation or contractual amendment is represented. Phase 0 development proceeds within available resources and lawful limits; financial permissions remain separately gated. Historical changelog entries are retained.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding. Later financial functions require applicable qualification, legal authority and operational clearance.
 
-> **Economic cross-reference:** Proposed fee incidence and six-account net-receipt allocation in [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §4. Existing legacy fee, connectivity allocation and base-rate examples remain historical until reconciled; do not implement them as parallel tariffs. Existing restricted-fund obligations remain protected.
+> **Economic parameters:** See [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4 for the revised fee, allocation and reserve rules. Historical examples are not operative parameters.
 
 > **Disciplinary Context: Appalachian Economic Commons**
 > This document instantiates Polymathmatic Geography principles P1, P9, P16, and related axioms for the Appalachian economic commons:
@@ -13,7 +13,7 @@
 > - **Bounty and corrective programs:** Promo-pool rules (Section 5) and example governance scenarios (Appendix B) show how targeted bonuses and parameter changes can be treated as bounded "bounties" aligned with safety math rather than unconstrained giveaways.
 
 **Version:** 3.2
-**Date:** June 19, 2026
+**Date:** December 13, 2026
 **Status:** DAO Governance Document — Structural Rewrite (securities framing + money-services relocation + connectivity allocation)
 **Scope:** West Virginia Pilot (Phase 1)
 **Related documents:** Phase 0 Specification, Program Rules, Program Rules – Parameter Tables, DAO Governance Charter, MountainShares Gamification: The Contribution Game, KPI Specification v3.0, FA-001 Fee Amendment, EMS Securities Treatment — Counsel Prep, Money-Services Entity Relocation Map
@@ -117,24 +117,23 @@ MountainShares operates two parallel systems through a unified interface:
 
 **Time credit earning:**
 - User performs 8 hours of verified caregiving → 8 EMS time credits logged to recognition ledger
-- These are reciprocal community service hours, not income
+- These are intended as reciprocal community service hours; tax and benefit treatment requires review
 - Time credits remain vaulted until Phase 2+ reserve threshold is met and user opts in
 
 **Prepaid account loading:**
 - User deposits $100 USD via Stripe Payment Gateway
-- Treasury receives ~98 USDC (net of Stripe processing fees)
-- User receives 100 PMS prepaid stored value (minted 1:1)
+- Illustration: $100 PMS principal plus $2.55 load fee; processor charges depend on funding rail.
+- The full $100 principal must be separately backed before 100 PMS is issued. Payment costs are funded independently of customer principal; no under-backed issuance.
 
 **Prepaid spending in The Commons:**
-- User spends 50 PMS at Nicholas Pharmacy
-- Pharmacy receives 50 PMS in their prepaid account
+- User makes an authorized online purchase of 50 PMS from an approved seller.
+- Seller settlement and fee incidence follow approved terms; merchant-held recirculation is not assumed.
 - Proposed online transaction fee (2.55%) on 50 PMS: 1.275 PMS equivalent before rounding; 0.275 direct reserve, 1.00 standard before costs.
 - Net shared receipts allocated per proposed Parameter Tables §4.3; reserve assessment separate.
 
 **Future Phase 2 cash-out illustration (not a Phase 1 permission):**
 - User requests $25 cash-out
-- 25 PMS deducted from prepaid balance; $1.25 withdrawal fee deducted
-- Treasury pays $23.75 USDC to user's linked bank account
+- Example only: if the $1.25 fee is charged separately, debit 26.25 PMS for a $25 payment; if deducted from a $25 request, disclose net $23.75 instead. Preserve principal reconciliation and lawful disclosures.
 - Phase Management Controller's WITHDRAWALPROCESSORROLE processes the transaction under the DUNA's licensed money-services rails
 - 500 PMS daily withdrawal limit enforced
 
@@ -147,7 +146,7 @@ MountainShares operates two parallel systems through a unified interface:
 | **Tier 1** | General Commons participants | 500 PMS/month | Standard cap for most users |
 | **Tier 2** | Verified community roles (caregivers, mutual aid workers, nonprofit staff with org co-sign + geo validation) | 1,000 PMS/month | Higher cap for high-need community roles |
 
-These caps apply to **loading PMS via USD deposits**, not to earning EMS time credits. Users can log unlimited EMS hours; time credits are vaulted and do not count against prepaid caps.
+These caps apply to PMS loading, not EMS issuance. New EMS issuance is limited to 12 physical and 8 digital verified hours daily, 20 combined; lifetime history is preserved and EMS remains vaulted.
 
 All current caps are maintained in the Program Rules – Parameter Tables.
 
@@ -165,7 +164,7 @@ Participants receiving means-tested public benefits (SNAP, Medicaid, SSI, WV WOR
 - Throttled prepaid loading if balance approaches cap
 - No forced disclosure of benefit status
 - Ms. Allis proactive plain-language notice when approaching thresholds
-- Time credits remain vaulted by default — logging unlimited EMS does not create spendable balance
+- Time credits remain vaulted by default — logging qualifying EMS within daily issuance limits does not create spendable balance
 
 **Legal Review Before Launch:**
 - Time bank classification under qualified legal counsel review.
@@ -178,7 +177,7 @@ Participants receiving means-tested public benefits (SNAP, Medicaid, SSI, WV WOR
 
 ### 4.1 Reserve Ratio and Treasury Management
 
-**Proposed prospective reserve test:** `E_p = r_p × (outstanding ordinary EMS + outstanding founder EMS) + outstanding PMS principal`; `F_2 = 3 × E_2` at $10/EMS; `F_3 = 5 × E_3` at the Phase 3 activation-date FVSR. Eligible liquid treasury excludes separately protected PMS backing, held bond security and loan principal; maintain 100% PMS principal backing separately. Treasury solvency is eligible treasury divided by the applicable dollar exposure, not a sum of hours and dollars. Operating liquidity and statutory permissible-investment tests remain separate; legal definitions and zero-exposure handling require approval.
+**Prospective reserve test:** `E_p = r_p × (outstanding ordinary EMS + outstanding founder EMS) + outstanding PMS principal`; `F_2 = 3 × E_2` at $10/EMS; `F_3 = 5 × E_3` at the Phase 3 activation-date FVSR. Eligible liquid treasury excludes separately protected PMS backing, held bond security and loan principal; maintain 100% PMS principal backing separately. Treasury solvency is eligible treasury divided by the applicable dollar exposure, not a sum of hours and dollars. Operating liquidity and statutory permissible-investment tests remain separate; legal definitions and zero-exposure handling require approval.
 
 Proposed shared income and fee incidence: [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §4. No POS or routine ATM in Phase 1; preserve statutory refunds.
 
@@ -210,16 +209,11 @@ This ratio governs whether buying-power expansion is permitted to activate at al
 **How the Treasury Builds:**
 
 1. **Purchase/load flows:** Users pay fiat → Stripe processes → USDC deposited to treasury → PMS minted to user (1:1)
-2. **Fee revenue:** All transaction fees route per Parameter Tables Section 4.3:
-   - 30% → H4H Operations
-   - 30% → Treasury Reserve
-   - 15% → Platform Development
-   - 15% → Community Connectivity – Operations
-   - 10% → Community Connectivity – Infrastructure
-   - +0.55% supplemental treasury reserve on gross transaction volume
+2. **Fee revenue:** Fee incidence and allocation follow [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §4. Standard fees net of applicable external costs are shared across the six accounts; 0.55% of load/online principal and $1.25 per authorized ATM withdrawal are separate direct reserve receipts. Existing public-good connectivity obligations and restricted funds remain protected; reassignment of prior dedicated funds requires an approved budget.
+
 3. **Phase 1 PMS-only online spending:** Seller settlement, refunds and approved costs affect liquidity; merchant recirculation is not assumed or guaranteed. No routine ATM withdrawals.
 4. **Future Phase 2 ATM processing:** $1.25 proposed direct reserve receipt; limits, rights and provider authority require approval.
-5. **Additional revenue:** CLIO NFT heritage revenue (50% creator / 30% platform / 20% treasury), DAO-approved grants, business verification flows
+5. **Additional revenue:** potential rights-cleared digital heritage receipts, subject to separate creator/institution agreements; no royalty entitlement or NFT authorization established, DAO-approved grants, business verification flows
 
 **What does NOT count as treasury backing:**
 - EMS time credits (vaulted recognition, not circulating supply)
@@ -234,11 +228,11 @@ The Phase Management Controller enforces operational economic phases driven by t
 |---|---|---|---|---|---|
 | **< 0.75** | Emergency Floor | Vaulted | **Restricted** — daily caps reduced to 20–40 PMS/user | **Paused** | Frozen |
 | **0.75 – 0.99** | Phase 1 (Conservative) | Vaulted | Normal — monthly loading caps enforced | Disabled until Phase 2 | Paused |
-| **1.0 – 1.24** | Phase 1 (Healthy) | Vaulted | Increased caps possible via DAO vote (max 750/1,500 PMS) | Active | Enabled |
-| **≥ 1.25 sustained** | Phase 2 transition candidate | Per Treasury Reserve Solvency Ratio — see Section 4.1 | Full circulation | Active | Enabled |
-| **≥ 1.50 sustained** | Phase 3 transition candidate | Per Treasury Reserve Solvency Ratio — see Section 4.1 | Full circulation | Active | Enabled |
+| **1.0 – 1.24** | Phase 1 (Healthy) | Vaulted | Increased caps possible via DAO vote (max 750/1,500 PMS) | Disabled until Phase 2 | Enabled |
+| **≥ 1.25 sustained** | Phase 2 transition candidate | Per Treasury Reserve Solvency Ratio — see Section 4.1 | Full circulation | Disabled until full Phase 2 qualification | Enabled |
+| **≥ 1.50 sustained** | Phase 3 transition candidate | Per Treasury Reserve Solvency Ratio — see Section 4.1 | Full circulation | Disabled until full Phase 2 qualification | Enabled |
 
-> **Critical Distinction:** Reaching an operational reserve ratio of 1.25 or 1.50 does **not** itself activate EMS buying-power expansion. Activation requires the Treasury Reserve Solvency Ratio (Reserve ÷ Total EMS + M$) to meet the 300% or 500% threshold respectively, with all formation fees paid. The two metrics are separate and both must be satisfied.
+> **Critical Distinction:** Reaching an operational reserve ratio of 1.25 or 1.50 does **not** itself activate EMS buying-power expansion. Activation requires the Treasury Reserve Solvency Ratio (eligible reserve ÷ prospective dollar exposure) to meet the 300% or 500% threshold respectively, with all formation fees paid. The two metrics are separate and both must be satisfied.
 
 **Automatic Trigger Logic:**
 - Operational reserve ratio calculated as `Treasury USDC / Outstanding Spendable PMS`
@@ -474,7 +468,7 @@ Every UEI can see (updated daily):
 
 **Network:**
 - **Operational Reserve Ratio** (Treasury USDC / Outstanding Spendable PMS) — with 7/30/90-day trend
-- **Treasury Reserve Solvency Ratio** (Reserve ÷ Total EMS + M$) — primary top-of-dashboard metric; green/amber/red bands
+- **Treasury Reserve Solvency Ratio** (eligible reserve ÷ prospective dollar exposure) — primary top-of-dashboard metric; green/amber/red bands
 - EMS buying-power expansion status: Inactive / Conditionally Active / Reversion Active
 - Phase 2 gate progress: % of way to 300% Treasury Reserve Solvency threshold
 - Free public internet node status: nodes deployed, nodes online, uptime
@@ -559,11 +553,11 @@ For a complete map of who participates and what they receive, see the Participat
 
 | Role | Economic Safety Relevance |
 |---|---|
-| **Commons User** | Subject to prepaid loading caps (Tier 1: 500 PMS/mo, Tier 2: 1,000 PMS/mo); earns unlimited EMS time credits at stable baseline value; Benefits-Sensitive Account protections available |
+| **Commons User** | Subject to prepaid loading caps (Tier 1: 500 PMS/mo, Tier 2: 1,000 PMS/mo); earns verified EMS within daily issuance limits at baseline recognition value; Benefits-Sensitive Account protections available |
 | **Phase 0 Participant** | Founding EMS time credits and badges carry forward at stable baseline value; Groundbreaker rank permanent |
 | **Community Champion** | Primary ground-truthing, data stewardship, and connectivity node stewardship force in Phase 1; earns EMS time credits for current phase focus; role evolves through governance |
 | **Safety Champion** | Ongoing post-Phase 0 safety review; monitors Phase Management Controller enforcement and both reserve metrics |
-| **Merchant** | Pays 1.80% transaction fee; 30% routes to Treasury Reserve; receives PMS in prepaid account |
+| **Merchant** | Authorized online seller only; 2.55% online rate, net receipts per Parameter Tables §4; no Phase 1 POS |
 | **Ms. Allis** | Enforces all hard triggers; monitors both reserve metrics; surfaces conversion gate status; publishes phase unlock countdown |
 | **Phase Management Controller** | Smart contract enforcing phase-based rules; processes ATM withdrawals under the DUNA's licensed rails; applies automatic phase transitions; enforces conversion gate conditions |
 | **Stripe Payment Gateway** | Fiat-to-crypto onramp; processes USD deposits → USDC to treasury → PMS minted 1:1 |

@@ -1,8 +1,8 @@
 # MountainShares Phase 2: Regional Growth Specification
 
-> **Institutional review — December 13, 2026:** Proposed amendments for board, counsel, financial and technical review. No adoption, license, operational activation or contractual amendment is represented. Phase 0 development proceeds within available resources and lawful limits; financial permissions remain separately gated. Historical changelog entries are retained.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding. Later financial functions require applicable qualification, legal authority and operational clearance.
 
-> **Economic cross-reference:** Proposed fee incidence and six-account net-receipt allocation in [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §4. Existing legacy fee, connectivity allocation and base-rate examples remain historical until reconciled; do not implement them as parallel tariffs. Existing restricted-fund obligations remain protected.
+> **Economic parameters:** See [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4 for the revised fee, allocation and reserve rules. Historical examples are not operative parameters.
 
 > **Disciplinary Context: Appalachian Economic Commons**
 > This document instantiates Polymathmatic Geography principles P1, P9, P16, and related axioms for the Appalachian economic commons:
@@ -13,7 +13,7 @@
 > - **Bounty and corrective programs:** Regional promo-pool rules (Section 5) and example governance scenarios (Appendix B) show how expansion bonuses and parameter changes remain bounded by safety math rather than becoming unconstrained growth incentives.
 
 **Version:** 3.2
-**Date:** June 19, 2026
+**Date:** December 13, 2026
 **Status:** DAO Governance Document — Structural Rewrite (securities framing + money-services relocation + connectivity allocation)
 **Scope:** West Virginia Statewide Expansion (Phase 2)
 **Related documents:** Phase 0 Specification, Phase 1 Specification, Phase 3 Specification, Program Rules, Program Rules – Parameter Tables, DAO Governance Charter, KPI Specification v3.0, FA-001 Fee Amendment, EMS Securities Treatment — Counsel Prep, Money-Services Entity Relocation Map
@@ -80,7 +80,7 @@ Phase 2 is defined by two governing thresholds operating simultaneously.
 
 ### 2.1 Dual Reserve Metric Framework
 
-**Proposed prospective reserve test:** `E_p = r_p × (outstanding ordinary EMS + outstanding founder EMS) + outstanding PMS principal`; `F_2 = 3 × E_2` at $10/EMS; `F_3 = 5 × E_3` at the Phase 3 activation-date FVSR. Eligible liquid treasury excludes separately protected PMS backing, held bond security and loan principal; maintain 100% PMS principal backing separately. Treasury solvency is eligible treasury divided by the applicable dollar exposure, not a sum of hours and dollars. Operating liquidity and statutory permissible-investment tests remain separate; legal definitions and zero-exposure handling require approval.
+**Prospective reserve test:** `E_p = r_p × (outstanding ordinary EMS + outstanding founder EMS) + outstanding PMS principal`; `F_2 = 3 × E_2` at $10/EMS; `F_3 = 5 × E_3` at the Phase 3 activation-date FVSR. Eligible liquid treasury excludes separately protected PMS backing, held bond security and loan principal; maintain 100% PMS principal backing separately. Treasury solvency is eligible treasury divided by the applicable dollar exposure, not a sum of hours and dollars. Operating liquidity and statutory permissible-investment tests remain separate; legal definitions and zero-exposure handling require approval.
 
 **Operational Reserve Ratio** governs day-to-day continuity of service, per-user caps, and Phase 2 commerce feature unlock:
 
@@ -198,27 +198,16 @@ Treasury Reserve Solvency Ratio = eligible liquid Treasury Reserve / prospective
 
 **Backing Assets Include:**
 - USD load fees (users converting USD → M$)
-- Merchant transaction fees (1.80% of eligible M$ transactions)
+- Net eligible online purchase and POS receipts at 2.55% and 1.85% respectively, per Parameter Tables §4
 - Internal transfer fees (0.25%)
 - ATM/refund fees ($1.25 flat per cash-out transaction)
-- CLIO NFT revenue
+- potential rights-cleared digital heritage receipts, subject to separate creator/institution agreements; no royalty entitlement or NFT authorization established
 - DAO-approved grants or donations
 - Regional activation revenue and Stage 3 commerce transaction fees
 
 **Excludes:** EMS recognition hours (vaulted, not circulating supply), future promises, unfunded projections, speculative asset valuations.
 
-> **Fee Revenue Allocation:** All collected fees are allocated per Program Rules – Parameter Tables Section 4.3:
->
-> | Bucket | Allocation | Purpose |
-> |---|---|---|
-> | 1 | 30% | Harmony for Hope, Inc. (H4H Operations) |
-> | 2 | 30% | Treasury Reserve |
-> | 3 | 15% | Platform Development |
-> | 4 | 15% | Community Connectivity – Operations (free public internet nodes: staffing, maintenance, monitoring, service costs) |
-> | 5 | 10% | Community Connectivity – Infrastructure (free public internet node buildout: hardware, installation, expansion) |
-> | — | +0.55% | Supplemental Treasury Reserve (on gross transaction volume) |
->
-> A combined 25% of fee revenue is dedicated to MountainShares free public internet nodes (Wi-Fi and LoRa community mesh), built and operated as a public good — never metered or paywalled. See Program Rules – Parameter Tables §4.3.
+> **Fee Revenue Allocation:** Fee incidence and allocation follow [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §4. Standard fees net of applicable external costs are shared across the six accounts; 0.55% of load/online principal and $1.25 per authorized ATM withdrawal are separate direct reserve receipts. Existing public-good connectivity obligations and restricted funds remain protected; reassignment of prior dedicated funds requires an approved budget.
 
 ### 4.2 Treasury Reserve Draw Authority
 
@@ -306,14 +295,14 @@ The commons must maintain two distinct kinds of legal standing. They are funded,
 
 The DUNA is the licensee/registrant of record for:
 
-- WV Money Transmitter License (application, renewal, the $300,000 surety bond, the $50,000 minimum net-worth maintenance)
+- WV Money Transmitter License (application, renewal, the applicable electronic-transmission surety bond under WV Code §32A-2-10, the statutory tangible-net-worth maintenance under WV Code §32A-2-8)
 - FinCEN Money Services Business registration (Form 107) and BSA/AML program (written program, compliance officer, training, independent review, SAR/CTR filing)
 - Money-services legal counsel and any state-mandated examination fees
 - Costs arising from WV SB887/HB5179 or successor legislation
 
 **Named control persons / BSA-AML compliance officer:** the DUNA designates the responsible individual(s) required for licensure and FinCEN registration. These individuals are personally accountable to regulators for the AML program.
 
-**Capitalization gate:** the DUNA is capitalized from the Treasury Reserve sufficient to meet the $300,000 surety bond and $50,000 net-worth requirement. **Phase 2 fiat cash-out does not activate until the DUNA holds the required license(s) and the capitalization is in place** — in addition to the existing "all formation costs paid before Phase 2 activation" gate.
+**Capitalization gate:** the DUNA is capitalized from the Treasury Reserve sufficient to meet the applicable electronic-transmission surety bond under WV Code §32A-2-10 and applicable statutory tangible-net-worth requirement under WV Code §32A-2-8. **Phase 2 fiat cash-out does not activate until the DUNA holds the required license(s) and the capitalization is in place** — in addition to the existing "all formation costs paid before Phase 2 activation" gate.
 
 ### 7A.3 Money-Services Compliance Draw (Treasury Reserve → DUNA)
 
@@ -421,7 +410,7 @@ All Phase 1 dashboard features carry forward. Phase 2 adds:
 
 ## 11. Phase 2 → Phase 3 Graduation Criteria
 
-This is the proposed controlling Phase 3 entry reference. Preserve the existing full set of requirements; resolve Phase 1 §10.3's additional 20% voluntary opt-in requirement before adoption. No model result substitutes for these criteria.
+This is the controlling Phase 3 entry reference. Preserve the existing full set of requirements; resolve Phase 1 §10.3's additional 20% voluntary opt-in requirement before adoption. No model result substitutes for these criteria.
 
 **Transition to Phase 3 only when ALL of the following hold for 90+ consecutive days:**
 
@@ -516,7 +505,7 @@ All Phase 1 definitions carry forward. Phase 2 adds or amends:
 - **Stage 3 Full Commerce:** Amazon-style full-commerce feature set of The Commons platform, unlocked when operational reserve ratio ≥ 3.0 for 30+ consecutive days.
 - **Compliance Draw:** Governed, transparent, bounded draw from the Treasury Reserve for documented and verified compliance costs; Stream N (H4H nonprofit) or Stream M (DUNA money-services); governed by Section 7A.
 - **Deferral Queue:** Ms. Allis-managed queue of approved but reserve-floor-constrained draws that fire automatically when the treasury can accommodate them without breaching the applicable floor.
-- **WV Money Transmitter License (MTL):** State license required by the West Virginia Division of Financial Institutions; initial application fee $1,000; $300,000 surety bond; $50,000 minimum net worth; $250 annual renewal. **Held by the MountainShares DAO / DUNA, not H4H.**
+- **WV Money Transmitter License (MTL):** State license required by the West Virginia Division of Financial Institutions; initial application fee $1,000; applicable electronic-transmission surety bond under WV Code §32A-2-10; $50,000 minimum net worth; $250 annual renewal. **Held by the MountainShares DAO / DUNA, not H4H.**
 - **FinCEN MSB Registration:** Federal Money Services Business registration via Form 107 through BSA E-Filing; no federal fee. **Held by the MountainShares DAO / DUNA, not H4H.**
 
 ---

@@ -1,12 +1,12 @@
 # MountainShares DAO Governance Charter
 
-> **Institutional review — December 13, 2026:** Proposed amendments for board, counsel, financial and technical review. No adoption, license, operational activation or contractual amendment is represented. Phase 0 development proceeds within available resources and lawful limits; financial permissions remain separately gated. Historical changelog entries are retained.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding. Later financial functions require applicable qualification, legal authority and operational clearance.
 
 ## Harmony for Hope, Inc.  
 ### MountainShares Commons / DUNA Governance Framework
 
 **Version:** 1.1  
-**Date:** June 19, 2026  
+**Date:** December 13, 2026
 **Status:** Draft — For Board and Community Governance Review Prior to Phase 0 Activation  
 **Related Documents:** Terms and Conditions, Program Rules – Parameter Tables, MountainShares Phase 1: Economic Safety Specification, MountainShares Phase 2: Regional Growth Specification, MountainShares Phase 3: Surplus Distribution Specification, Risks and Limits, Architecture and Licensing, Founder Capital Instrument Agreement
 

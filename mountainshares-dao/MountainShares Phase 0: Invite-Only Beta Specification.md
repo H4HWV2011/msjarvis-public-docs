@@ -1,8 +1,8 @@
 # MountainShares Phase 0: Invite-Only Beta Specification
 
-> **Institutional review — December 13, 2026:** Proposed amendments for board, counsel, financial and technical review. No adoption, license, operational activation or contractual amendment is represented. Phase 0 development proceeds within available resources and lawful limits; financial permissions remain separately gated. Historical changelog entries are retained.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding. Later financial functions require applicable qualification, legal authority and operational clearance.
 
-**Proposed prospective reserve test:** `E_p = r_p × (outstanding ordinary EMS + outstanding founder EMS) + outstanding PMS principal`; `F_2 = 3 × E_2` at $10/EMS; `F_3 = 5 × E_3` at the Phase 3 activation-date FVSR. Eligible liquid treasury excludes separately protected PMS backing, held bond security and loan principal; maintain 100% PMS principal backing separately. Treasury solvency is eligible treasury divided by the applicable dollar exposure, not a sum of hours and dollars. Operating liquidity and statutory permissible-investment tests remain separate; legal definitions and zero-exposure handling require approval.
+**Prospective reserve test:** `E_p = r_p × (outstanding ordinary EMS + outstanding founder EMS) + outstanding PMS principal`; `F_2 = 3 × E_2` at $10/EMS; `F_3 = 5 × E_3` at the Phase 3 activation-date FVSR. Eligible liquid treasury excludes separately protected PMS backing, held bond security and loan principal; maintain 100% PMS principal backing separately. Treasury solvency is eligible treasury divided by the applicable dollar exposure, not a sum of hours and dollars. Operating liquidity and statutory permissible-investment tests remain separate; legal definitions and zero-exposure handling require approval.
 
 > **Disciplinary Context: Appalachian Economic Commons**
 > This document instantiates Polymathmatic Geography principles P1, P9, P16, and related axioms for the Appalachian economic commons:
@@ -13,7 +13,7 @@
 > - **Bounty and corrective programs:** Red-team and security testing in Phase 0 is the first structured bounty program — logged, rewarded with EMS, and used to harden the system before public launch.
 
 **Version:** 2.1
-**Date:** June 19, 2026
+**Date:** December 13, 2026
 **Status:** DAO Governance Document — Structural Rewrite
 **Scope:** West Virginia Pilot — Invite-Only Beta
 **Incorporated by reference into:** MountainShares DAO Governance Charter (Section 7.2), MountainShares Phase 1 Economic Safety Specification, MountainShares Program Rules
@@ -95,7 +95,7 @@ Phase 0 operates under the most conservative economic parameters in the Mountain
 
 ### 3.1 Recognition Ledger — Active
 
-All qualifying Phase 0 activity is logged in the **unlimited recognition ledger** with full UEI, geo, org, and timestamp metadata. These hours are permanent and carry forward into Phase 1 and beyond. They represent baseline mutual-credit units only.
+All qualifying Phase 0 activity is logged in the **unlimited recognition ledger** with full UEI, geo, org, and timestamp metadata. Verified lifetime history is permanent; new EMS issuance is subject to daily limits and carries forward under applicable rules. They represent baseline mutual-credit units only.
 
 ### 3.2 EMS Value and Appreciation Status
 
@@ -212,7 +212,7 @@ Phase 0 ends and Phase 1 public launch may begin **only when ALL of the followin
 | **Minimum Phase 0 cohort** | At least 10 Community Champions with logged EMS hours and verified findings on record |
 | **KTS entity status documented** | KTS formation status confirmed in writing (formed or not-yet-formed) and reflected accurately in all live documents |
 | **Treasury Reserve-funded costs confirmed** | All Treasury Reserve-funded formation and procurement costs itemized and confirmed paid before any Phase 2 appreciation gate can be evaluated |
-| **Treasury baseline published** | Documented starting treasury balance, total EMS + M$ outstanding, and Treasury Reserve solvency ratio published before first public user is onboarded |
+| **Treasury baseline published** | Documented starting treasury balance, ordinary and founder EMS, PMS principal and prospective dollar exposure, and Treasury Reserve solvency ratio published before first public user is onboarded |
 | **Conflict-of-interest documentation on file** | Recusal documentation complete for all related-party approvals |
 
 ---
