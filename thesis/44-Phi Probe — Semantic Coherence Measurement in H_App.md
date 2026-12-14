@@ -8,7 +8,7 @@
 
 ## What This Chapter Is About
 
-This chapter explains how Ms. Jarvis measures **semantic coherence** — the degree to which its governed data is ready to back public claims — using a single, concrete number called the **Phi probe fraction**.
+This chapter explains how ALLIS measures **semantic coherence** — the degree to which its governed data is ready to back public claims — using a single, concrete number called the **Phi probe fraction**.
 
 For rural developers in West Virginia and across Appalachia, abstract ideas like "semantic coherence" can feel distant from practical work. This chapter translates the concept into a ratio you can query, monitor, and act on. By the end, you will understand what Phi measures, how it is computed from real database rows, why the baseline number is 39.3%, and how to use it as a health gauge as your system grows.
 
@@ -110,7 +110,7 @@ For rural developers, the spatial conditions matter especially. A record without
 
 ## 44.5 How Phi Connects to the Overflow Proof
 
-The overflow proof — which demonstrates that Ms. Jarvis can route cognition safely out of its internal state into person-space — depends on the governed corpus being coherent enough to support safe overflow events.
+The overflow proof — which demonstrates that ALLIS can route cognition safely out of its internal state into person-space — depends on the governed corpus being coherent enough to support safe overflow events.
 
 **The chain works as follows:**
 
@@ -298,7 +298,7 @@ These numbers reflect a live inspection of the production governed corpus, not a
 
 The Phi probe gives H_App a way to talk about the health of its governed corpus with numbers instead of metaphors. A corpus that is 39.3% admissible is a corpus that is alive, curated, and accountable — with the majority of its records still in motion and a significant, verified subset ready to back public claims today.
 
-For rural developers in Appalachia and beyond, that means the data beneath Ms. Jarvis is not a pile of records. It is a governed body whose coherence can be measured, tracked, and improved. That is the difference between a system that stores data and a system that earns the right to speak.
+For rural developers in Appalachia and beyond, that means the data beneath ALLIS is not a pile of records. It is a governed body whose coherence can be measured, tracked, and improved. That is the difference between a system that stores data and a system that earns the right to speak.
 
 ---
 
