@@ -29,7 +29,7 @@ It does **not** claim large-scale deployment, a rich external civic corpus, full
 
 For rural operators, this chapter answers:
 
-> “When Ms. Jarvis writes anything about people into long-term memory, what rules does she follow, and how do we know she is not quietly building a surveillance file?”
+> “When ALLIS writes anything about people into long-term memory, what rules does she follow, and how do we know she is not quietly building a surveillance file?”
 
 This chapter explains, step by step:
 
@@ -368,7 +368,7 @@ For readers and rural operators, that means you can trust the shape and tested b
 Putting the implementation-aligned behavior together, the people-space path looks like this:
 
 1. **A session produces a person-linked candidate.**  
-   Ms. Jarvis identifies something that might be useful to remember about a person.
+   ALLIS identifies something that might be useful to remember about a person.
 
 2. **The ordinary promotion logic runs.**  
    It checks identity, session identity, application role, tenant and assignment scope where applicable, governance rules, consent, and retention settings.
