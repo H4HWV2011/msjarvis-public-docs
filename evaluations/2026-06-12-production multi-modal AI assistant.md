@@ -1,5 +1,5 @@
 # Engineering Session Documentation Report
-## Ms. Jarvis / Ms. Allis / Egeria System — June 11–12, 2026
+## ALLIS / Ms. Allis / Egeria System — June 11–12, 2026
 ### Prepared for Internal Technical Records — cakidd / MountainShares Infrastructure
 
 ---
@@ -14,13 +14,13 @@ The work documented herein spans two layers of the system: (1) the infrastructur
 
 ## II. System Architecture Overview
 
-To understand why the failures described in this session occurred, it is necessary to first describe what the Ms. Jarvis / Ms. Allis system is and how it is organized.
+To understand why the failures described in this session occurred, it is necessary to first describe what the ALLIS / Ms. Allis system is and how it is organized.
 
 ### II.A. What the System Is
 
 The system is a production multi-modal AI assistant deployed under the persona name **Ms. Egeria Allis**, presented to users through the web application at `egeria.mountainshares.us`. The system is purpose-built to serve the **MountainShares community ecosystem** in Fayette County and surrounding areas of West Virginia — a region characterized by Appalachian cultural heritage, post-coal economic transition, and active civic data infrastructure projects. The system's design philosophy centers on *data sovereignty*, meaning that the AI's knowledge base is grounded in locally-held, community-specific data rather than generic internet knowledge.
 
-The persona Ms. Egeria Allis is the user-facing identity of a much deeper technical architecture. The underlying system is called **Ms. Jarvis** internally, a reference inherited from the project's early design phase. The public-facing product at `egeria.mountainshares.us` presents the same AI under the name Egeria Allis, who is described as a community intelligence assistant rooted in Appalachian traditions.
+The persona Ms. Egeria Allis is the user-facing identity of a much deeper technical architecture. The underlying system is called **ALLIS** internally, a reference inherited from the project's early design phase. The public-facing product at `egeria.mountainshares.us` presents the same AI under the name Egeria Allis, who is described as a community intelligence assistant rooted in Appalachian traditions.
 
 ### II.B. Container Architecture
 
