@@ -75,7 +75,7 @@ For regions like Appalachia, this geometry means:
 - Everyday movement by car, card, and phone leaves a trail that is far easier for distant agencies to follow than for neighbors or councils to interpret, entrenching an asymmetry of visibility.
 - Resistance and self‑definition must push against an already built cartography of suspicion and optimization.
 
-Quantarithmia reads this assemblage as a social‑monitoring geometry in the making: a top‑down project to see and score a nation from above, using leaked identifiers, integrated dashboards, and privatized camera nets. The Appalachian stack responds by designing instruments—Ms. Jarvis, MountainShares, The Commons—that keep mapping accountable to people on the ground, preserve red lines against total legibility, and route identity through private, locally governed anchors rather than global credit or surveillance infrastructures.
+Quantarithmia reads this assemblage as a social‑monitoring geometry in the making: a top‑down project to see and score a nation from above, using leaked identifiers, integrated dashboards, and privatized camera nets. The Appalachian stack responds by designing instruments—ALLIS, MountainShares, The Commons—that keep mapping accountable to people on the ground, preserve red lines against total legibility, and route identity through private, locally governed anchors rather than global credit or surveillance infrastructures.
 
 ## 10.4 BRICS and Multipolar Corridors: Redrawing Planetary Power
 
@@ -156,7 +156,7 @@ In the spatial model, such a DAO:
 - Creates new edges between participants (mutual credit, shared risk, co‑governance) that did not exist under purely external systems.
 - Serves as a buffer and transformer between global currents (dollars, BRICS settlement tokens, federal programs) and local uses (care, food, housing, culture).
 
-Similarly, a regional commons platform (The Commons) or a place‑bound AI steward (Ms. Jarvis) function as:
+Similarly, a regional commons platform (The Commons) or a place‑bound AI steward (ALLIS) function as:
 
 - **Visibility instruments:** making flows and decisions legible to residents, rather than only to distant analysts.
 - **Control surfaces:** giving local actors some say over routing, access, and priorities—what gets funded, what gets mapped, what remains sacred and unmapped.
