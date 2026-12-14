@@ -16,7 +16,7 @@ This overview maps the main participation roles in The Commons and MountainShare
 
 ## 1. Commons User
 
-MountainShares is the intended member institution; MountainShares Commons is its participant-facing application. Phase 0 commissioning and authorized online-only tests; Phase 1 online commerce; Phase 2 in-person POS and routine ATM only after separate clearance; Phase 3 conditional EMS conversion and community benefit; Phase 4 intended independent governance handover. Application access is not financial-service authorization. External buyers may purchase online when enabled; EMS earning remains WV-only until approved state onboarding.
+MountainShares is the intended member institution; MountainShares Commons is its participant-facing application. Phase 0 commissioning and authorized online-only tests; Phase 1 online commerce; Phase 2 conditional participant-elected ordinary EMS conversion at $10 per eligible hour after qualification, with in-person POS and routine ATM only after separate clearance; Phase 3 conditional conversion at FVSR and community benefit; Phase 4 intended independent governance handover. Application access is not financial-service authorization. External buyers may purchase online when enabled; EMS earning remains WV-only until approved state onboarding.
 
 BSA is voluntary and private. No guarantee of tax exclusion or benefit eligibility. Preserve service history and participant choice; monetary conversion and award elections require informed consent and authorization. Nonfinancial recognition creates no new convertible EMS. No automatic surrender, forced conversion or monetary award. Lawful reporting and limited legally required disclosure remain applicable.
 
@@ -35,7 +35,7 @@ BSA is voluntary and private. No guarantee of tax exclusion or benefit eligibili
   - participate in quests, events, and local projects;
   - interact with community members, merchants, and organizations.
 - Earn **Earned MountainShares (EMS)** hours through defined Program activities, quests, and value interactions, logged permanently in the recognition ledger. EMS is a closed-loop community mutual-credit recognition; it confers no equity, ownership, or profit-participation rights.
-- Build rank (Newcomer → Bronze → Silver → Gold → Champion) through accumulated EMS hours — earning governance standing and role eligibility over time.
+- Build rank (Newcomer → Bronze → Silver → Gold → Champion) through verified contribution history — earning governance eligibility and role standing over time, not additional votes. Each eligible natural person has one governance vote; Jubilee participation weight is separate.
 - Participate in governance features (for example, voting or feedback mechanisms) once Bronze rank is reached (10 EMS hours + 30 days account age).
 
 ### What They Get
