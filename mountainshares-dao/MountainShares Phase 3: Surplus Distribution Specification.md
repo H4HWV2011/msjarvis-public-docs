@@ -54,11 +54,11 @@ No Phase 3 mechanism may create a path by which founder value is realized throug
 
 ---
 
-## 1. Foundation: What Phase 2 Built
+## 1. Foundation: Required Phase 2 Evidence
 
-Phase 3 does not start from zero. It activates a community dividend engine on top of a mature, statewide, fully operational commons economy.
+Phase 3 requires a demonstrated, mature statewide Commons economy before its community benefit distribution mechanism may activate. The following are prospective entry conditions and required evidence, not claims that Phase 2 has already operated or graduated.
 
-**What Phase 2 produced:**
+**What Phase 2 must demonstrate before graduation:**
 - A statewide reserve-backed M$ economy operating at ≥ 3.0 operational reserve ratio (300% band) for 90+ consecutive days
 - Treasury Reserve Solvency Ratio ≥ 500% of prospective dollar exposure (Parameter Tables §2.1) for 2+ consecutive quarters — the Phase 3 activation gate
 - ≥ 10,000 active UEIs across ≥ 10 active West Virginia counties
@@ -133,7 +133,7 @@ All Phase 1 and Phase 2 hard trigger rules remain in force. They do not soften i
 
 ### 3.1 EMS Buying-Power Expansion (Phase 3, Conditionally Active)
 
-Phase 3 buying-power expansion is conditionally active at the Independent Sector / Do Good Institute Value of Volunteer Time (BLS-derived, not a federal or IRS rate) in effect on the Phase 3 activation date (1 EMS = that rate; 2026: $36.14), subject to the reversion cascade in Section 2.2. Conversion is user-initiated, optional, and incremental. The treasury pays USDC only for EMS that participants actively choose to convert; vaulted EMS remains off-balance-sheet recognition until conversion.
+Phase 3 buying-power expansion is conditionally active at the Independent Sector / Do Good Institute Value of Volunteer Time (BLS-derived, not a federal or IRS rate) in effect on the Phase 3 activation date (1 EMS = that rate; 2026: $36.14), subject to the reversion cascade in Section 2.2. Conversion is user-initiated, optional, and incremental. The treasury funds only authorized, participant-elected conversions. Vaulted ordinary and founder EMS must remain included in prospective dollar exposure under Parameter Tables §2.1, irrespective of whether conversion is presently permitted. Financial-statement recognition and classification require independent accounting review; permanent nonfinancial recognition creates no convertible EMS obligation.
 
 ### 3.2 Global Base Rate at Phase 3 Scale
 
