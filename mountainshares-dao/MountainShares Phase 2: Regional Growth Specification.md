@@ -133,17 +133,17 @@ EMS buying-power expansion is conditionally active in Phase 2 at a 10× rate (1 
 
 All EMS not yet converted continues to vault. If Phase 3 conditions are met (500% Treasury Reserve Solvency), vaulted EMS may be converted at the Independent Sector / Do Good Institute Value of Volunteer Time (BLS-derived, not a federal or IRS rate) in effect on the Phase 3 activation date.
 
-### 3.2 Global Base Rate at Phase 2 Scale
+### 3.2 Historical Global Base Rate Bands at Phase 2 Scale
 
 - **Floor:** 0.5 M$ per EMS hour (Phase 2 minimum; lower rates belong to Phase 1 recovery scenarios only)
 - **Ceiling:** 2.0 M$ per EMS hour (unlocked only at ≥ 300% operational reserve ratio, via DAO vote)
 - **Range:** 0.5 – 2.0 M$ per EMS hour, governed by the Phase 2 Safety Threshold Table in Section 3.4
 
-All current rates and caps are maintained in the Program Rules – Parameter Tables.
+The preceding bands are retained for historical traceability, not independent redemption authority. Section 3.1 governs the $10 conditional rate; §1.2 of Program Rules – Parameter Tables governs cap reconciliation before monetary activation.
 
 ### 3.3 Per-User Convertible Caps (Monthly, Phase 2)
 
-| User Tier | Definition | Monthly Cap (M$) | Weekly Cap | Daily Cap |
+| User Tier | Definition | Historical Monthly Cap (M$) | Legacy Weekly Hour Guidance | Legacy Daily Hour Guidance |
 |---|---|---|---|---|
 | **Tier 1** | General Commons participants | 80 M$ | 20 hrs | 3–4 hrs |
 | **Tier 2** | Verified EMS, caregiving, high-need community roles (geo+UEI validated) | 160 M$ | 40 hrs | 8 hrs |
@@ -368,7 +368,7 @@ Before a new county activates, Ms. Allis verifies:
 - Ms. Allis runs county-level data confidence scoring in addition to network-wide scoring.
 - Regional Champions (Tier 3) are the primary ground-truthing force in newly activated counties.
 - County activation is gated on data quality, not only on financial metrics.
-- As each county activates, MountainShares deploys **free public internet nodes** (Wi-Fi and LoRa community mesh) at trailheads, civic sites, libraries, and community anchors — funded by fee-allocation Buckets 4 (operations) and 5 (buildout) per Section 4.1 — and kept open to the public as a public good. Connectivity node buildout follows the same reserve-floor discipline as all other treasury-funded activity.
+- As each county activates, MountainShares deploys **free public internet nodes** (Wi-Fi and LoRa community mesh) at trailheads, civic sites, libraries, and community anchors — funded under existing restricted commitments and the approved connectivity transition budget required by Parameter Tables §4.3 — and kept open to the public as a public good. Connectivity node buildout follows the same reserve-floor discipline as all other treasury-funded activity.
 
 ---
 
@@ -499,7 +499,7 @@ All Phase 1 definitions carry forward. Phase 2 adds or amends:
 - **Treasury Reserve Solvency Ratio (Phase 3 Gate):** ≥ 500%. Reversion trigger: < 500% (reverts to Phase 2 parameters); < 300% (reverts to Phase 1 parameters).
 - **EMS Buying-Power Expansion (Phase 2, Conditionally Active):** 1 EMS = $10 USD equivalent; user-initiated, optional, incremental. Active only while Treasury Reserve Solvency Ratio ≥ 300%. Not vested — subject to reversion. Securities treatment under counsel review.
 - **FVSR (Volunteer Time Value Rate):** The Independent Sector / Do Good Institute Value of Volunteer Time — a BLS-derived rate published annually by Independent Sector and the Do Good Institute. Not a federal or IRS rate. The Phase 3 EMS buying-power rate is the FVSR in effect on the date the DAO formally activates Phase 3 — not the rate at document publication. The current rate (2026) is $36.14. If Phase 3 activates in a later year, the applicable rate is that year's published Independent Sector value.
-- **Community Connectivity Nodes:** MountainShares free public internet nodes (Wi-Fi and LoRa community mesh) deployed at trailheads, civic sites, libraries, and community anchors across West Virginia. Funded by fee-allocation Bucket 4 (operations) and Bucket 5 (buildout); kept open to the public as a public good, never metered or paywalled.
+- **Community Connectivity Nodes:** MountainShares free public internet nodes (Wi-Fi and LoRa community mesh) deployed at trailheads, civic sites, libraries, and community anchors across West Virginia. Historical dedicated Bucket 4/5 funding and restricted commitments are preserved pending approved funding reconciliation under Parameter Tables §4.3; public nodes remain free, never metered or paywalled.
 - **Tier 3:** Regional Champion tier; requires multi-county geo-verified presence and DAO confirmation; highest earning tier in Phase 2; suspends automatically if operational reserve ratio < 1.5.
 - **County Activation:** Formal process by which a new county joins the MountainShares network, gated on data stewardship, merchant presence, regulatory compliance standing, connectivity node deployment, and DAO vote.
 - **Stage 3 Full Commerce:** Amazon-style full-commerce feature set of The Commons platform, unlocked when operational reserve ratio ≥ 3.0 for 30+ consecutive days.
