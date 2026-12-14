@@ -135,17 +135,17 @@ All Phase 1 and Phase 2 hard trigger rules remain in force. They do not soften i
 
 Phase 3 buying-power expansion is conditionally active at the Independent Sector / Do Good Institute Value of Volunteer Time (BLS-derived, not a federal or IRS rate) in effect on the Phase 3 activation date (1 EMS = that rate; 2026: $36.14), subject to the reversion cascade in Section 2.2. Conversion is user-initiated, optional, and incremental. The treasury funds only authorized, participant-elected conversions. Vaulted ordinary and founder EMS must remain included in prospective dollar exposure under Parameter Tables §2.1, irrespective of whether conversion is presently permitted. Financial-statement recognition and classification require independent accounting review; permanent nonfinancial recognition creates no convertible EMS obligation.
 
-### 3.2 Global Base Rate at Phase 3 Scale
+### 3.2 Historical Global Base Rate Bands at Phase 3 Scale
 
 - **Floor:** 1.0 M$ per EMS hour (Phase 3 minimum; below this belongs to recovery scenarios)
 - **Ceiling:** 3.0 M$ per EMS hour (unlocked only at ≥ 500% Treasury Reserve Solvency Ratio and ≥ 5.0 operational reserve ratio, via DAO vote, when surplus pool is healthy)
 - **Range:** 1.0 – 3.0 M$ per EMS hour, governed by the Phase 3 Safety Threshold Table in Section 3.4
 
-All current rates and caps are maintained in the Program Rules – Parameter Tables.
+The preceding bands are retained for historical traceability, not independent redemption authority. Section 3.1 governs the conditional activation-date FVSR; §1.2 of Program Rules – Parameter Tables governs cap reconciliation, including founder release, before monetary activation.
 
 ### 3.3 Per-User Convertible Caps (Monthly, Phase 3)
 
-| User Tier | Definition | Monthly Cap (M$) | Weekly Cap | Daily Cap |
+| User Tier | Definition | Historical Monthly Cap (M$) | Legacy Weekly Hour Guidance | Legacy Daily Hour Guidance |
 |---|---|---|---|---|
 | **Tier 1** | General Commons participants | 120 M$ | 30 hrs | 6 hrs |
 | **Tier 2** | Verified EMS, caregiving, high-need community roles (geo+UEI validated) | 240 M$ | 60 hrs | 12 hrs |
@@ -638,7 +638,7 @@ All Phase 1 and Phase 2 definitions carry forward. Phase 3 adds or amends:
 - **Founding Deep:** The highest participation tier — 61–84 verified active months (≥ 5 years); receives 2.0× activity multiplier
 - **EMS Recognition Bonus:** A voluntary permanent nonfinancial PNG/GIF badge and service-history entry, separate from outstanding convertible EMS, with no redemption right. Election in lieu of monetary benefits requires informed consent and lawful treatment; no automatic surrender or guaranteed benefit exclusion.
 - **Dividend Farming:** Fraudulent activity designed to artificially inflate Participation Weight; treated as a serious violation with permanent PW forfeiture
-- **Community Connectivity Nodes:** MountainShares free public internet nodes (Wi-Fi and LoRa community mesh) deployed at trailheads, civic sites, libraries, and community anchors across West Virginia. Funded by fee-allocation Bucket 4 (operations) and Bucket 5 (buildout) from the standard fee split — not from the surplus pool; kept open to the public as a public good, never metered or paywalled
+- **Community Connectivity Nodes:** MountainShares free public internet nodes (Wi-Fi and LoRa community mesh) deployed at trailheads, civic sites, libraries, and community anchors across West Virginia. Historical dedicated Bucket 4/5 funding and restricted commitments are preserved pending approved funding reconciliation under Parameter Tables §4.3; public nodes remain free, never metered or paywalled. Existing commitments must be funded and accounted for before calculating distributable surplus
 - **Regulatory Compliance Clearance Report:** Ms. Allis's mandatory pre-distribution verification that all compliance obligations are current — the DUNA's money-services licensure (WV MTL / FinCEN MSB) and H4H's nonprofit standing — all queued draws are accounted for in the surplus calculation, and no active regulatory matters could affect the distribution; a required condition precedent to distribution under Section 5.3
 - **Compliance Draw:** Governed, transparent, bounded draw from the Treasury Reserve for documented and verified compliance costs; Stream N (H4H nonprofit) or Stream M (DUNA money-services); governed by Section 7A
 - **Deferral Queue:** The Ms. Allis-managed queue of approved but reserve-floor-constrained Compliance Draws; draws fire automatically when the treasury can accommodate them without breaching the 5.0 floor; deferred draws are subtracted from the surplus pool before dividend calculation
