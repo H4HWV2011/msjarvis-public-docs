@@ -1,8 +1,8 @@
 # MountainShares Program Rules
 
-> **Institutional review — December 13, 2026:** Proposed amendments for board, counsel, financial and technical review. No adoption, license, operational activation or contractual amendment is represented. Phase 0 development proceeds within available resources and lawful limits; financial permissions remain separately gated. Historical changelog entries are retained.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding. Later financial functions require applicable qualification, legal authority and operational clearance.
 
-**Proposed prospective reserve test:** `E_p = r_p × (outstanding ordinary EMS + outstanding founder EMS) + outstanding PMS principal`; `F_2 = 3 × E_2` at $10/EMS; `F_3 = 5 × E_3` at the Phase 3 activation-date FVSR. Eligible liquid treasury excludes separately protected PMS backing, held bond security and loan principal; maintain 100% PMS principal backing separately. Treasury solvency is eligible treasury divided by the applicable dollar exposure, not a sum of hours and dollars. Operating liquidity and statutory permissible-investment tests remain separate; legal definitions and zero-exposure handling require approval.
+**Prospective reserve test:** `E_p = r_p × (outstanding ordinary EMS + outstanding founder EMS) + outstanding PMS principal`; `F_2 = 3 × E_2` at $10/EMS; `F_3 = 5 × E_3` at the Phase 3 activation-date FVSR. Eligible liquid treasury excludes separately protected PMS backing, held bond security and loan principal; maintain 100% PMS principal backing separately. Treasury solvency is eligible treasury divided by the applicable dollar exposure, not a sum of hours and dollars. Operating liquidity and statutory permissible-investment tests remain separate; legal definitions and zero-exposure handling require approval.
 
 > **Disciplinary Context: Appalachian Economic Commons**
 > This document instantiates Polymathmatic Geography principles P1, P9, P16, and related axioms for the Appalachian economic commons:
@@ -13,7 +13,7 @@
 > - **Bounty and corrective programs:** Sections 4, 6, and 9 frame EMS earning categories, quests, and value interactions as structured, parameterized "bounty" channels that can be tuned via governance while remaining within the economic safety bands.
 
 **Version:** 3.2
-**Date:** June 19, 2026
+**Date:** December 13, 2026
 **Status:** DAO Governance Document — Structural Rewrite (securities framing + money-services relocation + connectivity allocation)
 **Scope:** West Virginia Statewide (Phase 1 baseline; Phase 2 and Phase 3 provisions included)
 **Related documents:** Phase 1 Specification, Phase 2 Specification, Phase 3 Specification, Program Rules – Parameter Tables, DAO Governance Charter, KPI Specification v3.0, FA-001 Fee Amendment, EMS Securities Treatment — Counsel Prep, Money-Services Entity Relocation Map
@@ -209,7 +209,7 @@ Detailed activity lists and verification procedures are maintained in partner ag
 | **Phase 2** | 1 EMS hr per 1 verified qualifying hr | 0.50 M$ / EMS hr | 2.00 M$ / EMS hr | Operational Reserve Ratio ≥ 3.0; DAO vote |
 | **Phase 3** | 1 EMS hr per 1 verified qualifying hr | 1.00 M$ / EMS hr | 3.00 M$ / EMS hr | Operational Reserve Ratio ≥ 5.0; DAO vote |
 
-The precise base rate in effect at any time is published via Ms. Allis dashboards, and may vary within the allowed range in response to reserve conditions and governance decisions.
+The preceding legacy internal rate bands are not monetary conversion authority. Their interaction with phase-gated $10/FVSR conversion and tier caps requires reconciliation before deployment. Publish only operative parameters.
 
 ### 4.3 Per-User Caps and Global Caps
 
@@ -248,7 +248,7 @@ Participation Weight (PW) =
 | Sustained | 25–60 months | 1.5× |
 | Founding Deep | 61–84 months (≥ 5 years continuous) | 2.0× |
 
-The dividend is not a financial instrument — it is a community dividend paid from genuine surplus above the 500% floor, to the people who built the commons. Full dividend mechanics are in the Phase 3 Specification.
+Jubilee is intended as a lawful community benefit from eligible distributable surplus above applicable reserve requirements; legal classification and distribution authority require review. Full dividend mechanics are in the Phase 3 Specification.
 
 ---
 
@@ -315,7 +315,7 @@ Phase-by-phase load limit ranges are published in the Parameter Tables Section 5
 
 ### 6.2 PMS Fee Schedule
 
-| Fee Type | Proposed Rate | Applies To |
+| Fee Type | Rate | Applies To |
 |---|---|---|
 | PMS load | 2.55% (2.00% standard + 0.55% direct reserve) | Authorized paid loads |
 | Online purchase | 2.55% (2.00% standard + 0.55% direct reserve) | Authorized online sales, Phase 0 limited tests and Phase 1+ |
@@ -323,7 +323,7 @@ Phase-by-phase load limit ranges are published in the Parameter Tables Section 5
 | Internal transfer | 0.25% standard | Eligible transfers, when separately enabled |
 | ATM withdrawal | $1.25 flat, direct to reserve before costs | Phase 2+ only, where authorized |
 
-Proposed rates, not a live tariff. See Parameter Tables §4 for cost and incidence rules; required refund and customer protection rights are not restricted by an ATM phase gate.
+Revised design rates; not a live tariff. See Parameter Tables §4 for cost and incidence rules; required refund and customer protection rights are not restricted by an ATM phase gate.
 
 ### 6.3 PMS Cash Conversion
 
@@ -509,7 +509,7 @@ Any change that would conflict with those documents is not effective until the h
 - **PMS (Purchased MountainShares / M$):** Prepaid stored-value units issued on fiat load. Fully spendable within the network subject to caps and fees.
 - **UEI (Unique Economic Identity):** Each participant's persistent identity in the recognition ledger. One UEI = one governance vote. Carries forward permanently across all phases.
 - **Benefits-Sensitive Account (BSA):** A participant account with enhanced protections due to means-tested benefit receipt. PMS cash-out disabled by default. Conversion timing participant-controlled. Phase 3 adds advance notice and EMS Recognition Bonus election.
-- **EMS Recognition Bonus:** Phase 3 optional distribution form — convert dividend to permanent EMS recognition hours rather than M$ or USD. Irrevocable per event. Income/asset treatment under benefits-counsel review; no MountainShares-specific PLR obtained.
+- **EMS Recognition Bonus:** A voluntary permanent nonfinancial PNG/GIF badge and service-history entry, separate from outstanding convertible EMS, with no redemption right. Election in lieu of monetary benefits requires informed consent and lawful treatment; no automatic surrender or guaranteed benefit exclusion.
 - **Participation Weight (PW):** Phase 3 dividend allocation score — Verified Months Active × Activity Multiplier. Reflects actual presence and contribution in the commons over the 7-year accumulation window.
 - **Founding Deep:** Highest Phase 3 participation tier — 61–84 verified active months; 2.0× activity multiplier.
 - **Community Connectivity Nodes:** MountainShares free public internet nodes (Wi-Fi and LoRa community mesh) deployed at trailheads, civic sites, libraries, and community anchors across West Virginia. Funded by fee-allocation Bucket 4 (operations) and Bucket 5 (buildout); kept open to the public as a public good, never metered or paywalled.

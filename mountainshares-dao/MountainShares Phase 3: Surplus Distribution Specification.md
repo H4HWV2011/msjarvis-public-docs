@@ -1,8 +1,8 @@
 # MountainShares Phase 3: Surplus Distribution Specification
 
-> **Institutional review — December 13, 2026:** Proposed amendments for board, counsel, financial and technical review. No adoption, license, operational activation or contractual amendment is represented. Phase 0 development proceeds within available resources and lawful limits; financial permissions remain separately gated. Historical changelog entries are retained.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding. Later financial functions require applicable qualification, legal authority and operational clearance.
 
-> **Economic cross-reference:** Proposed fee incidence and six-account net-receipt allocation in [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §4. Existing legacy fee, connectivity allocation and base-rate examples remain historical until reconciled; do not implement them as parallel tariffs. Existing restricted-fund obligations remain protected.
+> **Economic parameters:** See [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4 for the revised fee, allocation and reserve rules. Historical examples are not operative parameters.
 
 > **Disciplinary Context: Appalachian Economic Commons**
 > This document instantiates Polymathmatic Geography principles P1, P9, P16, and related axioms for the Appalachian economic commons:
@@ -13,7 +13,7 @@
 > - **Community wealth building:** The 7-year dividend cycle is the operational instantiation of the MountainShares founding purpose — building durable, community-held wealth in Central Appalachia that stays in Central Appalachia.
 
 **Version:** 3.2
-**Date:** June 19, 2026
+**Date:** December 13, 2026
 **Status:** DAO Governance Document — Structural Rewrite (securities framing + money-services relocation + connectivity allocation)
 **Scope:** West Virginia Statewide (Phase 3); Reserved for activation upon Phase 2 graduation
 **Related documents:** Phase 0 Specification, Phase 1 Specification, Phase 2 Specification, Program Rules, Program Rules – Parameter Tables, DAO Governance Charter, KPI Specification v3.0, Participation Map, FA-001 Fee Amendment, EMS Securities Treatment — Counsel Prep, Money-Services Entity Relocation Map
@@ -111,7 +111,7 @@ These rates are conditional, revocable, and not vested, realized only by partici
 
 ### 2.3 The 500% Floor Is Permanent and Non-Negotiable
 
-**Proposed prospective reserve test:** `E_p = r_p × (outstanding ordinary EMS + outstanding founder EMS) + outstanding PMS principal`; `F_2 = 3 × E_2` at $10/EMS; `F_3 = 5 × E_3` at the Phase 3 activation-date FVSR. Eligible liquid treasury excludes separately protected PMS backing, held bond security and loan principal; maintain 100% PMS principal backing separately. Treasury solvency is eligible treasury divided by the applicable dollar exposure, not a sum of hours and dollars. Operating liquidity and statutory permissible-investment tests remain separate; legal definitions and zero-exposure handling require approval.
+**Prospective reserve test:** `E_p = r_p × (outstanding ordinary EMS + outstanding founder EMS) + outstanding PMS principal`; `F_2 = 3 × E_2` at $10/EMS; `F_3 = 5 × E_3` at the Phase 3 activation-date FVSR. Eligible liquid treasury excludes separately protected PMS backing, held bond security and loan principal; maintain 100% PMS principal backing separately. Treasury solvency is eligible treasury divided by the applicable dollar exposure, not a sum of hours and dollars. Operating liquidity and statutory permissible-investment tests remain separate; legal definitions and zero-exposure handling require approval.
 
 If Phase 3 fails, recompute Phase 2 coverage using $10 prospective exposure; return to Phase 2 only if its gates hold, otherwise Phase 1. Preserve service history. A higher rate is never applied merely by calendar date.
 
@@ -199,27 +199,16 @@ Treasury Reserve Solvency Ratio = eligible liquid Treasury Reserve / prospective
 
 **Backing Assets Include:**
 - USD load fees (users converting USD → M$)
-- Merchant transaction fees (1.80% of eligible M$ transactions)
+- Net eligible online purchase and POS receipts at 2.55% and 1.85% respectively, per Parameter Tables §4
 - Internal transfer fees (0.25%)
 - ATM/refund fees ($1.25 flat per cash-out transaction)
-- CLIO NFT revenue
+- potential rights-cleared digital heritage receipts, subject to separate creator/institution agreements; no royalty entitlement or NFT authorization established
 - DAO-approved grants or donations
 - Regional activation revenue and Stage 3 commerce transaction fees
 
 **Excludes:** EMS recognition hours (vaulted, not circulating supply), future promises, unfunded projections, speculative asset valuations.
 
-> **Fee Revenue Allocation:** All collected fees are allocated per Program Rules – Parameter Tables Section 4.3:
->
-> | Bucket | Allocation | Purpose |
-> |---|---|---|
-> | 1 | 30% | Harmony for Hope, Inc. (H4H Operations) |
-> | 2 | 30% | Treasury Reserve |
-> | 3 | 15% | Platform Development |
-> | 4 | 15% | Community Connectivity – Operations (free public internet nodes: staffing, maintenance, monitoring, service costs) |
-> | 5 | 10% | Community Connectivity – Infrastructure (free public internet node buildout: hardware, installation, expansion) |
-> | — | +0.55% | Supplemental Treasury Reserve (on gross transaction volume) |
->
-> A combined 25% of fee revenue is dedicated to MountainShares free public internet nodes (Wi-Fi and LoRa community mesh), built and operated as a public good — never metered or paywalled. Connectivity is funded from the standard fee allocation **before surplus is calculated; it is not drawn from the surplus pool.** See Program Rules – Parameter Tables §4.3.
+> **Fee Revenue Allocation:** Fee incidence and allocation follow [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §4. Standard fees net of applicable external costs are shared across the six accounts; 0.55% of load/online principal and $1.25 per authorized ATM withdrawal are separate direct reserve receipts. Existing public-good connectivity obligations and restricted funds remain protected; reassignment of prior dedicated funds requires an approved budget.
 
 ### 4.2 The 500% Floor: Why It Exists and What It Protects
 
@@ -272,7 +261,7 @@ Surplus Pool = Total Treasury Backing Assets (USD)
                      in the Deferral Queue
 ```
 
-The surplus pool is the amount the treasury holds above the 500% floor, net of any queued compliance obligations. Queued draws are subtracted before the surplus pool is calculated — the commons does not distribute money it already owes to regulators. (Connectivity operations and buildout are funded from the standard fee allocation, not from this pool.)
+The distributable pool is limited to eligible liquid treasury above both applicable reserve floors, after queued obligations, payout costs and any separately required operating liquidity. Calculate added PMS backing and exposure before approving a PMS election. Queued draws are subtracted before the surplus pool is calculated — the commons does not distribute money it already owes to regulators. (Connectivity operations and buildout are funded from the standard fee allocation, not from this pool.)
 
 **Example:**
 - Total Backing Assets: $22,000,000
@@ -288,7 +277,7 @@ Before any distribution fires, Ms. Allis verifies all of the following:
 1. The operational reserve ratio has held ≥ 5.0 for ≥ 180 consecutive days immediately before the distribution date.
 2. The Treasury Reserve Solvency Ratio is ≥ 500% immediately before the distribution date.
 3. The surplus pool calculation (Section 5.2) yields a positive surplus net of queued compliance draws.
-4. Distribution of the full surplus pool leaves the treasury at ≥ 5.0 operational reserve ratio after distribution.
+4. The approved distribution including costs preserves the ≥5.0 operational ratio, 500% prospective solvency and separately backed PMS; calculate headroom by election form.
 5. All queued Compliance Draws have either fired or are accounted for in the surplus pool calculation.
 6. No active emergency governance session, active fraud investigation, or active security incident affecting the treasury.
 7. Ms. Allis publishes a Regulatory Compliance Clearance Report confirming all compliance obligations are current — H4H nonprofit standing and the DUNA's money-services licensure (WV MTL / FinCEN MSB) — all queued draws are accounted for, and no active regulatory investigations or examinations are pending that could affect the distribution.
@@ -362,11 +351,11 @@ Final calculations run 72 hours before distribution fires. If final calculations
 
 Distributions are issued in one of three forms, elected by the participant. USD and M$ distributions are executed through the DUNA's licensed money-services rails:
 
-- **M$ balance credit (default):** Credited directly to the UEI's MountainShares wallet at the current reserve ratio. No action required — if no election is made, M$ credit is applied automatically.
-- **USD cash-out (optional):** Available for UEIs who choose to convert their distribution to USD within 90 days of distribution, executed through the DUNA's licensed money-services rails, subject to applicable fees and Benefits-Sensitive Account protections. After 90 days, unclaimed USD elections revert to M$ credit.
-- **EMS Recognition Bonus (optional):** The participant elects to convert their distribution into permanent EMS recognition hours rather than M$ or USD. This option locks the value into the recognition ledger permanently and cannot be reversed. It is a recognition record only; its treatment for income and asset purposes is under benefits-counsel review; no MountainShares-specific PLR has been obtained. Particularly appropriate for Benefits-Sensitive Account holders who wish to preserve their benefits eligibility while still receiving credit for their contribution to the commons.
+- **M$ balance credit (elective):** Requires informed election, separate principal backing and added prospective reserve coverage. No automatic monetary credit.
+- **USD cash-out (optional):** Available for UEIs who choose to convert their distribution to USD within 90 days of distribution, executed through the DUNA's licensed money-services rails, subject to applicable fees and Benefits-Sensitive Account protections. Unclaimed elections remain pending under approved lawful disposition rules; no automatic M$ credit.
+- **EMS Recognition Bonus:** A voluntary permanent nonfinancial PNG/GIF badge and service-history entry, separate from outstanding convertible EMS, with no redemption right. Election in lieu of monetary benefits requires informed consent and lawful treatment; no automatic surrender or guaranteed benefit exclusion.
 
-**Election deadline:** Participants must make their allocation form election within 60 days of the distribution event. After 60 days, unelected distributions default to M$ credit.
+**Election deadline:** Participants must make their allocation form election within 60 days of the distribution event. Unelected distributions remain pending under lawful disposition rules; no automatic monetary award or forfeiture.
 
 **Benefits-Sensitive Accounts:** Ms. Allis provides advance notice at least 60 days before distribution with projected allocation amounts. Participants are strongly advised to consult a benefits counselor before electing USD cash-out. The EMS Recognition Bonus election is specifically designed for participants who need to avoid financial instrument receipts for benefits purposes.
 
@@ -641,7 +630,7 @@ All Phase 1 and Phase 2 definitions carry forward. Phase 3 adds or amends:
 - **Verified Months Active:** Calendar months within the 7-year window in which a UEI logged ≥ 1 EMS hour or ≥ 1 verified Commons transaction
 - **Activity Multiplier:** The tiered multiplier (1.0×–2.0×) applied to Verified Months Active based on length of sustained participation; rewards durability over speculation
 - **Founding Deep:** The highest participation tier — 61–84 verified active months (≥ 5 years); receives 2.0× activity multiplier
-- **EMS Recognition Bonus:** An optional distribution form in which a participant elects to convert their dividend into permanent EMS recognition hours; irrevocable once elected for a given distribution event; particularly appropriate for Benefits-Sensitive Account holders; income/asset treatment under benefits-counsel review; no MountainShares-specific PLR obtained
+- **EMS Recognition Bonus:** A voluntary permanent nonfinancial PNG/GIF badge and service-history entry, separate from outstanding convertible EMS, with no redemption right. Election in lieu of monetary benefits requires informed consent and lawful treatment; no automatic surrender or guaranteed benefit exclusion.
 - **Dividend Farming:** Fraudulent activity designed to artificially inflate Participation Weight; treated as a serious violation with permanent PW forfeiture
 - **Community Connectivity Nodes:** MountainShares free public internet nodes (Wi-Fi and LoRa community mesh) deployed at trailheads, civic sites, libraries, and community anchors across West Virginia. Funded by fee-allocation Bucket 4 (operations) and Bucket 5 (buildout) from the standard fee split — not from the surplus pool; kept open to the public as a public good, never metered or paywalled
 - **Regulatory Compliance Clearance Report:** Ms. Allis's mandatory pre-distribution verification that all compliance obligations are current — the DUNA's money-services licensure (WV MTL / FinCEN MSB) and H4H's nonprofit standing — all queued draws are accounted for in the surplus calculation, and no active regulatory matters could affect the distribution; a required condition precedent to distribution under Section 5.3
