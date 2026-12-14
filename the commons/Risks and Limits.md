@@ -80,30 +80,30 @@ See [Program Rules – Parameter Tables](../mountainshares-dao/Program%20Rules%2
 
 Founder EMS remains locked through Phase 2 and is scheduled for release over 60 qualifying Phase 3 months; reported units require verification. Private KTS capital is separate. Reserve shortfalls, rail costs, operating cash gaps and weak demand may suspend qualification; scenarios are not forecasts.
 
-### 2.1 EMS Are Recognition Credits, Not Wages
+### 2.1 EMS Recognition and Employment Classification
 
 Earned MountainShares (EMS) represent verified hours of community contribution recorded in the recognition ledger. They are:
 
-- Not wages, salaries, or employment benefits
+- Intended as contribution recognition, not a substitute for legally required wages or employment benefits; classification depends on the activity and applicable law
 - Not a promise of financial return
 - Not convertible to cash at any rate until the participant elects conversion and the applicable phase threshold is active
 
 EMS and M$ confer no equity, ownership, membership interest, or profit-sharing interest in H4H, the DUNA, KTS, or any entity. The securities-law treatment of EMS and M$ is under review by securities counsel; this document makes no representation as to whether either is or is not a security.
 
-EMS do not create an employment relationship with H4H, the DAO, KTS, or any partner.
+Holding EMS does not by itself establish an employment relationship with H4H, the DAO, KTS, or any partner; actual working arrangements and applicable law govern classification.
 
 There is no guarantee that a given activity will earn EMS, that EMS will accrue at a particular rate, or that EMS balances will remain unchanged over time in the event of program rule changes, caps, or safety measures.
 
 ### 2.2 The Vesting Schedule — Corrected Framework
 
-Previous versions of this document referenced a "Founder's EMS Vesting Schedule" as a distinct instrument governing pre-launch founder EMS. That framing has been superseded by the current structural architecture.
+The Founder Pre-Launch EMS Recognition and Governance Schedule governs the additional lock and release of verified pre-launch founder EMS. It remains distinct from the private-side founder capital instruments.
 
 **The correct current structure is:**
 
 - Community EMS — earned by all participants through verified community contribution — is governed by the Program Rules, the applicable Phase Specification, and this document. Community EMS confers no equity or ownership interest; the securities-law treatment of community EMS is under review by securities counsel and this document makes no representation as to whether it is or is not a security. No vesting schedule creates separate conversion rights for community EMS that deviate from the phase-threshold-gated framework described throughout this document.
 - Founder-side rights — if any — exist exclusively on the KTS side of the three-box structure (H4H / Commons / KTS), under separate counsel-reviewed documentation that is not part of the community EMS system. Those rights do not activate before KTS is formed as a WV LLC with an EIN. No founder-side instrument reaches participants through H4H or community EMS.
 
-Any document, instrument, or communication that references a "Founder's EMS Vesting Schedule" as creating separate conversion rights within the community EMS system is superseded by this structural clarification. If you have questions about how this affects a specific document you have received, contact H4H at 704 Main Street, Mount Hope, WV 25880.
+The founder schedule establishes a protective release over 60 qualifying Phase 3 months, not a preferential rate, immediate cash-out or private capital entitlement. Its restrictions and applicable amendment requirements remain in force. If you have questions about how this affects a specific document you have received, contact H4H at 704 Main Street, Mount Hope, WV 25880.
 
 ### 2.3 Phases Are Design Intentions, Not Fixed Legal Guarantees
 
