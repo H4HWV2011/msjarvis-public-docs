@@ -22,7 +22,7 @@ The New River Gorge Heritage & Visitor Connectivity Mesh Pilot exists to change 
 
 ## What the Mesh Is and What It Does
 
-The **Artificial Learning & Location Intelligence System (ALLIS)** is a locally hosted mesh intelligence platform designed, owned, and operated by Kidd's Technical Services. Each node in the system, designated **MS.___.ALLIS**, is a small but complete local brain: it stores maps, heritage stories, trail data, safety guidance, and AI‑assisted visitor support on‑site, in the community it serves.
+The **Administrative Learning and Location Intelligence System (ALLIS)** is a locally hosted mesh intelligence platform designed, owned, and operated by Kidd's Technical Services. Each node in the system, designated **MS.___.ALLIS**, is a small but complete local brain: it stores maps, heritage stories, trail data, safety guidance, and AI‑assisted visitor support on‑site, in the community it serves.
 
 When a visitor connects to an ALLIS node in the Gorge corridor:
 
