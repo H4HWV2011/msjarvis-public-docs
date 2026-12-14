@@ -16,7 +16,7 @@
 
 ## What This Chapter Is About
 
-This chapter explains how Ms. Jarvis is prevented from inventing geography,
+This chapter explains how ALLIS is prevented from inventing geography,
 committing hallucinated places to permanent memory, or making civic policy
 claims that are not anchored to a specific time.
 
@@ -62,7 +62,7 @@ trustworthy `(where, when)` coordinate pair it actually retrieved.
 
 The title is intentionally metaphorical but disciplined. In physics, spacetime
 provides the coordinate structure within which events can be located. In the
-same engineered sense, Ms. Jarvis is not allowed to make a grounded civic
+same engineered sense, ALLIS is not allowed to make a grounded civic
 claim unless it can be placed at an explicit **where** and a specific **when**.
 
 The contract is a rule for system behavior, not a claim about physics:
@@ -556,8 +556,7 @@ PY2026 SNAP eligibility rules.
 Both halves of the contract — **where** and **when** — are fully enforced
 in production as of July 29, 2026.
 
-For community members in Mount Hope and across Fayette County: when Ms.
-Jarvis makes a civic claim, she can tell you where the fact comes from,
+For community members in Mount Hope and across Fayette County: when ALLIS makes a civic claim, she can tell you where the fact comes from,
 which geographic unit it applies to, and which program year's rules it
 reflects. If she cannot produce those coordinates, she refuses rather than
 guesses. That is what the spacetime contract means in practice.
