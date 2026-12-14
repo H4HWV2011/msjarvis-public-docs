@@ -1,5 +1,5 @@
 # ALLIS Commercial Business Plan
-### Artificial Learning & Location Intelligence System
+### Administrative Learning & Location Intelligence System
 **Kidd's Technical Services | April 2026**
 
 ---
@@ -28,7 +28,7 @@
 
 ## 1. Executive Summary
 
-Kidd's Technical Services (KTS) owns and operates ALLIS — the Artificial Learning & Location Intelligence System — a locally hosted, place-anchored AI platform that gives organizations a dedicated, named intelligence node grounded in verified local data and built for real operational use.
+Kidd's Technical Services (KTS) owns and operates ALLIS — the Administrative Learning & Location Intelligence System — a locally hosted, place-anchored AI platform that gives organizations a dedicated, named intelligence node grounded in verified local data and built for real operational use.
 
 ALLIS is not a generic chatbot. It is a living, place-aware system that knows your geography, speaks your operational language, and learns continuously from your data environment. The question is not whether your organization can benefit from ALLIS — it can. The question is how your organization participates in the network.
 
@@ -594,7 +594,7 @@ The ALLIS technical thesis — a 42-chapter documentation of the system's archit
 
 | Term | Definition |
 |---|---|
-| ALLIS | Artificial Learning & Location Intelligence System — the AI platform owned and operated by KTS |
+| ALLIS | Administrative Learning & Location Intelligence System — the AI platform owned and operated by KTS |
 | `____.ALLIS` | A named commercial node designation for a direct KTS commercial client |
 | `ms.____.ALLIS` | A named community node designation for an H4H-sponsored government or nonprofit partner |
 | MS. Designation | The prefix indicating a node is deployed under the MountainShares Sponsorship Tier via H4H |
