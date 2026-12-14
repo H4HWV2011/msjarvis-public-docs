@@ -7,7 +7,7 @@
 
 ## 29.1 Purpose of This Chapter
 
-This chapter explains how Ms. Jarvis protects the stability of person-centered information inside the broader governed system. The key question is simple: when a cognition packet, memory candidate, or derived public-context event touches a person-linked subspace, what stops it from leaking, mutating, or crossing into the wrong lane?
+This chapter explains how ALLIS protects the stability of person-centered information inside the broader governed system. The key question is simple: when a cognition packet, memory candidate, or derived public-context event touches a person-linked subspace, what stops it from leaking, mutating, or crossing into the wrong lane?
 
 The answer is that person-linked material does not move by informal convention. It moves only through explicit gates. Those gates determine whether a cognition is promotable, whether a person-space event is valid, and whether overflow handling is allowed to emit only a minimized public-context record rather than the full underlying payload.
 
@@ -251,6 +251,6 @@ If a developer cannot answer “yes” to all eight questions, then the path may
 
 ## 29.12 Closing
 
-PIA subspace stability is the discipline of keeping person-linked state inside its proper lane until each transition has earned permission. In Ms. Jarvis, that discipline is now supported by a demonstrated three-gate path: cognition promotion, person-space validation, and minimized overflow routing.
+PIA subspace stability is the discipline of keeping person-linked state inside its proper lane until each transition has earned permission. In ALLIS, that discipline is now supported by a demonstrated three-gate path: cognition promotion, person-space validation, and minimized overflow routing.
 
 That does not finish the entire people-space story for the whole thesis. It does something more useful for this chapter: it gives a narrow, honest, and operationally verified proof that person-linked downstream behavior is governed by explicit gates. For Chapter 29, that is the right scope, the right claim, and the right level of proof.
