@@ -18,7 +18,7 @@ This Charter establishes the governance framework for the MountainShares Commons
 
 MountainShares is designed as a community system, not an equity vehicle. Its purpose is to support local participation, mutual aid, stewardship, accountability, and community-scale economic coordination through a benefits-sensitive mutual-credit model. Community EMS holders receive no equity, ownership, or profit-participation rights in H4H or KTS. Securities-law treatment of EMS is under review by securities counsel; this document makes no representation as to whether EMS is or is not a security.
 
-Harmony for Hope, Inc. serves as the initial charitable anchor and operational sponsor for early-stage implementation. The MountainShares Commons is governed as a separate community commons structure operating through the DUNA legal wrapper, with H4H serving as initial sponsor during the transition period.
+Harmony for Hope, Inc. serves as the initial charitable anchor and operational sponsor for early-stage implementation. MountainShares is intended to become the member-governed DUNA; MountainShares Commons is its public-facing application. Until actual formation and qualified transfer, H4H serves as institutional steward within its lawful authority. See the [Phase 4 DUNA Transition Specification](MountainShares%20Phase%204%20-%20DUNA%20Transition%20Specification.md).
 
 This Charter is intended to ensure that governance authority over the commons is exercised for community benefit, with transparency, fiduciary discipline, and safeguards against private inurement, hidden extraction, or implied ownership claims over the commons, treasury, or resident economy.
 
@@ -41,11 +41,11 @@ The Commons includes:
 - participation-weight and benefits-safety rules,
 - and all resident-facing community economic functions.
 
-The Commons is governed through the DUNA legal wrapper and is not a corporation organized for investor return, shareholder equity, or token appreciation.
+The intended DUNA is a nonprofit association governed by its consenting members after lawful formation and qualified handover, not a corporation organized for investor return, shareholder equity, or token appreciation.
 
 ### 1.2 Role of Harmony for Hope, Inc.
 
-Harmony for Hope, Inc. acts as the initial charitable anchor and implementation sponsor for MountainShares during the pre-spinout and early operational phases. H4H is not the money transmitter for MountainShares; that role belongs to the MountainShares DAO/DUNA as licensee of record.
+Harmony for Hope, Inc. acts as the initial charitable anchor and implementation sponsor for MountainShares during the pre-spinout and early operational phases. H4H is not designated as the money transmitter for MountainShares. Regulated services require an actually authorized operator; the intended DUNA may assume that role only after its own qualification.
 
 H4H may:
 
@@ -58,7 +58,7 @@ H4H does not own participant EMS balances, resident mutual-credit balances, or c
 
 ### 1.3 Role of MountainShares DAO/DUNA as Money-Services Licensee
 
-The MountainShares DAO/DUNA is the intended licensee, subject to approval for money-services activities associated with MountainShares, including the West Virginia Money Transmitter License (WV MTL), the FinCEN MSB registration, the required surety bond, BSA/AML compliance program obligations, and the cash-out rails. All payment flows, fund custody, and regulatory money-services obligations run through the MountainShares DAO/DUNA as licensee. Users and counterparties should direct money-services inquiries to the DAO/DUNA compliance function.
+The MountainShares DAO/DUNA is the intended licensee, subject to approval for money-services activities associated with MountainShares, including the West Virginia Money Transmitter License (WV MTL), the FinCEN MSB registration, the required surety bond, BSA/AML compliance program obligations, and the cash-out rails. Payment flows, fund custody and regulatory obligations must run through the actual authorized operator under the applicable agreements. No present DUNA license or operator authority is asserted. See the [Phase 4 DUNA Transition Specification](MountainShares%20Phase%204%20-%20DUNA%20Transition%20Specification.md) for formation and handover sequencing.
 
 ### 1.4 Role of Kidd's Technical Services
 
