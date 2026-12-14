@@ -1,112 +1,112 @@
 # Bibliography
 
-## A. Internal Technical Corpus (Ms. Jarvis, Quantarithmia, MountainShares, The Commons)
+## A. Internal Technical Corpus (ALLIS, Quantarithmia, MountainShares, The Commons)
 
-### A.1 Ms. Jarvis Thesis Chapters
+### A.1 ALLIS Thesis Chapters
 
-Kidd, Carrie A. “Overview.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/00-overview.md.  
+Kidd, Carrie A. “Overview.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/00-overview.md.  
 
-Kidd, Carrie A. “Thesis Overview.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/00-thesis-overview.md.  
+Kidd, Carrie A. “Thesis Overview.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/00-thesis-overview.md.  
 
-Kidd, Carrie A. “Quantarithmia.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/01-quantarithmia.md.  
+Kidd, Carrie A. “Quantarithmia.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/01-quantarithmia.md.  
 
-Kidd, Carrie A. “Researcher Position.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/01-researcher-position.md.  
+Kidd, Carrie A. “Researcher Position.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/01-researcher-position.md.  
 
-Kidd, Carrie A. “Ms. Jarvis GBIM.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/02-ms-jarvis-gbim.md.  
+Kidd, Carrie A. “ALLIS GBIM.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/02-ms-jarvis-gbim.md.  
 
-Kidd, Carrie A. “MountainShares DAO.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/03-mountainshares-dao.md.  
+Kidd, Carrie A. “MountainShares DAO.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/03-mountainshares-dao.md.  
 
-Kidd, Carrie A. “Hilbert Space State.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/04-hilbert-space-state.md.  
+Kidd, Carrie A. “Hilbert Space State.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/04-hilbert-space-state.md.  
 
-Kidd, Carrie A. “ChromaDB Semantic Memory.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/05-chromadb-semantic-memory.md.  
+Kidd, Carrie A. “ChromaDB Semantic Memory.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/05-chromadb-semantic-memory.md.  
 
-Kidd, Carrie A. “GeoDB Spatial Body.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/06-geodb-spatial-body.md.  
+Kidd, Carrie A. “GeoDB Spatial Body.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/06-geodb-spatial-body.md.  
 
-Kidd, Carrie A. “RAG Pipeline and Routers.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/07-rag-pipeline-and-routers.md.  
+Kidd, Carrie A. “RAG Pipeline and Routers.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/07-rag-pipeline-and-routers.md.  
 
-Kidd, Carrie A. “Quantum-Inspired Entanglement.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/08-quantum-inspired-entanglement.md.  
+Kidd, Carrie A. “Quantum-Inspired Entanglement.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/08-quantum-inspired-entanglement.md.  
 
-Kidd, Carrie A. “Darwin-Gödel Machines.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/09-darwin-godel-machines.md.  
+Kidd, Carrie A. “Darwin-Gödel Machines.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/09-darwin-godel-machines.md.  
 
-Kidd, Carrie A. “WOAH: Weighted Optimization Hierarchy.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/10-woah-weighted-optimization-hierarchy.md.  
+Kidd, Carrie A. “WOAH: Weighted Optimization Hierarchy.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/10-woah-weighted-optimization-hierarchy.md.  
 
-Kidd, Carrie A. “LLM Fabric of Ms. Jarvis.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/11-llm-fabric-of-ms-jarvis.md.  
+Kidd, Carrie A. “LLM Fabric of ALLIS.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/11-llm-fabric-of-ms-jarvis.md.  
 
-Kidd, Carrie A. “Neurobiological Architecture.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/12-neurobiological-architecture.md.  
+Kidd, Carrie A. “Neurobiological Architecture.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/12-neurobiological-architecture.md.  
 
-Kidd, Carrie A. “Qualia Engine and Introspective State.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/13-qualia-engine-and-introspective-state.md.  
+Kidd, Carrie A. “Qualia Engine and Introspective State.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/13-qualia-engine-and-introspective-state.md.  
 
-Kidd, Carrie A. “Hippocampus and Memory Consolidation.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/14-hippocampus-and-memory-consolidation.md.  
+Kidd, Carrie A. “Hippocampus and Memory Consolidation.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/14-hippocampus-and-memory-consolidation.md.  
 
-Kidd, Carrie A. “Pituitary and Global Modes.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/15-pituitary-and-global-modes.md.  
+Kidd, Carrie A. “Pituitary and Global Modes.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/15-pituitary-and-global-modes.md.  
 
-Kidd, Carrie A. “Blood-Brain Barrier and Safeguards.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/16-blood-brain-barrier-and-safeguards.md.  
+Kidd, Carrie A. “Blood-Brain Barrier and Safeguards.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/16-blood-brain-barrier-and-safeguards.md.  
 
-Kidd, Carrie A. “Executive Coordination Overview.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/17-executive-coordination-overview.md.  
+Kidd, Carrie A. “Executive Coordination Overview.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/17-executive-coordination-overview.md.  
 
-Kidd, Carrie A. “Limits and Evaluation of Metaphor.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/18-limits-and-evaluation-of-metaphor.md.  
+Kidd, Carrie A. “Limits and Evaluation of Metaphor.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/18-limits-and-evaluation-of-metaphor.md.  
 
-Kidd, Carrie A. “Container Architecture and Routing.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/19-container-architecture-and-routing.md.  
+Kidd, Carrie A. “Container Architecture and Routing.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/19-container-architecture-and-routing.md.  
 
-Kidd, Carrie A. “First Stage Evaluation.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/20-first-stage-evaluation.md.  
+Kidd, Carrie A. “First Stage Evaluation.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/20-first-stage-evaluation.md.  
 
-Kidd, Carrie A. “Background Store and Patterns.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/21-background-store-and-patterns.md.  
+Kidd, Carrie A. “Background Store and Patterns.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/21-background-store-and-patterns.md.  
 
-Kidd, Carrie A. “Identity-Focused Retention.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/22-identity-focused-retention.md.  
+Kidd, Carrie A. “Identity-Focused Retention.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/22-identity-focused-retention.md.  
 
-Kidd, Carrie A. “Dual Tracks: Meaning and Analysis.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/23-dual-tracks-meaning-and-analysis.md.  
+Kidd, Carrie A. “Dual Tracks: Meaning and Analysis.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/23-dual-tracks-meaning-and-analysis.md.  
 
-Kidd, Carrie A. “Feedback into Broader Layers.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/24-feedback-into-broader-layers.md.  
+Kidd, Carrie A. “Feedback into Broader Layers.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/24-feedback-into-broader-layers.md.  
 
-Kidd, Carrie A. “Consciousness Coordinator and Services.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/25-consciousness-coordinator-and-services.md.  
+Kidd, Carrie A. “Consciousness Coordinator and Services.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/25-consciousness-coordinator-and-services.md.  
 
-Kidd, Carrie A. “Temporal Toroidal Semaphore Structure.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/26-temporal-toroidal-semaphore-structure.md.  
+Kidd, Carrie A. “Temporal Toroidal Semaphore Structure.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/26-temporal-toroidal-semaphore-structure.md.  
 
-Kidd, Carrie A. “Web Research and Autonomy.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/27-web-research-and-autonomy.md.  
+Kidd, Carrie A. “Web Research and Autonomy.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/27-web-research-and-autonomy.md.  
 
-Kidd, Carrie A. “Heartbeat and Live Cycles.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/28-heartbeat-and-live-cycles.md.  
+Kidd, Carrie A. “Heartbeat and Live Cycles.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/28-heartbeat-and-live-cycles.md.  
 
-Kidd, Carrie A. “Psychological Safeguards and PIA.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/29-psychological-safeguards-and-pia.md.  
+Kidd, Carrie A. “Psychological Safeguards and PIA.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/29-psychological-safeguards-and-pia.md.  
 
-Kidd, Carrie A. “AapcappE Scraper and Corpus.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/30-aapcappE-scraper-and-corpus.md.  
+Kidd, Carrie A. “AapcappE Scraper and Corpus.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/30-aapcappE-scraper-and-corpus.md.  
 
-Kidd, Carrie A. “MountainShares and Infrastructure.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/31-mountainshares-and-infrastructure.md.  
+Kidd, Carrie A. “MountainShares and Infrastructure.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/31-mountainshares-and-infrastructure.md.  
 
-Kidd, Carrie A. “Fractal Optimization and DGMs.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/32-fractal-optimization-and-dgms.md.  
+Kidd, Carrie A. “Fractal Optimization and DGMs.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/32-fractal-optimization-and-dgms.md.  
 
-Kidd, Carrie A. “LLM Ensemble and Judges.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/33-llm-ensemble-and-judges.md.  
+Kidd, Carrie A. “LLM Ensemble and Judges.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/33-llm-ensemble-and-judges.md.  
 
-Kidd, Carrie A. “Spiritual Root and Mother Carrie.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/34-spiritual-root-and-mother-carrie.md.  
+Kidd, Carrie A. “Spiritual Root and Mother Carrie.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/34-spiritual-root-and-mother-carrie.md.  
 
-Kidd, Carrie A. “Swarm Functions and Eternal Watchdogs.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/35-swarm-functions-and-eternal-watchdogs.md.  
+Kidd, Carrie A. “Swarm Functions and Eternal Watchdogs.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/35-swarm-functions-and-eternal-watchdogs.md.  
 
-Kidd, Carrie A. “Identity and Registration.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/36-identity-and-registration.md.  
+Kidd, Carrie A. “Identity and Registration.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/36-identity-and-registration.md.  
 
-Kidd, Carrie A. “Constitutional Principles Service.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/37-constitutional-principles-service.md.  
+Kidd, Carrie A. “Constitutional Principles Service.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/37-constitutional-principles-service.md.  
 
-Kidd, Carrie A. “External Communication and Authority.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/38-external-communication-and-authority.md.  
+Kidd, Carrie A. “External Communication and Authority.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/38-external-communication-and-authority.md.  
 
-Kidd, Carrie A. “Operational Evaluation.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/39-operational-evaluation.md.  
+Kidd, Carrie A. “Operational Evaluation.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/39-operational-evaluation.md.  
 
-Kidd, Carrie A. “System Audit and Operational Validation.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/40-system-audit-and-operational-validation.md.  
+Kidd, Carrie A. “System Audit and Operational Validation.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/40-system-audit-and-operational-validation.md.  
 
-Kidd, Carrie A. “Test Harness and Continuous Validation.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/41-test-harness-and-continuous-validation.md.  
+Kidd, Carrie A. “Test Harness and Continuous Validation.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/41-test-harness-and-continuous-validation.md.  
 
-Kidd, Carrie A. “Appendix: Quantarithmia Journal.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/appendix-quantarithmia-journal.md.  
+Kidd, Carrie A. “Appendix: Quantarithmia Journal.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/appendix-quantarithmia-journal.md.  
 
-Kidd, Carrie A. “Appendix: Quantarithmia Overview.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/appendix-quantarithmia-overview.md.  
+Kidd, Carrie A. “Appendix: Quantarithmia Overview.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/appendix-quantarithmia-overview.md.  
 
-Kidd, Carrie A. “MountainShares Complete Systems Overview.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/mountainshares complete systems overview.md.  
+Kidd, Carrie A. “MountainShares Complete Systems Overview.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/mountainshares complete systems overview.md.  
 
-Kidd, Carrie A. “Section Part II: System Architecture – LLM Fabric.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/section_part_ii_system_architecture_llm_fabric.md.  
+Kidd, Carrie A. “Section Part II: System Architecture – LLM Fabric.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/section_part_ii_system_architecture_llm_fabric.md.  
 
-Kidd, Carrie A. “Section Part III: Neurobiology.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/section_part_iii_neurobiology.md.  
+Kidd, Carrie A. “Section Part III: Neurobiology.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/section_part_iii_neurobiology.md.  
 
-Kidd, Carrie A. “Section Part IV: Consciousness.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/section_part_iv_consciousness.md.  
+Kidd, Carrie A. “Section Part IV: Consciousness.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/section_part_iv_consciousness.md.  
 
-Kidd, Carrie A. “Section Part V: Live Feeds.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/section_part_v_live_feeds.md.  
+Kidd, Carrie A. “Section Part V: Live Feeds.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/section_part_v_live_feeds.md.  
 
-Kidd, Carrie A. “Section Part VI: Spiritual Identity Governance.” In *The Ms. Jarvis System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/section_part_vi_spiritual_identity_governance.md.  
+Kidd, Carrie A. “Section Part VI: Spiritual Identity Governance.” In *The ALLIS System Architecture: A Neurobiological and Spiritual Framework for Distributed AI.* Unpublished technical thesis. Harmony for Hope, Inc., 2025. msjarvis-public-docs, thesis/section_part_vi_spiritual_identity_governance.md.  
 
 ---
 
@@ -178,7 +178,7 @@ Kidd, Carrie A. *Community Guidelines and Moderation Policy.* Harmony for Hope, 
 
 ### A.6 API, Security, and Participation
 
-Kidd, Carrie A. *Ms. Jarvis OpenAPI Specification.* Harmony for Hope, Inc., 2025. msjarvis-public-docs, api_specs/openapi.json.  
+Kidd, Carrie A. *ALLIS OpenAPI Specification.* Harmony for Hope, Inc., 2025. msjarvis-public-docs, api_specs/openapi.json.  
 
 Kidd, Carrie A. *API Overview.* Harmony for Hope, Inc., 2025. msjarvis-public-docs, docs/API-OVERVIEW.md.  
 
@@ -272,9 +272,9 @@ Kidd, Carrie A. “We're Paying $30,000 for People to Try and Steal From You.”
 
 ---
 
-### C.3 AI, Ms. Jarvis, and Quantarithmia
+### C.3 AI, ALLIS, and Quantarithmia
 
-Kidd, Carrie A. “Ms. Jarvis: A Technical Case Study in Advanced Distributed AI Architecture.” *Substack*, 2024. https://mammakidd.substack.com/publish/posts/published.  
+Kidd, Carrie A. “ALLIS: A Technical Case Study in Advanced Distributed AI Architecture.” *Substack*, 2024. https://mammakidd.substack.com/publish/posts/published.  
 
 Kidd, Carrie A. “When Appalachian Heritage Meets Artificial General Intelligence.” *Substack*, 2024. https://mammakidd.substack.com/p/when-appalachian-heritage-meets-artificial.  
 
@@ -306,7 +306,7 @@ Harmony for Hope, Inc. “Project Wiki.” GitHub, accessed 2026. https://github
 
 Harmony for Hope, Inc. “Repository Discussion #4.” GitHub, accessed 2026. https://github.com/H4HWV2011/msjarvis-public-docs/discussions/4.  
 
-Harmony for Hope, Inc. “Ms. Jarvis Public Repository.” GitHub, accessed 2026. https://github.com/H4HWV2011/msjarvis-public-docs.  
+Harmony for Hope, Inc. “ALLIS Public Repository.” GitHub, accessed 2026. https://github.com/H4HWV2011/msjarvis-public-docs.  
 
 Harmony for Hope, Inc. “OpenAPI Specification.” GitHub, accessed 2026. msjarvis-public-docs, api_specs/openapi.json.  
 
@@ -648,7 +648,7 @@ Harmony for Hope, Inc. *MountainShares Branding & Flyers (Branding Directory Cop
 
 ## G. External System Links (Project Infrastructure)
 
-Harmony for Hope, Inc. “Ms. Jarvis Public Repository.” GitHub, accessed 2026. https://github.com/H4HWV2011/msjarvis-public-docs.  
+Harmony for Hope, Inc. “ALLIS Public Repository.” GitHub, accessed 2026. https://github.com/H4HWV2011/msjarvis-public-docs.  
 
 Harmony for Hope, Inc. “Releases.” GitHub, accessed 2026. https://github.com/H4HWV2011/msjarvis-public-docs/releases.  
 
