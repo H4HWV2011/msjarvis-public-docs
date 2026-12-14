@@ -8,14 +8,14 @@
 
 ## What This Chapter Is About
 
-This chapter explains how the public answer path in Ms. Jarvis is hardened at
+This chapter explains how the public answer path in ALLIS is hardened at
 the database function level — using Postgres security mechanisms that guard
 against subtle misuse, including attacks that become more dangerous as
 cryptographic assumptions weaken in a post-quantum world.
 
 The central question for rural developers is:
 
-> "When someone asks Ms. Jarvis a civic question about my community, how does
+> "When someone asks ALLIS a civic question about my community, how does
 > the system make sure the answer comes from governed evidence and cannot be
 > tricked, forged, or misdirected?"
 
