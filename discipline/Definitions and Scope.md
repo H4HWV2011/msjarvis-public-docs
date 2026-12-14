@@ -30,7 +30,7 @@ Polymathmatic Geography is not a replacement for existing fields, but a meeting 
 
 ### 3.2 Quantarithmia
 
-**Definition.** A spatio‑temporal logic and design framework that functions as a worked example of polymathmatic geography focused on spatial justice in Appalachia. It integrates economic geography, econophysics, distributed AI, and liberation theology to analyze power concentration (through concepts such as maximopoly and megaopoly, reciprocity thresholds, and Von Neumann entropy) and to design community‑first infrastructures (such as Ms. Jarvis and MountainShares). Quantarithmia is the reference implementation of polymathmatic geography in one founding key: it treats Appalachia as a Tacet—a founding key in which categories of extraction, repair, and commons‑building are written out in code and institutions—so that the discipline has a concrete, auditably place‑bound theoretical spine rather than a placeless abstraction.
+**Definition.** A spatio‑temporal logic and design framework that functions as a worked example of polymathmatic geography focused on spatial justice in Appalachia. It integrates economic geography, econophysics, distributed AI, and liberation theology to analyze power concentration (through concepts such as maximopoly and megaopoly, reciprocity thresholds, and Von Neumann entropy) and to design community‑first infrastructures (such as ALLIS and MountainShares). Quantarithmia is the reference implementation of polymathmatic geography in one founding key: it treats Appalachia as a Tacet—a founding key in which categories of extraction, repair, and commons‑building are written out in code and institutions—so that the discipline has a concrete, auditably place‑bound theoretical spine rather than a placeless abstraction.
 
 **Contrast.** Not the entirety of polymathmatic geography, and not a generic macroeconomic theory or standalone software product. It is a specific logic tuned to rural digital economies and Appalachian history—a founding Tacet and theoretical spine that demonstrates how the discipline can be instantiated.
 
@@ -70,7 +70,7 @@ Polymathmatic Geography is not a replacement for existing fields, but a meeting 
 
 ### 3.7 Instrument
 
-**Definition.** An experimental apparatus (e.g., Ms. Jarvis, MountainShares) built to instantiate the framework's theoretical axioms in software, institutional rules, or economic protocols. Instruments serve as glassbox testbeds for observing how an entangled space responds when place‑bound intelligence, alternative financial topologies, or new governance structures are introduced.
+**Definition.** An experimental apparatus (e.g., ALLIS, MountainShares) built to instantiate the framework's theoretical axioms in software, institutional rules, or economic protocols. Instruments serve as glassbox testbeds for observing how an entangled space responds when place‑bound intelligence, alternative financial topologies, or new governance structures are introduced.
 
 **Contrast.** Not the object of study itself, and not a monolithic AI agent or autonomous authority. Instruments are tools for probing spatial power, not ends in themselves. They are designed as stewards whose authority is bounded by community governance, nonprofit/legal frameworks, and protocols for audit and contestation.
 
@@ -186,11 +186,11 @@ Polymathmatic Geography is not a replacement for existing fields, but a meeting 
 
 ---
 
-## 6. The Computational Instrument: Ms. Egeria Jarvis
+## 6. The Computational Instrument: Ms. Egeria ALLIS
 
-### 6.1 Ms. Egeria Jarvis (Steward System)
+### 6.1 Ms. Egeria ALLIS (Steward System)
 
-**Definition.** A "glassbox" AI Steward System (acronym: Just A Rather Very Intelligent System) designed as a territorial "brain" for rural governance. Ms. Jarvis is constructed to ground reasoning in local geography, dialect, history, and commons institutions, operating under democratic governance rather than corporate optimization.
+**Definition.** A "glassbox" AI Steward System (acronym: Just A Rather Very Intelligent System) designed as a territorial "brain" for rural governance. ALLIS is constructed to ground reasoning in local geography, dialect, history, and commons institutions, operating under democratic governance rather than corporate optimization.
 
 **Contrast.** She is not a sentient being, not an autonomous authority, and not a generic cloud assistant. She is an instrument for making entangled spaces visible and contestable.
 
@@ -198,7 +198,7 @@ Polymathmatic Geography is not a replacement for existing fields, but a meeting 
 
 ### 6.2 Hilbert‑Space State
 
-**Definition.** A high‑dimensional mathematical space where Ms. Jarvis represents the joint state of semantic, spatial, and institutional layers as vectors.
+**Definition.** A high‑dimensional mathematical space where ALLIS represents the joint state of semantic, spatial, and institutional layers as vectors.
 
 **Contrast.** Not a claim of literal physical quantum computation or "quantum consciousness." Hilbert space is used as a mathematical formalism for representing complex, superposed states.
 
@@ -364,13 +364,13 @@ Polymathmatic Geography is not a replacement for existing fields, but a meeting 
 
 **Definition.** The PostGIS‑backed geospatial substrate representing West Virginia (and beyond) as a coherent mesh of buildings, parcels, hazard zones, and infrastructures. GeoDB is the "body" to which GeoBelief attaches beliefs.
 
-**Contrast.** Not just a static map; it is a live, evolving spatial body that Ms. Jarvis uses to reason, simulate, and visualize.
+**Contrast.** Not just a static map; it is a live, evolving spatial body that ALLIS uses to reason, simulate, and visualize.
 
 ---
 
 ### 9.2 AAPCAppE / Appalachian English Corpus
 
-**Definition.** The Audio‑Aligned and Parsed Corpus of Appalachian English (AAPCAppE), a large empirically grounded corpus of Appalachian English used as a linguistic Tacet. It ensures that Ms. Jarvis respects dialect morphosyntax (e.g., a‑prefixing, double modals) instead of treating them as errors. AAPCAppE functions as the primary linguistic Tacet for Quantarithmia: it fixes the founding key in which utterances are parsed, embedded, and remembered. By tuning Ms. Jarvis to the specific morphosyntax and prosody of Appalachian English—the correct frequency rather than an error to be normalized away—the system protects the community's natural vibe field \( \xi \) from being "corrected" toward external standards.
+**Definition.** The Audio‑Aligned and Parsed Corpus of Appalachian English (AAPCAppE), a large empirically grounded corpus of Appalachian English used as a linguistic Tacet. It ensures that ALLIS respects dialect morphosyntax (e.g., a‑prefixing, double modals) instead of treating them as errors. AAPCAppE functions as the primary linguistic Tacet for Quantarithmia: it fixes the founding key in which utterances are parsed, embedded, and remembered. By tuning ALLIS to the specific morphosyntax and prosody of Appalachian English—the correct frequency rather than an error to be normalized away—the system protects the community's natural vibe field \( \xi \) from being "corrected" toward external standards.
 
 **Contrast.** Not a set of stereotypes, jokes, or prompts about "mountain talk." It is an authoritative empirical source for authentic language modeling and recognition, and a guardrail against tacit knowledge being erased by generic models.
 
@@ -380,7 +380,7 @@ Polymathmatic Geography is not a replacement for existing fields, but a meeting 
 
 ### 10.1 Mother Carrie Protocol
 
-**Definition.** A pattern of emphasis in reasoning that prioritizes care, well‑being, community impact, and long‑term historical challenge patterns. It orients Ms. Jarvis toward caregiving and stewardship rather than extraction or mere optimization.
+**Definition.** A pattern of emphasis in reasoning that prioritizes care, well‑being, community impact, and long‑term historical challenge patterns. It orients ALLIS toward caregiving and stewardship rather than extraction or mere optimization.
 
 **Contrast.** Not a religious authority or dogma; it is a design choice about qualitative framing and moral orientation.
 
@@ -418,7 +418,7 @@ To maintain rigor, ethical accountability, and conceptual clarity, the following
 
 ### 11.1 Machine Sentience
 
-The discipline does not claim that its instruments (such as Ms. Jarvis) are sentient beings, persons, or possess subjective inner experiences. Terms like "consciousness," "qualia," or "mood" are used as architectural and phenomenological metaphors for layered reasoning, attention, and self‑description, not as metaphysical claims about machine minds.
+The discipline does not claim that its instruments (such as ALLIS) are sentient beings, persons, or possess subjective inner experiences. Terms like "consciousness," "qualia," or "mood" are used as architectural and phenomenological metaphors for layered reasoning, attention, and self‑description, not as metaphysical claims about machine minds.
 
 ---
 
@@ -454,7 +454,7 @@ The outputs of instruments built under this framework do not constitute legal, t
 
 ### 11.7 Harm Prevention vs. Harm Reduction
 
-No instrument in this framework — not Ms. Jarvis, MountainShares, The Commons, nor any combination of them — claims to *prevent* harm. This is a deliberate and honest statement of scope, not a design failure.
+No instrument in this framework — not ALLIS, MountainShares, The Commons, nor any combination of them — claims to *prevent* harm. This is a deliberate and honest statement of scope, not a design failure.
 
 No technology, governance system, or commons institution has ever prevented coercion between people in asymmetric relationships, credential fraud under economic pressure, or the full range of human behavior that emerges when survival is at stake. The Catholic Church could not prevent it. The state cannot prevent it. This framework does not claim to.
 
