@@ -1,6 +1,6 @@
 # Public API Overview
 
-This document summarizes the publicly documented endpoints exposed by the Ms. Jarvis system, grouped by function: gateway, consciousness, GIS, blockchain, background services, and autonomous learning. It is intended as a high-level map of capabilities; detailed schemas and examples are provided in the OpenAPI specification.
+This document summarizes the publicly documented endpoints exposed by the ALLIS system, grouped by function: gateway, consciousness, GIS, blockchain, background services, and autonomous learning. It is intended as a high-level map of capabilities; detailed schemas and examples are provided in the OpenAPI specification.
 
 ## Consciousness and Documentation
 
@@ -39,7 +39,7 @@ This document summarizes the publicly documented endpoints exposed by the Ms. Ja
 - `GET /storage/complete`:
   - Returns results of comprehensive storage audits.
 - `GET /data/inventory`:
-  - Summarizes public data assets known to Ms. Jarvis.
+  - Summarizes public data assets known to ALLIS.
 
 ## Autonomous learner APIs
 
