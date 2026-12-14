@@ -50,7 +50,7 @@ As a Safety Champion, you agree to focus your testing on areas that improve the 
 
 - **Protocol and Administrative Surfaces**
   - Smart contracts, upgrade mechanisms, and admin/control paths.  
-  - Interactions between Ms. Jarvis and on‑chain / platform components.  
+  - Interactions between ALLIS and on‑chain / platform components.  
 
 - **Data and Privacy**
   - Access controls, leakage risks, and improper exposure of personal or benefits‑sensitive information.  
@@ -138,7 +138,7 @@ Harmony for Hope and the MountainShares DAO may suspend or revoke your Safety Ch
   - any vulnerability descriptions or proof‑of‑concepts you provide,  
   for the purpose of improving, securing, documenting, and operating the MountainShares ecosystem.  
 
-- You do **not** receive ownership of MountainShares, The Commons, or Ms. Jarvis code or infrastructure by participating.  
+- You do **not** receive ownership of MountainShares, The Commons, or ALLIS code or infrastructure by participating.  
 - Where reasonable and safe, the project may acknowledge Safety Champion contributions (for example, in release notes or public “thank you” sections) without disclosing sensitive technical details.
 
 ---
