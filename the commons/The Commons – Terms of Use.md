@@ -88,7 +88,7 @@ The intended MountainShares DUNA or approved regulated entity, not H4H, is the p
 
 ## 5. User Content and Licenses
 
-Hosting licenses alone do not authorize paid sales, sublicensing, commercial reuse or secondary royalties. Separate rights-holder consent and commercial terms are required before heritage transactions.
+Hosting licenses alone do not authorize paid sales, sublicensing, commercial reuse or secondary royalties. Separate rights-holder consent and commercial terms are required before heritage transactions. Public Clio-linked heritage interpretation remains separate from commercial products. Before any commercial listing, document the rights holder, permitted use and attribution, any third-party permissions, authorized proceeds allocation, refund and dispute terms, and any expressly agreed secondary-sale rights. No historical research split or modeled royalty constitutes an executed license or entitlement. This provision does not amend existing rights-holder agreements.
 
 5.1 **User Content.** You retain ownership of content you create and post on The Commons, including text, images, videos, and other materials, subject to any licenses granted in this section.
 
