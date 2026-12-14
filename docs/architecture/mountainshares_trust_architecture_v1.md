@@ -1,4 +1,4 @@
-# MountainShares / Ms. Jarvis Trust Architecture v1.0
+# MountainShares / ALLIS Trust Architecture v1.0
 
 **Status:** Architecture Specification  
 **Authority:** Canonical design reference for pilot trust-boundary work  
@@ -63,7 +63,7 @@ Private User Vault -> Signed Vault Root -> Authorization Receipt
                   -> Projection Service -> Ms. Jarvis Reasoning -> Response Receipt
 ```
 
-> Ms. Jarvis does not possess user memory. Ms. Jarvis receives authorized projections of user memory.
+> ALLIS does not possess user memory. ALLIS receives authorized projections of user memory.
 
 Private records MUST be encrypted before content-addressed storage. Vault roots SHOULD be private by default. Public commitments MUST contain no plaintext private memory, predictable identifiers, wallet addresses, or other correlatable low-entropy values.
 
