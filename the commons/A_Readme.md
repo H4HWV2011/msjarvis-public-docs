@@ -1,5 +1,7 @@
 # The Commons
 
+> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Proposed economic amendments do not establish adopted terms, operational authorization, a current license or a contractual commitment. Historical changelog entries are retained.
+
 > *"The body is not a single institution but a distributed network of people and places, learning to think together about their own entangled space."*
 > — Use Cases, Ms. Allis Project
 
@@ -11,13 +13,15 @@ This folder contains the complete platform documentation: architecture, legal te
 
 ## What The Commons Is
 
+MountainShares is the intended member institution; MountainShares Commons is its participant-facing application. Phase 0 commissioning and authorized online-only tests; Phase 1 online commerce; Phase 2 in-person POS and routine ATM only after separate clearance; Phase 3 conditional EMS conversion and community benefit; Phase 4 intended independent governance handover. Application access is not financial-service authorization. External buyers may purchase online when enabled; EMS earning remains WV-only until approved state onboarding.
+
 The Commons is the daily-life interface of the entire system stack. Where MountainShares is the economic instrument and Ms. Allis is the analytical brain, The Commons is the **shared space** — the platform where:
 
 - Community members participate in governance, contribute to commons tasks, and earn recognition
 - Local businesses and organizations engage with the closed-loop economy
 - The Daily Life Game makes visible the care, mutual aid, and community work that conventional markets ignore
 - Government and university partners connect their institutional resources to community need
-- Benefits-sensitive participants engage safely, with guardrails that protect their eligibility for public support
+- Benefits-sensitive participants may use voluntary safeguards; eligibility decisions remain with applicable agencies
 
 The Commons is not a social media platform. It is a **governed community infrastructure** — designed with the same care for safety, accountability, and community sovereignty that shapes every other component of the system.
 
@@ -42,7 +46,7 @@ The Commons is not a social media platform. It is a **governed community infrast
 | [Privacy Policy.md](./Privacy%20Policy.md) | The full privacy policy — what data is collected, how it is used, how it is protected, who it is shared with, and what rights participants have over their own information. |
 | [Community Guidelines and Moderation Policy.md](./Community%20Guidelines%20and%20Moderation%20Policy.md) | The community norms, content standards, and moderation architecture — the difference between robust disagreement and harmful conduct, how violations are identified, and how sanctions are applied with proportionality and due process. |
 | [Risks and Limits.md](./Risks%20and%20Limits.md) | An honest accounting of what The Commons cannot do, what risks participants should understand, and where the boundaries of the platform's commitments lie. |
-| [BSA-Benefits‑Sensitive Accounts .md](./BSA-Benefits%E2%80%91Sensitive%20Accounts%20.md) | The Benefits-Sensitive Account architecture — how The Commons protects participants whose income includes SNAP, SSI, Medicaid, or other public benefits, ensuring participation never inadvertently triggers benefit loss or counting errors. |
+| [BSA-Benefits‑Sensitive Accounts .md](./BSA-Benefits%E2%80%91Sensitive%20Accounts%20.md) | The Benefits-Sensitive Account architecture — how The Commons protects participants whose income includes SNAP, SSI, Medicaid, or other public benefits, designed to reduce benefit-related risk without guaranteeing eligibility. |
 
 ### Community Roles and Culture
 
@@ -55,12 +59,14 @@ The Commons is not a social media platform. It is a **governed community infrast
 
 | Document | What It Contains |
 |---|---|
-| [Government Commons Node & Ms. Allis Partnership Overview.md](./Government%20Commons%20Node%20%26%20Ms.%20Allis%20Partnership%20Overview.md) | The framework for government agency partnerships — how county commissions, planning bodies, state agencies, and elected officials connect to The Commons as institutional nodes, sharing data and participating in governance without surrendering community sovereignty. |
+| [Government Commons Node & Ms. Allis Partnership Overview.md](./Government%20Commons%20Node%20%26%20Ms.%20Jarvis%20Partnership%20Overview.md) | The framework for government agency partnerships — how county commissions, planning bodies, state agencies, and elected officials connect to The Commons as institutional nodes, sharing data and participating in governance without surrendering community sovereignty. |
 | [University Commons Node Partnership Overview.md](./University%20Commons%20Node%20Partnership%20Overview.md) | The framework for university partnerships — how West Virginia University, New River Community and Technical College, and other academic institutions connect research capacity, student engagement, and institutional resources to The Commons and the communities it serves. |
 
 ---
 
 ## How to Read This Folder
+
+The April 2026 Sources of Funds PDF is retained as a historical business plan, not current financial or contractual authority. See [Program Rules – Parameter Tables](../mountainshares-dao/Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) for proposed fees, eligible treasury and net-receipt allocation. December research establishes neither realized returns, universal participation targets nor actual capital needs. Phase 2 $10 and Phase 3 activation-date IS/DGI volunteer-time value require all qualification conditions, including 300%/500% prospective dollar coverage and separate PMS backing.
 
 **If you are a community member or prospective participant**, start with:
 1. [registtraion language.md](./registtraion%20language.md) — what you are agreeing to, in plain language
@@ -68,11 +74,11 @@ The Commons is not a social media platform. It is a **governed community infrast
 3. [The Commons Gamification: The Daily Life Game.md](./The%20Commons%20Gamification%3A%20The%20Daily%20Life%20Game.md) — how your everyday contributions are recognized
 
 **If you are on public benefits (SNAP, SSI, Medicaid, etc.)**, start with:
-1. [BSA-Benefits‑Sensitive Accounts .md](./BSA-Benefits%E2%80%91Sensitive%20Accounts%20.md) — how The Commons protects your eligibility
+1. [BSA-Benefits‑Sensitive Accounts .md](./BSA-Benefits%E2%80%91Sensitive%20Accounts%20.md) — how safeguards may help manage eligibility risks
 2. [Risks and Limits.md](./Risks%20and%20Limits.md) — honest limits of the platform's protections
 
 **If you are a government agency or elected official**, start with:
-1. [Government Commons Node & Ms. Allis Partnership Overview.md](./Government%20Commons%20Node%20%26%20Ms.%20Allis%20Partnership%20Overview.md) — the partnership framework
+1. [Government Commons Node & Ms. Allis Partnership Overview.md](./Government%20Commons%20Node%20%26%20Ms.%20Jarvis%20Partnership%20Overview.md) — the partnership framework
 2. [Privacy Policy.md](./Privacy%20Policy.md) — data governance architecture
 
 **If you are a university or research partner**, start with:

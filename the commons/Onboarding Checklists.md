@@ -1,10 +1,12 @@
 # Onboarding Checklists
+
+> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Proposed economic amendments do not establish adopted terms, operational authorization, a current license or a contractual commitment. Historical changelog entries are retained.
 *(The Commons / MountainShares — Draft)*
 
 > **Program Notices for New Participants**
 >
 > - **Entity status:** Kidd's Technical Services ("KTS") is not yet a registered West Virginia LLC. All present KTS rights and obligations belong to Carrie Ann Kidd personally. KTS LLC formation is required before founder-side equity and IP-holding instruments take effect.
-> - **Money services:** The **MountainShares DAO/DUNA** — not Harmony for Hope, Inc. — is the licensee of record for the West Virginia Money Transmitter License and FinCEN MSB registration. H4H is the charitable program sponsor and legal operator of MountainShares but is not the money transmitter.
+> - **Money services:** The **MountainShares DAO/DUNA** — not Harmony for Hope, Inc. — is the intended licensee, subject to approval for the West Virginia Money Transmitter License and FinCEN MSB registration. H4H is the charitable program sponsor and legal operator of MountainShares but is not the money transmitter.
 > - **EMS:** Earned MountainShares (EMS) is a closed-loop community mutual-credit recognition. EMS confers no equity, ownership, or profit-participation rights. Securities-law treatment of EMS is under review by securities counsel; this document makes no representation as to whether EMS is or is not a security.
 > - **Volunteer time value:** When program materials reference a dollar value for volunteer or community contribution time, that figure is the **Independent Sector / Do Good Institute Value of Volunteer Time** — a BLS-derived rate published annually by Independent Sector and the Do Good Institute, not a federal or IRS rate. The current 2026 rate is **$36.14**.
 > - **Harmony for Hope** was established in 2011 and received 501(c)(3) status effective March 16, 2017.
@@ -12,6 +14,12 @@
 ---
 
 ## How to Become a Community Champion
+
+H4H acknowledges [Active Southern West Virginia's Community Captain program](https://activeswv.org/community-captains/) as an original influence on Community Champions and recognition practices, including founder-reported permission for notebook adaptation. This is historical attribution, not a current partnership or authority to republish proprietary materials.
+
+One EMS per verified qualifying hour; maximum 12 physical and 8 digital hours per person per day, 20 combined. No overlapping tasks or automatic credit for screen time, attendance or unverified interactions. Lifetime history remains separate from convertible units. Permanent recognition PNG/GIF badges have no monetary or redemption right.
+
+MountainShares is the intended member institution; MountainShares Commons is its participant-facing application. Phase 0 commissioning and authorized online-only tests; Phase 1 online commerce; Phase 2 in-person POS and routine ATM only after separate clearance; Phase 3 conditional EMS conversion and community benefit; Phase 4 intended independent governance handover. Application access is not financial-service authorization. External buyers may purchase online when enabled; EMS earning remains WV-only until approved state onboarding.
 
 - Read The Commons Terms of Use, Community Guidelines, and the Community Champion / Red Team Participation Agreement.
 - Create or log into your Commons account and complete basic profile setup.
@@ -24,6 +32,10 @@
 ---
 
 ## How to Become a Safety Champion Organization
+
+The intended MountainShares DUNA or approved regulated entity, not H4H, is the proposed money-services operator. Licensing, custody, registration, bond, AML and provider approvals must be documented. Current KTS corporate status and executed IP assignments/licenses require verification; June trade-name statements are historical.
+
+Registration is not approval for protected operations, financial services or sensitive data access. Paid testing requires a separate lawful agreement.
 
 - Identify an internal lead (person) who will serve as the primary Safety Champion.
 - Review: Community Guidelines, Community Champion Agreement, and Safety Champion Participation Agreement.

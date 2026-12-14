@@ -1,10 +1,12 @@
 # Participation Map — Roles and Documents
+
+> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Proposed economic amendments do not establish adopted terms, operational authorization, a current license or a contractual commitment. Historical changelog entries are retained.
 *(Draft for Discussion – Not Legal Advice)*
 
 > **Program Notices**
 >
 > - **Entity status:** Kidd's Technical Services ("KTS") is not yet a registered West Virginia LLC. All present KTS rights and obligations belong to Carrie Ann Kidd personally. KTS LLC formation is required before founder-side equity and IP-holding instruments take effect.
-> - **Money services:** The **MountainShares DAO/DUNA** — not Harmony for Hope, Inc. — is the licensee of record for the West Virginia Money Transmitter License and FinCEN MSB registration. H4H is the charitable program sponsor and legal operator of MountainShares but is not the money transmitter.
+> - **Money services:** The **MountainShares DAO/DUNA** — not Harmony for Hope, Inc. — is the intended licensee, subject to approval for the West Virginia Money Transmitter License and FinCEN MSB registration. H4H is the charitable program sponsor and legal operator of MountainShares but is not the money transmitter.
 > - **EMS:** Earned MountainShares (EMS) is a closed-loop community mutual-credit recognition. EMS confers no equity, ownership, or profit-participation rights. Securities-law treatment of EMS is under review by securities counsel; this document makes no representation as to whether EMS is or is not a security.
 > - **Harmony for Hope** was established in 2011 and received 501(c)(3) status effective March 16, 2017.
 
@@ -13,6 +15,10 @@ This overview maps the main participation roles in The Commons and MountainShare
 ---
 
 ## 1. Commons User
+
+MountainShares is the intended member institution; MountainShares Commons is its participant-facing application. Phase 0 commissioning and authorized online-only tests; Phase 1 online commerce; Phase 2 in-person POS and routine ATM only after separate clearance; Phase 3 conditional EMS conversion and community benefit; Phase 4 intended independent governance handover. Application access is not financial-service authorization. External buyers may purchase online when enabled; EMS earning remains WV-only until approved state onboarding.
+
+BSA is voluntary and private. No guarantee of tax exclusion or benefit eligibility. Preserve service history and participant choice; monetary conversion and award elections require informed consent and authorization. Nonfinancial recognition creates no new convertible EMS. No automatic surrender, forced conversion or monetary award. Lawful reporting and limited legally required disclosure remain applicable.
 
 ### Applicable Documents
 
@@ -50,6 +56,8 @@ This overview maps the main participation roles in The Commons and MountainShare
 
 ## 2. Phase 0 Participant (Invite-Only Beta)
 
+Development does not depend on recruitment; invitations and authorized activities remain controlled. No routine ATM or in-person POS.
+
 ### Applicable Documents
 
 - All documents applicable to Commons Users (above)
@@ -81,6 +89,10 @@ This overview maps the main participation roles in The Commons and MountainShare
 ---
 
 ## 3. Community Champion (Red Team Participant)
+
+H4H acknowledges [Active Southern West Virginia's Community Captain program](https://activeswv.org/community-captains/) as an original influence on Community Champions and recognition practices, including founder-reported permission for notebook adaptation. This is historical attribution, not a current partnership or authority to republish proprietary materials.
+
+One EMS per verified qualifying hour; maximum 12 physical and 8 digital hours per person per day, 20 combined. No overlapping tasks or automatic credit for screen time, attendance or unverified interactions. Lifetime history remains separate from convertible units. Permanent recognition PNG/GIF badges have no monetary or redemption right.
 
 ### Applicable Documents
 
@@ -149,6 +161,8 @@ This overview maps the main participation roles in The Commons and MountainShare
 
 ## 5. Merchant
 
+Online sellers and purchasers are distinct from Phase 2+ POS merchants. Outside buyers need not qualify as EMS earners. Affiliates and enterprise customers require separate agreements; no automatic governance or treasury rights.
+
 ### Applicable Documents
 
 - [MountainShares Terms and Conditions](../mountainshares-dao/Terms%20and%20Conditions.md) — Merchant provisions
@@ -175,7 +189,7 @@ This overview maps the main participation roles in The Commons and MountainShare
 
 ### What They Are Not
 
-- Not issuers, brokers, or financial intermediaries for MountainShares. Money-services activities associated with MountainShares — including payment transmission — are operated by the **MountainShares DAO/DUNA** as the licensee of record for the West Virginia Money Transmitter License and FinCEN MSB registration. Harmony for Hope, Inc. is the program sponsor but is not the money transmitter.
+- Not issuers, brokers, or financial intermediaries for MountainShares. Money-services activities associated with MountainShares — including payment transmission — are operated by the **MountainShares DAO/DUNA** as the intended licensee, subject to approval for the West Virginia Money Transmitter License and FinCEN MSB registration. Harmony for Hope, Inc. is the program sponsor but is not the money transmitter.
 - Not required to redeem M$ for USD on demand — redemption and cash-out processes are governed by Program Rules and payment partner terms.
 - Not entitled to governance voting rights solely by virtue of being a merchant (merchants who are also commons participants with a UEI follow the standard one-UEI-one-vote rule).
 - Not partners or co-owners of Harmony for Hope, the MountainShares DAO, or any underlying assets.
@@ -223,7 +237,7 @@ This overview maps the main participation roles in The Commons and MountainShare
 
 ### Applicable Documents
 
-- [Government Commons Node & Ms. Allis Partnership Overview](Government%20Commons%20Node%20%26%20Ms.%20Allis%20Partnership%20Overview.md)
+- [Government Commons Node & Ms. Allis Partnership Overview](Government%20Commons%20Node%20%26%20Ms.%20Jarvis%20Partnership%20Overview.md)
 - Node Operations MOU or inter-agency agreement between H4H, KTS (not yet a formed WV LLC; see Program Notice above), and the Agency
 - Data Sharing / Data Use Agreements (Agency ↔ H4H/KTS)
 - [The Commons – Terms of Use](The%20Commons%20%E2%80%93%20Terms%20of%20Use.md) and MountainShares Terms (for platform interaction)

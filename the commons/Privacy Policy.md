@@ -1,5 +1,7 @@
 # Polymathmatic Commons Context — Privacy in a Social–Economic–Digital Commons
 
+> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Proposed economic amendments do not establish adopted terms, operational authorization, a current license or a contractual commitment. Historical changelog entries are retained.
+
 The Commons is the primary entangled subject space for this Privacy Policy: a **social–economic–digital** commons where inhabitants’ behavior becomes data, and that data returns as geometry—dashboards, ledgers, maps, and governance surfaces that people can see, contest, and reshape.
 
 This Policy is part of a broader disciplinary frame:
@@ -68,6 +70,8 @@ In connection with MountainShares and The Commons, we may collect and maintain:
 
 ### 2.4 Sensitive and Special Categories of Data
 
+BSA status is voluntary and private; minimize collection, restrict access, and do not publicly display status or individual balances. Review aggregate metrics for small-cell and reidentification risks.
+
 In some cases, and only where permitted by law and Program design, we may collect:
 
 - Government‑issued identification data for identity verification (such as driver’s license details).  
@@ -115,6 +119,8 @@ We do **not** permit third parties to use personal data from this Program for un
 The only “data” that may be shared more broadly is the same **aggregated, de‑identified information** that is already made available to the public (for example, open data about total hours of commons work funded, regional adoption statistics, or KPI series that cannot reasonably be tied back to specific individuals).
 
 ### 4.3 Limited Sharing with Third Parties
+
+No routine disclosure of individual BSA status to partner agencies or the public. Necessary lawful disclosure, payment verification and authorized service providers are subject to applicable law and minimization. Public dashboards distinguish aggregate economic measures from individual records.
 
 We share identifiable information with third parties only in narrowly defined situations:
 

@@ -1,4 +1,6 @@
 # University Commons Node Partnership Overview
+
+> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Proposed economic amendments do not establish adopted terms, operational authorization, a current license or a contractual commitment. Historical changelog entries are retained.
 *(Draft for Discussion – Not Legal Advice)*
 
 This document describes how a university (the “University Partner”) could realistically participate in **The Commons** ecosystem as a **Commons Node Operator** and research collaborator. It is intended as a technical–policy overview for inclusion in public documentation and as a starting point for formal MOUs or agreements.
@@ -6,6 +8,10 @@ This document describes how a university (the “University Partner”) could re
 ---
 
 ## 0. Parties and Platform Components
+
+The intended MountainShares DUNA or approved regulated entity, not H4H, is the proposed money-services operator. Licensing, custody, registration, bond, AML and provider approvals must be documented. Current KTS corporate status and executed IP assignments/licenses require verification; June trade-name statements are historical.
+
+MountainShares is the intended member institution; MountainShares Commons is its participant-facing application. Phase 0 commissioning and authorized online-only tests; Phase 1 online commerce; Phase 2 in-person POS and routine ATM only after separate clearance; Phase 3 conditional EMS conversion and community benefit; Phase 4 intended independent governance handover. Application access is not financial-service authorization. External buyers may purchase online when enabled; EMS earning remains WV-only until approved state onboarding.
 
 - **Harmony for Hope, Inc. (“H4H”)**  
   A West Virginia nonprofit organization that operates **The Commons** social–economic–digital platform and the **MountainShares** rewards program.
@@ -182,6 +188,8 @@ The University is **not** expected to:
 
 ## 5. Data Sharing and Use Agreements
 
+No partnership, data access, IP license or research agreement is presumed. Executed agreements, consent and research-ethics review govern use; commercial services require their own approved terms.
+
 Formal collaboration will require one or more written agreements, likely including:
 
 - A **Data Sharing Agreement (DSA)** or **Data Use Agreement (DUA)** that specifies:
@@ -272,6 +280,8 @@ These terms should be reflected explicitly in the Node Operations MOU and any li
 ---
 
 ## 9. Benefits and ROI for Each Party
+
+See [Program Rules – Parameter Tables](../mountainshares-dao/Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) for proposed fees, eligible treasury and net-receipt allocation. December research establishes neither realized returns, universal participation targets nor actual capital needs. Phase 2 $10 and Phase 3 activation-date IS/DGI volunteer-time value require all qualification conditions, including 300%/500% prospective dollar coverage and separate PMS backing.
 
 ### 9.1 For Communities and Participants
 

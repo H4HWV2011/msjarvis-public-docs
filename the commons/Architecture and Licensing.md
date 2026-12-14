@@ -1,12 +1,14 @@
 # Architecture and Licensing
 
+> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Proposed economic amendments do not establish adopted terms, operational authorization, a current license or a contractual commitment. Historical changelog entries are retained.
+
 ## System Overview
 
 The MountainShares technology stack powers the MountainShares Commons (DUNA), providing the core technical infrastructure for the mutual-credit ledger, governance workflows, geospatial services, and community-facing applications.
 
 The system is designed so that:
 
-- community mutual credit (EMS and M$) remains benefits-safe inside the Commons, with its securities-law treatment under review by securities counsel, and
+- community mutual credit (EMS and M$) remains designed for benefits-sensitive participation; actual eligibility requires review, with its securities-law treatment under review by securities counsel, and
 - intellectual property, commercial operations, and founder-capital instruments reside on the Kidd's Technical Services (KTS) side, under separate agreements and applicable legal frameworks.
 
 This chapter describes the high-level architecture and the licensing relationships among Harmony for Hope, Inc. (H4H), the DUNA/MountainShares Commons, and KTS.
@@ -14,6 +16,10 @@ This chapter describes the high-level architecture and the licensing relationshi
 ---
 
 ## Entities and Roles
+
+The intended MountainShares DUNA or approved regulated entity, not H4H, is the proposed money-services operator. Licensing, custody, registration, bond, AML and provider approvals must be documented. Current KTS corporate status and executed IP assignments/licenses require verification; June trade-name statements are historical.
+
+MountainShares is the intended member institution; MountainShares Commons is its participant-facing application. Phase 0 commissioning and authorized online-only tests; Phase 1 online commerce; Phase 2 in-person POS and routine ATM only after separate clearance; Phase 3 conditional EMS conversion and community benefit; Phase 4 intended independent governance handover. Application access is not financial-service authorization. External buyers may purchase online when enabled; EMS earning remains WV-only until approved state onboarding.
 
 ### Harmony for Hope, Inc. (H4H)
 
@@ -125,6 +131,8 @@ Ownership of contributed content remains with the original owners except where e
 
 ## Licensing Relationships
 
+Enterprise software and support revenue requires executed arm's-length agreements, verified costs and nonprofit/commercial separation. Participation confers no data access, IP transfer or right to commercialize creators' work. Heritage sales require separate rights-holder clearance and approved terms.
+
 ### KTS to H4H
 
 KTS licenses ALLIS, GBIM, and related proprietary components to H4H under one or more agreements that may include:
@@ -171,7 +179,7 @@ Over time, the relationship is expected to:
 
 This architecture and licensing structure is designed so that:
 
-- community mutual credit (EMS and M$) remains benefits-safe inside the Commons, with its securities-law treatment under review by securities counsel,
+- community mutual credit (EMS and M$) remains designed for benefits-sensitive participation; actual eligibility requires review, with its securities-law treatment under review by securities counsel,
 - participant EMS and M$ balances are not equity,
 - no founder equity is created inside H4H-administered programs, the DUNA, or EMS accounts,
 - any appreciating founder instrument exists solely on the KTS side, under appropriate legal frameworks.

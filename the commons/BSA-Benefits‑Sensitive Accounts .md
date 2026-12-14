@@ -1,5 +1,7 @@
 # Benefits-Sensitive Accounts (BSA) — Plain Language Notice
 
+> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Proposed economic amendments do not establish adopted terms, operational authorization, a current license or a contractual commitment. Historical changelog entries are retained.
+
 *(Draft — For Discussion, Not Legal Advice — Pending Benefits Attorney Review Before Phase 1 Activation)*
 
 **Version:** 4.1
@@ -8,7 +10,7 @@
 **Scope:** West Virginia statewide — all phases
 **Related documents:** [Program Rules](../mountainshares-dao/MountainShares%20Program%20Rules(Draft).md), [Program Rules – Parameter Tables](../mountainshares-dao/Program%20Rules%20%E2%80%93%20Parameter%20Tables.md), [Phase 1 Specification](../mountainshares-dao/MountainShares%20Phase%201%3A%20Economic%20Safety%20Specification.md), [Complete System Overview](../mountainshares-dao/MountainShares%3A%20Complete%20System%20Overview%20and%20Benefits.md), [Funder Overview](../mountainshares-dao/MountainShares%20Funder%20Overview%20.md)
 
-> **Entity Status Notice:** Kidd's Technical Services ("KTS") is not yet a registered West Virginia LLC and has no EIN. No part of MountainShares — including EMS recognition, M$ balances, or any BSA account feature — creates a founder equity path through H4H or community EMS. The three-box structure (H4H / Commons / KTS) is maintained as a hard architectural constraint.
+ > **Entity Status Notice:** June 2026 trade-name statements are historical; current KTS corporate status and executed assignments require verification.
 
 > **Server Location Notice:** The operational server cluster and Ms. Allis / ALLIS node for H4H and MountainShares Commons is located at **704 Main Street, Mount Hope, West Virginia 25880** (Fayette County Community Arts Center).
 
@@ -37,6 +39,10 @@ You may ask to have your account designated as a **Benefits-Sensitive Account (B
 
 ## 2. What EMS Is — And What It Is Not
 
+One EMS per verified qualifying hour; maximum 12 physical and 8 digital hours per person per day, 20 combined. No overlapping tasks or automatic credit for screen time, attendance or unverified interactions. Lifetime history remains separate from convertible units. Permanent recognition PNG/GIF badges have no monetary or redemption right.
+
+BSA is voluntary and private. No guarantee of tax exclusion or benefit eligibility. Preserve service history and participant choice; monetary conversion and award elections require informed consent and authorization. Nonfinancial recognition creates no new convertible EMS. No automatic surrender, forced conversion or monetary award. Lawful reporting and limited legally required disclosure remain applicable.
+
 Understanding EMS correctly is the most important protection available to benefits-sensitive participants. EMS is not what it might appear to be at first glance.
 
 **EMS (Earned MountainShares) is a recognition credit for verified community contribution — one credit per verified hour.**
@@ -61,9 +67,9 @@ It is **not:**
 
 | Phase | EMS Buying-Power Rate | Condition for Activation |
 |---|---|---|
-| **Phase 1 (current)** | 1 EMS = $1.00 USD equivalent | Default — active now |
+| **Phase 0/1** | Baseline recognition only; vaulted | No monetary EMS conversion |
 | **Phase 2** | 1 EMS = $10.00 USD equivalent | Treasury Reserve Solvency Ratio ≥ 300% for 2+ consecutive quarters; all transition costs paid; automatic reversion if ratio falls below 300% |
-| **Phase 3** | 1 EMS = **FVSR** in effect on Phase 3 activation date (current 2026 rate: $36.14) | Treasury Reserve Solvency Ratio ≥ 500% for 2+ consecutive quarters; all prior-phase costs paid; automatic reversion if ratio falls below 500% |
+| **Phase 3** | 1 EMS = **FVSR** in effect on Phase 3 activation date (April 2026 preliminary 2025 reference: $36.14) | Treasury Reserve Solvency Ratio ≥ 500% for 2+ consecutive quarters; all prior-phase costs paid; automatic reversion if ratio falls below 500% |
 
 No participant — BSA-flagged or otherwise — holds a vested right to Phase 2 or Phase 3 buying-power rates. The higher rates activate only if the treasury achieves the required threshold and remain active only as long as the treasury maintains it. If the treasury falls below the threshold, the system automatically reverts. This is not a risk — it is the safety architecture.
 
@@ -95,10 +101,14 @@ For BSA participants, the most important rule is the **monthly loading cap** —
 
 ## 4. How BSA Protections Work in Each Phase
 
+MountainShares is the intended member institution; MountainShares Commons is its participant-facing application. Phase 0 commissioning and authorized online-only tests; Phase 1 online commerce; Phase 2 in-person POS and routine ATM only after separate clearance; Phase 3 conditional EMS conversion and community benefit; Phase 4 intended independent governance handover. Application access is not financial-service authorization. External buyers may purchase online when enabled; EMS earning remains WV-only until approved state onboarding.
+
+Loading caps are proposed controls, not safe-harbor resource thresholds. No routine ATM in Phase 0/1; lawful refund rights remain.
+
 ### Phase 1 — Current Operation
 
 ```
-EMS status: Vaulted recognition credits. Non-taxable under time banking framework (benefits-counsel review applies; no MountainShares-specific PLR). Not income. Not assets.
+EMS status: Vaulted recognition credits. Tax and benefit treatment requires individual review; no MountainShares-specific ruling or exemption established.
 M$ status: Prepaid stored value. Your own deposited money. Subject to BSA loading cap.
 Conversion: EMS → M$ conversion available within program caps, but does not activate Phase 2 rates.
 BSA loading cap: Active. Defaults to protect SSI $2,000 individual asset limit.
@@ -127,12 +137,12 @@ BSA protection in Phase 2: Benefits counselor referral displayed prominently bef
 - You can disable BSA status if you are no longer receiving benefits and proceed without the referral prompts
 - Staged conversion support: the system allows you to schedule partial conversions across months
 
-**Income arises at conversion, not at earning.** Vaulted EMS that you have not converted is not income and is not a countable asset under the time banking framework. The moment you elect to convert EMS to M$ or cash — that is when income may arise, and that is when you must consider your benefits program rules. Benefits-counsel review applies; no MountainShares-specific Private Letter Ruling has been obtained.
+**Tax and benefits treatment depends on the facts and applicable rules.** Earning, holding, conversion and distributions may have distinct consequences; obtain qualified advice before relying on an exclusion. Benefits-counsel review applies; no MountainShares-specific Private Letter Ruling has been obtained.
 
 ### Phase 3 — Conditional on Higher Treasury Threshold
 
 ```
-EMS buying-power rate: 1 EMS = FVSR in effect on Phase 3 activation date (current 2026 rate: $36.14)
+EMS buying-power rate: 1 EMS = FVSR in effect on Phase 3 activation date (April 2026 preliminary 2025 reference: $36.14)
 Condition: Treasury Reserve Solvency Ratio ≥ 500% for 2+ consecutive quarters; all prior-phase costs paid
 Conversion: Same user-choice framework as Phase 2 — you control all, some, or none
 60-day advance notice: Sent to all BSA participants before any Phase 3 distribution event
@@ -163,7 +173,7 @@ No verification required. No paperwork. No waiting.
 - System throttles loading automatically as you approach the cap
 - Phase 2 and Phase 3 conversion prompts include prominent benefits counselor referrals
 - Phase 3 advance notices are sent to you 60 days before any distribution event
-- EMS vaulted credits are never capped — you can log unlimited hours; they remain in the recognition ledger
+- Lifetime verified history is uncapped; new issuance is limited to 12 physical and 8 digital hours daily, combined 20.
 - You are not restricted from participating in any Commons activity
 
 **When you disable BSA protections:**
@@ -178,14 +188,16 @@ No verification required. No paperwork. No waiting.
 
 ## 6. The EMS Recognition Bonus — Phase 3 Option for BSA Participants
 
+BSA is voluntary and private. No guarantee of tax exclusion or benefit eligibility. Preserve service history and participant choice; monetary conversion and award elections require informed consent and authorization. Nonfinancial recognition creates no new convertible EMS. No automatic surrender, forced conversion or monetary award. Lawful reporting and limited legally required disclosure remain applicable.
+
 The EMS Recognition Bonus is a Phase 3 election designed specifically for participants who need to avoid receiving income or countable assets at a distribution event.
 
 When a Phase 3 distribution event fires, BSA participants are offered the option to elect the EMS Recognition Bonus **instead of** receiving M$ or USD.
 
 **What the EMS Recognition Bonus is:**
-- A permanent addition to your recognition hours in the EMS ledger
+- A permanent nonfinancial PNG/GIF badge and separate service-history record, not an addition to convertible EMS
 - Not M$, not USD, not a cash equivalent
-- Not income and not a countable asset under the time banking framework — income and asset treatment is under benefits-counsel review; no MountainShares-specific Private Letter Ruling has been obtained
+- No redemption or monetary value is intended; individual income and asset treatment remains subject to review.
 - Irrevocable per event — once you elect the EMS Recognition Bonus for a specific distribution event, that election cannot be reversed
 
 **When to consider it:**
@@ -205,7 +217,7 @@ When a Phase 3 distribution event fires, BSA participants are offered the option
 
 **Scenario 1: You receive SSI and want to participate safely in Phase 1**
 - Enable BSA protections in account settings
-- Log unlimited community contribution hours — vaulted EMS does not count as income or assets under the time banking framework (benefits-counsel review applies)
+- Log verified qualifying hours within daily limits; preserve lifetime recognition separately. Benefit and tax treatment requires review.
 - Load small amounts of M$ for local shopping (system enforces the BSA cap automatically)
 - Your vaulted EMS hours accumulate in the recognition ledger — building Participation Weight for Phase 3 — without creating any financial exposure
 
@@ -227,7 +239,7 @@ When a Phase 3 distribution event fires, BSA participants are offered the option
 - Your projected allocation is displayed: 200 EMS × Phase 3 FVSR rate
 - You are currently on SSI; you call your benefits counselor
 - Counselor advises: take the EMS Recognition Bonus this event; plan a staged cash conversion starting next year after a planned income change
-- You elect the EMS Recognition Bonus for this event — the hours are permanently added to your recognition ledger, no income created
+- You may elect a permanent nonfinancial badge after informed review; no convertible EMS is added and no income exclusion promised.
 - Next year, when your situation changes, you work with your counselor on a staged conversion plan
 
 ---
@@ -250,7 +262,7 @@ When a Phase 3 distribution event fires, BSA participants are offered the option
 - Control how SSA, WV DHHR, HUD, or any federal or state agency treats MountainShares activity in your individual case
 - Guarantee that participation will not affect your benefits — the system is designed for safety, but your caseworker and your benefits program rules have final authority
 - Provide legal advice or benefits eligibility determinations
-- Verify your benefits status (H4H does not ask, does not check, and does not report)
+- Verify your benefits status (H4H does not routinely request or verify benefits status; legally required disclosures remain applicable)
 
 **You remain responsible for:**
 - Understanding your own benefits program rules and asset/income limits
@@ -265,7 +277,7 @@ When a Phase 3 distribution event fires, BSA participants are offered the option
 Your BSA status is:
 - Stored in your private account settings — accessible only to you and H4H compliance
 - Never shared with other Commons members — no participant can see your BSA flag
-- Never reported to any government agency — H4H does not verify benefits, does not report to SSA or WV DHHR
+- Not routinely disclosed to agencies; lawful disclosure and reporting duties remain.
 - Never sold or shared with any third party
 - Logged in your private account audit trail — you can see every change you made and when
 

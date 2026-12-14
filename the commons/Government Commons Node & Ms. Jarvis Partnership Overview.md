@@ -1,14 +1,20 @@
 # Government Commons Node & Ms. Allis Partnership Overview
 
+> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Proposed economic amendments do not establish adopted terms, operational authorization, a current license or a contractual commitment. Historical changelog entries are retained.
+
 *(Draft for Discussion – Not Legal Advice)*
 
 This document describes how a government agency (the "Agency Partner") could participate in **The Commons** ecosystem and the **Ms. Allis / GBIM** platform as a **Government Commons Node Operator**. It is intended as a technical–policy overview for inclusion in public documentation and as a starting point for formal MOUs, data-sharing agreements, and procurement/legal review.
 
-> **Entity Status Notice:** Kidd's Technical Services ("KTS") is not yet a registered West Virginia LLC and has no EIN. References to "KTS" in this document mean Carrie Ann Kidd personally, operating under that trade name. Formation of the WV LLC is the gating step before KTS-side equity, ALLIS IP holding, and capitalization instruments take legal effect.
+ > **Entity Status Notice:** June 2026 trade-name statements are historical; current KTS corporate status and executed assignments require verification.
 
 ---
 
 ## 0. Parties and Platform Components
+
+The intended MountainShares DUNA or approved regulated entity, not H4H, is the proposed money-services operator. Licensing, custody, registration, bond, AML and provider approvals must be documented. Current KTS corporate status and executed IP assignments/licenses require verification; June trade-name statements are historical.
+
+MountainShares is the intended member institution; MountainShares Commons is its participant-facing application. Phase 0 commissioning and authorized online-only tests; Phase 1 online commerce; Phase 2 in-person POS and routine ATM only after separate clearance; Phase 3 conditional EMS conversion and community benefit; Phase 4 intended independent governance handover. Application access is not financial-service authorization. External buyers may purchase online when enabled; EMS earning remains WV-only until approved state onboarding.
 
 - **Harmony for Hope, Inc. ("H4H")**
   A West Virginia nonprofit organization, established 2011, 501(c)(3) effective March 16, 2017, that operates **The Commons** social–economic–digital platform and the **MountainShares** rewards program.
@@ -201,6 +207,8 @@ The Agency is not expected to:
 
 ## 5. Agreements and Legal Instruments
 
+No agency partnership, data access, revenue arrangement or software license is established by this overview. Implementation requires executed scope, authorized data use and institutional approval.
+
 A Government Node collaboration typically relies on several written instruments, for example:
 
 - **Data Sharing / Data Use Agreements (DSA/DUA)**
@@ -300,6 +308,8 @@ All of this should be specified in the Node Operations MOU and licensing terms, 
 ---
 
 ## 9. Benefits and ROI for Each Party
+
+See [Program Rules – Parameter Tables](../mountainshares-dao/Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) for proposed fees, eligible treasury and net-receipt allocation. December research establishes neither realized returns, universal participation targets nor actual capital needs. Phase 2 $10 and Phase 3 activation-date IS/DGI volunteer-time value require all qualification conditions, including 300%/500% prospective dollar coverage and separate PMS backing.
 
 ### 9.1 For Agencies
 

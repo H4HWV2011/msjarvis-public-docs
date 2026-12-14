@@ -1,5 +1,7 @@
 # Polymathmatic Commons Context — The Commons as the Primary Entangled Subject Space
 
+> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Proposed economic amendments do not establish adopted terms, operational authorization, a current license or a contractual commitment. Historical changelog entries are retained.
+
 The Commons is the primary entangled subject space for these Terms: a **social–economic–digital** commons where inhabitants' behavior becomes data, and that data returns as geometry—interfaces, feeds, dashboards, and governance surfaces that people can see, contest, and reshape.
 
 These Terms are part of a broader disciplinary frame:
@@ -47,6 +49,10 @@ This document is a working draft intended solely for internal review, academic u
 
 ## 3. Platform Description and Relationship to MountainShares
 
+MountainShares is the intended member institution; MountainShares Commons is its participant-facing application. Phase 0 commissioning and authorized online-only tests; Phase 1 online commerce; Phase 2 in-person POS and routine ATM only after separate clearance; Phase 3 conditional EMS conversion and community benefit; Phase 4 intended independent governance handover. Application access is not financial-service authorization. External buyers may purchase online when enabled; EMS earning remains WV-only until approved state onboarding.
+
+The intended MountainShares DUNA or approved regulated entity, not H4H, is the proposed money-services operator. Licensing, custody, registration, bond, AML and provider approvals must be documented. Current KTS corporate status and executed IP assignments/licenses require verification; June trade-name statements are historical.
+
 3.1 **The Commons Platform.** The Commons provides tools for:
 
 - Discovering and participating in community events, educational offerings, and cultural programs.
@@ -81,6 +87,8 @@ This document is a working draft intended solely for internal review, academic u
 ---
 
 ## 5. User Content and Licenses
+
+Hosting licenses alone do not authorize paid sales, sublicensing, commercial reuse or secondary royalties. Separate rights-holder consent and commercial terms are required before heritage transactions.
 
 5.1 **User Content.** You retain ownership of content you create and post on The Commons, including text, images, videos, and other materials, subject to any licenses granted in this section.
 
@@ -121,6 +129,8 @@ Additional technical details about how IPFS, encryption, and immutable logs are 
 ---
 
 ## 7. Data, Privacy, and Security
+
+BSA is voluntary and private. No guarantee of tax exclusion or benefit eligibility. Preserve service history and participant choice; monetary conversion and award elections require informed consent and authorization. Nonfinancial recognition creates no new convertible EMS. No automatic surrender, forced conversion or monetary award. Lawful reporting and limited legally required disclosure remain applicable.
 
 7.1 **Privacy Policy.** Our separate **Privacy Policy** describes what information we collect, how we use it, and your choices. The Privacy Policy is incorporated by reference into these Commons Terms.
 
