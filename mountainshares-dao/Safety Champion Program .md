@@ -1,5 +1,7 @@
 # Safety Champion Program
 
+> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Financial functions require separate qualification and authorization. December economic parameters are proposed for institutional review, not an effective tariff, executed contract, proven financial performance or license. Historical versions and changelog entries are preserved.
+
 > **Disciplinary Context: Appalachian Economic Commons**
 > This document instantiates Polymathmatic Geography principles P1, P9, P16, and related axioms for the Appalachian economic commons:
 > - **P1 – Every where is entangled / Leakage and enclosure:** Safety failures in one part of the system — a misconfigured reserve cap, a flawed Ms. Allis response to a benefits-sensitive participant, an outdated resource in a rural county — propagate through the whole commons. Community and Safety Champions make the entanglement visible and correctable.
@@ -12,17 +14,19 @@
 **Scope:** West Virginia statewide — Phase 1 operational, Phase 2 and Phase 3 forward-looking
 **Related documents:** [DAO Governance Charter](MountainShares%20DAO%20Governance%20Charter.md), [Audit and Risk Management Plan](Audit%20and%20Risk%20Management%20Plan.md), [Phase 1 Specification](MountainShares%20Phase%201%3A%20Economic%20Safety%20Specification.md), [KPI Specification v3.0](MountainShares%20KPI%20Specification.md), [Complete System Overview](MountainShares%3A%20Complete%20System%20Overview%20and%20Benefits.md)
 
-> **Entity Status Notice:** Kidd's Technical Services ("KTS") is not yet a registered West Virginia LLC and has no EIN. References to "KTS" in this document mean Carrie Ann Kidd personally, operating under that trade name. No part of Champion recognition or EMS credit creates a founder equity path through H4H or community EMS.
+ > **Entity Status Notice:** June 2026 instruments describe KTS as an individual trade name; the December portfolio identifies separate KTS corporate records. Current registration, assignment and executed licensing require documentary confirmation.
 
 > **Server Location Notice:** The operational server cluster and Ms. Allis / ALLIS node for H4H and MountainShares Commons is located at **704 Main Street, Mount Hope, West Virginia 25880** (Fayette County Community Arts Center).
 
-> **Money-Services Notice:** The MountainShares DAO/DUNA — not H4H — is the licensee of record for money-services activities associated with MountainShares, including the West Virginia Money Transmitter License (WV MTL), the FinCEN MSB registration, the required surety bond, BSA/AML compliance program obligations, and the cash-out rails. H4H is the charitable program sponsor and legal operator of MountainShares but is not the money transmitter. All payment flows, fund custody, and regulatory money-services obligations run through the MountainShares DAO/DUNA as licensee.
+ > **Money-Services Notice:** MountainShares through its intended DUNA or approved regulated entity is the proposed money-services operator, not H4H. No current license, registration, bond, custody or processor approval is asserted.
 
 > **EMS Recognition — Governing Rule:** EMS credits earned through Champion work are recognition credits for verified community contribution. Community EMS holders receive no equity, ownership, or profit-participation rights in H4H or KTS. Securities-law treatment of EMS is under review by securities counsel; this document makes no representation as to whether EMS is or is not a security. Phase-based EMS buying-power expansion rates are inactive unless and until the applicable Treasury Reserve Solvency Ratio threshold has been cleared (300% for Phase 2; 500% for Phase 3) and all formation and transition costs have been paid. No Champion holds a vested appreciation right prior to threshold clearance.
 
 ---
 
 ## 1. Purpose and Design Intent
+
+Active Southern West Virginia's [Community Captain program](https://activeswv.org/community-captains/) informed H4H's Community Champions approach, including founder-reported permission to adapt the notebook for artists and musicians. Existing historical acknowledgment is retained. This is program lineage, not a current partnership, approval or financial endorsement.
 
 The Safety Champion Program creates a structured, recognized path for West Virginians and WV-grounded institutions to move from system users to active co-stewards of MountainShares, The Commons, and Ms. Allis. It is the primary mechanism by which the system remains accountable to the communities it serves rather than to external benchmarks, remote reviewers, or generic AI-safety frameworks that were not designed with Appalachian economic realities in mind.
 
@@ -65,7 +69,7 @@ Community Champion work is verified community labor. It is recognized as follows
 | Governance voice | Direct reporting channel to the Steward team | Reports are not routed through general community comment; they receive a designated response SLA |
 | Participation Weight | Champion months count toward Phase 3 Participation Weight accumulation | Sustained Champion participation builds Phase 3 eligibility on the same terms as all participation |
 
-EMS earned through Champion work is not wages and not employment income. It is commons contribution recognition, subject to all governing EMS rules. Securities-law treatment of EMS is under review by securities counsel; this document makes no representation as to whether EMS is or is not a security. Any benefits or tax consequences of EMS recognition are under benefits-counsel review; no MountainShares-specific PLR has been obtained.
+EMS is intended as contribution recognition rather than wages; actual labor and tax classification requires counsel review. It is commons contribution recognition, subject to all governing EMS rules. Securities-law treatment of EMS is under review by securities counsel; this document makes no representation as to whether EMS is or is not a security. Any benefits or tax consequences of EMS recognition are under benefits-counsel review; no MountainShares-specific PLR has been obtained.
 
 ### 2.4 Scope and Limitations
 
@@ -154,6 +158,8 @@ Non-sensitive summaries of Champion reports, findings, and Steward team response
 ---
 
 ## 5. EMS Recognition Governance for Champion Work
+
+One EMS per verified qualifying WV hour, at most 12 physical and 8 digital hours per person per day, 20 combined. No double counting or automatic credit for screen time; lifetime history remains uncapped. Outside-WV earning requires separate state onboarding. Permanent PNG/GIF recognition does not create a redeemable balance. Paid testing requires separate lawful contracts; no duplicate compensation or recognition. Actual labor, tax and benefits classification requires review.
 
 Champion work EMS recognition follows all governing EMS rules without exception. Key constraints:
 

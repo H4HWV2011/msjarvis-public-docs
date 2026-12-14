@@ -1,5 +1,7 @@
 # Audit and Risk Management Plan
 
+> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Financial functions require separate qualification and authorization. December economic parameters are proposed for institutional review, not an effective tariff, executed contract, proven financial performance or license. Historical versions and changelog entries are preserved.
+
 > **Disciplinary Context: Appalachian Economic Commons**
 > This document instantiates Polymathmatic Geography principles P1, P9, P16, and related axioms for the Appalachian economic commons:
 > - **P1 – Every where is entangled / Leakage and enclosure:** Sections 2.1, 3.1, and 4 treat treasury health, reserve ratios, and risk registers as coupled with community well-being, making financial flows and misconfiguration risks explicit.
@@ -17,7 +19,7 @@
 > **DRAFT – AUDIT AND RISK PLAN**
 > This Plan outlines the intended audit cadence, monitoring, and incident response framework for the MountainShares Program and associated systems. It is a non-binding reference document for internal use, governance discussion, and legal/compliance review. It must be reviewed and approved by qualified legal counsel before any production reliance.
 
-> **Entity Status Notice:** Kidd's Technical Services ("KTS") is not yet a registered West Virginia LLC and has no EIN. References to "KTS" in this document mean Carrie Ann Kidd personally, operating under that trade name. Formation of the WV LLC is the gating step before founder equity, ALLIS IP holding, and KTS-side capitalization instruments take legal effect. No provision of this Plan creates a founder equity path through H4H or community EMS.
+ > **Entity Status Notice:** June 2026 instruments describe KTS as an individual trade name; the December portfolio identifies separate KTS corporate records. Current registration, assignment and executed licensing require documentary confirmation.
 
 > **Server Location Notice:** The operational server cluster and Ms. Allis / ALLIS node for H4H and MountainShares Commons is located at **704 Main Street, Mount Hope, West Virginia 25880** (Fayette County Community Arts Center).
 
@@ -26,9 +28,9 @@
 >
 > **Operational Reserve Ratio** = Treasury USDC Reserve ÷ Total Outstanding Spendable PMS (M$)
 >
-> **Treasury Reserve Solvency Ratio** = Treasury Reserve ÷ (Total Outstanding EMS + Total Outstanding M$)
+> **Treasury Reserve Solvency Ratio** = eligible liquid Treasury Reserve ÷ prospective dollar exposure (Parameter Tables §2.1)
 >
-> Phase 2 EMS buying-power expansion (1 EMS = $10) requires Treasury Reserve Solvency Ratio ≥ 300%. Phase 3 buying-power expansion (1 EMS = FVSR, currently $36.14 for 2026) requires Treasury Reserve Solvency Ratio ≥ 500%. If either metric falls below its applicable threshold, the system automatically reverts to prior-phase parameters. No governance vote can override a reversion trigger.
+> Phase 2 EMS buying-power expansion (1 EMS = $10) requires Treasury Reserve Solvency Ratio ≥ 300%. Phase 3 buying-power expansion (1 EMS = FVSR, April 2026 preliminary 2025 reference: $36.14) requires Treasury Reserve Solvency Ratio ≥ 500%. If either metric falls below its applicable threshold, the system automatically reverts to prior-phase parameters. No governance vote can override a reversion trigger.
 
 ---
 
@@ -49,12 +51,18 @@ The Audit and Risk Management Plan is designed to:
 
 ### 2.1 Financial and Treasury Audits
 
+December review parameters: loads and online purchases 2.55% each (2.00% standard + 0.55% direct reserve); in-person POS 1.85% from Phase 2; internal transfers 0.25% when enabled; ATM $1.25 direct reserve receipt before costs from Phase 2. Shared net receipts after applicable external costs: H4H 30%, MSDUNA treasury 30%, development 14.75%, developer 0.25%, community programs 10%, community projects 15%. Protected principal, seller proceeds and restricted funds are excluded. Existing connectivity obligations require express reconciliation before reallocating dedicated funds. See [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4.
+
+Eligible liquid treasury divided by prospective dollar exposure: outstanding ordinary and locked founder EMS multiplied by the applicable rate, plus outstanding PMS principal. Separate 100% PMS backing; held bond security and loan principal excluded from eligible liquid treasury. Phase 2 $10/EMS and 300%; Phase 3 activation-date IS/DGI volunteer-time reference and 500%. Operating liquidity is a separate test.
+
+Audit account-level liquidity, payment costs, task issuance, locked/released founder EMS and qualifying months separately.
+
 **Scope:**
 - Backing assets — treasury USDC balances, bank accounts, custodial accounts
 - Operational Reserve Ratio calculations, band assignments, and reporting
 - Treasury Reserve Solvency Ratio calculations and phase-gate verification
 - Fee flows — load fees, merchant fees, transfer fees, ATM/refund fees, supplemental treasury assessment
-- Fee revenue allocation accuracy across all five buckets (H4H Operations 30%, Treasury Reserve 30%, Platform Development 15%, Community Connectivity – Operations 15%, Community Connectivity – Infrastructure 10%) plus the +0.55% supplemental; Community Connectivity buckets 4 and 5 combined represent 25% of fee revenue dedicated to public-good connectivity programs and infrastructure that are permanently available and never paywalled
+- Fee revenue allocation accuracy across six proposed net-receipt accounts, direct reserve components and restricted receipts; reconcile existing dedicated connectivity obligations before any reallocation.
 - PMS load and cash-out records
 - Regulatory Compliance Reserve Draw requests and deferral queue status
 - Annual Regulatory Compliance Budget submissions and approvals
@@ -132,6 +140,8 @@ The Audit and Risk Management Plan is designed to:
 
 ### 2.5 Benefits-Sensitive Account (BSA) Compliance Review
 
+Verify voluntary private designation, informed elections, lawful disclosure, nonfinancial badges, and no automatic forfeiture or conversion. No guarantee of benefits exclusion.
+
 Given the critical importance of protecting participants who receive means-tested public benefits, BSA compliance receives its own audit track.
 
 **Scope:**
@@ -149,6 +159,8 @@ Given the critical importance of protecting participants who receive means-teste
 ## 3. Monitoring and Early Warning
 
 ### 3.1 Automated Monitoring (Ms. Allis and Phase Management Controller)
+
+Publish aggregate net receipts, costs, eligible reserve, prospective exposure, account liquidity, reason for reversion and recovery progress. Recompute lower-phase exposure before fallback.
 
 Ms. Allis performs the following checks continuously or on defined intervals:
 
@@ -382,7 +394,7 @@ Any material changes are documented with version numbers, dates, and a brief cha
 ## Appendix A: Definitions
 
 - **Operational Reserve Ratio:** Treasury USDC Reserve ÷ Total Outstanding Spendable PMS (M$). Governs day-to-day transaction safety, per-user caps, and commerce features.
-- **Treasury Reserve Solvency Ratio:** Treasury Reserve ÷ (Total Outstanding EMS + Total Outstanding M$). Governs EMS buying-power expansion and is the primary phase gate.
+- **Treasury Reserve Solvency Ratio:** eligible liquid Treasury Reserve ÷ prospective dollar exposure (Parameter Tables §2.1). Governs EMS buying-power expansion and is the primary phase gate.
 - **FVSR (Volunteer Time Value Rate):** The Independent Sector / Do Good Institute Value of Volunteer Time — a BLS-derived rate published annually by Independent Sector and the Do Good Institute. Not a federal or IRS rate. The Phase 3 EMS buying-power rate is the FVSR in effect on Phase 3 activation — not at document publication. The current rate (2026) is $36.14.
 - **Community Connectivity Buckets:** Fee buckets 4 (Community Connectivity – Operations, 15%) and 5 (Community Connectivity – Infrastructure, 10%), together representing 25% of fee revenue dedicated to public-good connectivity programs and infrastructure permanently available to all participants and never paywalled.
 - **Phase Management Controller:** The automated system component that enforces hard triggers, reversion cascades, and reserve-band parameter adjustments. Non-overridable by any governance vote at any threshold.
