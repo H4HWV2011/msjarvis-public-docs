@@ -30,7 +30,7 @@ The chapters are the lessons. The system is the evidence that the lessons are re
 
 ## What Ms. Allis Is
 
-Ms. Allis is an **artificial learning and locations intelligence** — an AI that thinks geographically, learns from and for a specific community, and is constitutionally accountable to the people it serves.
+Ms. Allis is an **administrative learning and location intelligence system** — an AI that thinks geographically, learns from and for a specific community, and is constitutionally accountable to the people it serves.
 
 She is not a chatbot. She is not a platform. She is not a product.
 
