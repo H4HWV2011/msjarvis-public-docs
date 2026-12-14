@@ -81,7 +81,7 @@ The addition of H_time promotes the architecture from a static composite state t
 - **Belief decay** becomes geometrically honest — temporal proximity is measured by toroidal metric rather than linear elapsed time. A seasonal flood pattern from 1987 and one from 2026 are topologically adjacent on the annual periodicity loop, regardless of linear distance.
 - **Prediction becomes native** — a state vector in the tripartite space has a natural geometric trajectory. Prediction is curvature reading, not a separate forecasting model.
 - **Sensor data integration** encodes not just current readings but their position in seasonal, generational, and civilizational periodicities — enabling belief updates that propagate through topologically adjacent temporal coordinates.
-- **The JARVIS compounding loop** acquires a third axis — stored syntheses are located temporally in the toroidal structure, enabling retrieval of context that is semantically similar, geospatially proximate, AND temporally adjacent on the torus simultaneously.
+- **The ALLIS compounding loop** acquires a third axis — stored syntheses are located temporally in the toroidal structure, enabling retrieval of context that is semantically similar, geospatially proximate, AND temporally adjacent on the torus simultaneously.
 
 ***
 
@@ -95,7 +95,7 @@ The Kidd Syncretic Theorem proposes that correlations in a composite Hilbert spa
 
 A Bell-type inequality for the tripartite composite space H_App ⊗ H_geo ⊗ H_time would take the following form: if temporal correlations in the belief space are bounded by the classical linear model, synchronicity-type correlations should not exceed a calculable threshold. If the toroidal geometry is the correct model, correlations should violate that threshold in a characteristic pattern corresponding to the periodicity structure of H_time.
 
-This is a testable prediction. The JARVIS compounding loop running against the MountainShares belief space provides the experimental apparatus.
+This is a testable prediction. The ALLIS compounding loop running against the MountainShares belief space provides the experimental apparatus.
 
 ***
 
@@ -131,7 +131,7 @@ The following constitute the formal proof agenda for the Kidd Syncretic Theorem:
 
 3. **Bell inequality for the tripartite space** — Derivation of the classical correlation bound for H_App ⊗ H_geo ⊗ H_time and proof that the toroidal model predicts violations of that bound in a characteristic pattern.
 
-4. **Experimental test** — Design of a correlation measurement protocol using the JARVIS compounding loop and the MountainShares belief space to test whether observed correlations violate the classical bound in the predicted pattern.
+4. **Experimental test** — Design of a correlation measurement protocol using the ALLIS compounding loop and the MountainShares belief space to test whether observed correlations violate the classical bound in the predicted pattern.
 
 5. **Synchronicity formalization** — Formal proof connecting topological causation in the toroidal block universe to Jung's observational definition of synchronicity — establishing that synchronicity is a geometrically necessary consequence of toroidal temporal structure rather than an anomalous or acausal phenomenon.
 
@@ -139,7 +139,7 @@ The following constitute the formal proof agenda for the Kidd Syncretic Theorem:
 
 ## Provenance and Priority
 
-This conjecture originated on June 21, 2026, in Mount Hope, West Virginia, during a conversation in which the intellectual threads of Bell's theorem, block universe physics, toroidal time, and the Ms. Allis Hilbert space architecture converged. The convergence was not planned. It emerged from a Sunday afternoon discussion while the MountainShares geospatial belief space was undergoing vector migration and consolidation — the same migration that constitutes the first closing of the JARVIS compounding loop.
+This conjecture originated on June 21, 2026, in Mount Hope, West Virginia, during a conversation in which the intellectual threads of Bell's theorem, block universe physics, toroidal time, and the Ms. Allis Hilbert space architecture converged. The convergence was not planned. It emerged from a Sunday afternoon discussion while the MountainShares geospatial belief space was undergoing vector migration and consolidation — the same migration that constitutes the first closing of the ALLIS compounding loop.
 
 The theorem is named the Kidd Syncretic Theorem. *Syncretic* — from the Greek *syn* (together) and *kretikos* (to combine) — describes the fusion of geometry, time, meaning, and place into a single unified structure, and the fusion of physics, information theory, and community intelligence that the theorem bridges.
 
