@@ -98,7 +98,7 @@ Both metrics are calculated daily by Ms. Allis, published on the dashboard with 
 
 ### 2.2 EMS Conversion Status in Phase 2
 
-Phase 2 buying-power expansion activated because the Treasury Reserve Solvency Ratio reached 300% of prospective dollar exposure (Parameter Tables §2.1) **and** all Treasury Reserve-funded formation and transition costs were paid. That activation condition is documented in the Phase 1 → Phase 2 graduation record.
+Phase 2 buying-power expansion activates only when the Treasury Reserve Solvency Ratio reaches 300% of prospective dollar exposure (Parameter Tables §2.1) **and** all Treasury Reserve-funded formation and transition costs were paid. That activation condition is documented in the Phase 1 → Phase 2 graduation record.
 
 The Phase 2 conversion schedule (1 EMS = $10 USD equivalent, user-controlled opt-in) is therefore **conditionally active** — not permanently vested. If the Treasury Reserve Solvency Ratio falls below 300%, the system automatically reverts to Phase 1 parameters:
 

@@ -92,7 +92,7 @@ If at any future point the reserve metric falls below an applicable threshold af
 
 **Two Parallel Systems:**
 
-- **Time Bank Recognition Ledger (Unlimited):** All EMS time credits logged on-chain with full UEI, geo, org, and timestamp data. No hard cap. Community time-bank credits; tax and benefits treatment under counsel review (no MountainShares-specific private letter ruling). Vaulted in Phase 1.
+- **Time Bank Recognition Ledger:** Preserve verified lifetime history. New EMS issuance limited to 12 physical plus 8 digital qualifying hours daily (20 combined), with protected verification metadata. Community time-bank credits; tax and benefits treatment under counsel review (no MountainShares-specific private letter ruling). Vaulted in Phase 1.
 
 - **Prepaid Stored Value (Capped & Reserve-Backed):** PMS represents **prepaid account balances** backed 1:1 by USDC reserves held in treasury contracts. Participants load PMS by depositing USD via Stripe Payment Gateway.
 
@@ -121,8 +121,7 @@ MountainShares operates two parallel systems through a unified interface:
 - Time credits remain vaulted until Phase 2+ reserve threshold is met and user opts in
 
 **Prepaid account loading:**
-- User deposits $100 USD via Stripe Payment Gateway
-- Illustration: $100 PMS principal plus $2.55 load fee; processor charges depend on funding rail.
+- Illustration: an authorized $100 PMS load requires $100 principal plus $2.55 load fee; processor charges depend on funding rail.
 - The full $100 principal must be separately backed before 100 PMS is issued. Payment costs are funded independently of customer principal; no under-backed issuance.
 
 **Prepaid spending in The Commons:**
@@ -230,7 +229,7 @@ The Phase Management Controller enforces operational economic phases driven by t
 | **0.75 – 0.99** | Phase 1 (Conservative) | Vaulted | Normal — monthly loading caps enforced | Disabled until Phase 2 | Paused |
 | **1.0 – 1.24** | Phase 1 (Healthy) | Vaulted | Increased caps possible via DAO vote (max 750/1,500 PMS) | Disabled until Phase 2 | Enabled |
 | **≥ 1.25 sustained** | Phase 2 transition candidate | Per Treasury Reserve Solvency Ratio — see Section 4.1 | Full circulation | Disabled until full Phase 2 qualification | Enabled |
-| **≥ 1.50 sustained** | Phase 3 transition candidate | Per Treasury Reserve Solvency Ratio — see Section 4.1 | Full circulation | Disabled until full Phase 2 qualification | Enabled |
+| **≥ 1.50 sustained** | Healthy Phase 1; no Phase 3 qualification | Vaulted | Authorized online commerce only | Disabled until full Phase 2 qualification | Enabled |
 
 > **Critical Distinction:** Reaching an operational reserve ratio of 1.25 or 1.50 does **not** itself activate EMS buying-power expansion. Activation requires the Treasury Reserve Solvency Ratio (eligible reserve ÷ prospective dollar exposure) to meet the 300% or 500% threshold respectively, with all formation fees paid. The two metrics are separate and both must be satisfied.
 

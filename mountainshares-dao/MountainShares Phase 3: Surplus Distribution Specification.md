@@ -237,7 +237,7 @@ The surplus pool does not fund compliance. The Compliance Draw mechanism funds c
 
 ## 5. The 7-Year Community Dividend Cycle
 
-Jubilee is a proposed lawful community benefit, not an investment yield. Accumulate 84 qualified months, pause on failure and resume after the existing 180-day recovery condition. Before any award, deduct queued obligations and verify both reserve tests, separate PMS backing and payout costs. A 10% extra cushion was tested, not adopted. Cash award headroom must cover costs; backed PMS requires both new 100% backing and added prospective coverage. No automatic cash election. Any recognition election is a permanent nonfinancial badge, not added convertible EMS.
+Jubilee is a conditional community benefit subject to lawful distribution authority, not an investment yield. Accumulate 84 qualified months, pause on failure and resume after the existing 180-day recovery condition. Before any award, deduct queued obligations and verify both reserve tests, separate PMS backing and payout costs. A 10% extra cushion was tested, not adopted. Cash award headroom must cover costs; backed PMS requires both new 100% backing and added prospective coverage. No automatic cash election. Any recognition election is a permanent nonfinancial badge, not added convertible EMS.
 
 ### 5.1 The Dividend Clock
 
@@ -255,20 +255,26 @@ The 7-year community dividend clock starts on the date Phase 3 formally activate
 The surplus pool available for distribution is calculated by Ms. Allis on the day of the distribution event:
 
 ```
-Surplus Pool = Total Treasury Backing Assets (USD)
-               MINUS (5.0 × Total Outstanding Spendable M$)
-               MINUS Any Approved but Unfired Compliance Draws
-                     in the Deferral Queue
+E3 = activation FVSR × outstanding ordinary and founder EMS + PMS principal
+F3 = 5 × E3
+C = eligible liquid treasury after queued obligations
+H = max(0, min(C − F3, C − operational reserve floor))
+Cash award ≤ H / (1 + applicable proportional payout cost)
 ```
+For a PMS award, fund new separate principal backing and incremental 500% prospective coverage; a dollar of new PMS consumes at least six dollars of eligible cash headroom before costs under the prospective test. Recheck operating liquidity and all safety conditions after every election. This equation is a ceiling, not authorization to distribute restricted or encumbered assets.
 
 The distributable pool is limited to eligible liquid treasury above both applicable reserve floors, after queued obligations, payout costs and any separately required operating liquidity. Calculate added PMS backing and exposure before approving a PMS election. Queued draws are subtracted before the surplus pool is calculated — the commons does not distribute money it already owes to regulators. (Connectivity operations and buildout are funded from the standard fee allocation, not from this pool.)
 
-**Example:**
-- Total Backing Assets: $22,000,000
-- Total Outstanding Spendable M$: $3,000,000
-- 500% Floor Requirement: 5.0 × $3,000,000 = $15,000,000
-- Queued Compliance Draws: $85,000
-- **Surplus Pool Available: $22,000,000 − $15,000,000 − $85,000 = $6,915,000**
+**Illustrative cash-only example:**
+- Eligible liquid treasury (excluding separate PMS backing): $22,000,000
+- Outstanding PMS principal: $3,000,000 (separately backed)
+- Outstanding ordinary and founder EMS: 20,000 units × $36.14 illustrative rate = $722,800
+- Prospective dollar exposure: $3,722,800.00
+- 500% solvency floor: $18,614,000.00
+- Operating reserve floor: $15,000,000 (assuming the same eligible cash measure for this illustration)
+- Queued compliance obligations: $85,000
+- **Pre-cost cash headroom: $3,301,000.00**
+- At an illustrative 0.5% cash payout cost, maximum cash award rounded down: **$3,284,577.11**. Actual costs, additional liquidity and legally required safeguards may lower the award; no entitlement or forecast is created.
 
 ### 5.3 Distribution Conditions (All Must Be Met)
 
@@ -645,19 +651,19 @@ All Phase 1 and Phase 2 definitions carry forward. Phase 3 adds or amends:
 
 **Year 7 Distribution Event (Hypothetical):**
 
-- Phase 3 activation date: January 1, 2030
-- Distribution date: January 1, 2037 (7 years of accumulated active clock time)
-- Treasury Backing Assets: $22,000,000
-- Total Outstanding Spendable M$: $3,000,000
-- 500% Floor Requirement: 5.0 × $3,000,000 = $15,000,000
-- Queued Compliance Draws: $85,000 (annual bond renewal + distribution legal compliance review)
-- **Surplus Pool: $22,000,000 − $15,000,000 − $85,000 = $6,915,000**
+Assume 84 qualified months, all legal and safety gates, and cash elections only. No fixed calendar activation is implied.
 
-**Post-distribution treasury check:**
-- Queued draws fire first: $22,000,000 − $85,000 = $21,915,000 remaining before dividend
-- Dividend fires: $21,915,000 − $6,915,000 = $15,000,000 remaining
-- Operational reserve ratio after full distribution: $15,000,000 / $3,000,000 = **5.0 (exactly at floor)**
-- Treasury Reserve Solvency Ratio after distribution confirmed ≥ 500%
+- Eligible liquid treasury (excluding separate PMS backing): $22,000,000
+- Outstanding PMS principal: $3,000,000 (separately backed)
+- Outstanding ordinary and founder EMS: 20,000 units × $36.14 illustrative rate = $722,800
+- Prospective dollar exposure: $3,722,800.00
+- 500% solvency floor: $18,614,000.00
+- Operating reserve floor: $15,000,000 (assuming the same eligible cash measure for this illustration)
+- Queued compliance obligations: $85,000
+- **Pre-cost cash headroom: $3,301,000.00**
+- At an illustrative 0.5% cash payout cost, maximum cash award rounded down: **$3,284,577.11**. Actual costs, additional liquidity and legally required safeguards may lower the award; no entitlement or forecast is created.
+
+**Post-distribution check:** Eligible cash after the queued obligations and award including cost remains at least $18,614,000.00; separate $3,000,000 PMS backing remains intact. Both floor tests must be revalidated. Allocation rounding residuals remain in the reserve.
 
 **Participant examples:**
 
@@ -669,12 +675,12 @@ All Phase 1 and Phase 2 definitions carry forward. Phase 3 adds or amends:
 | UEI D | 3 months | Minimum | 1.0× | 3 |
 
 - Total eligible PW across all participants (hypothetically): 850,000
-- **UEI A allocation:** (144 / 850,000) × $6,915,000 = **$1,170.04**
-- **UEI B allocation:** (54 / 850,000) × $6,915,000 = **$438.76**
-- **UEI C allocation:** (17.5 / 850,000) × $6,915,000 = **$142.22**
-- **UEI D allocation:** (3 / 850,000) × $6,915,000 = **$24.38**
+- **UEI A allocation:** (144 / 850,000) × $3,284,577.11 = **$556.45**
+- **UEI B allocation:** (54 / 850,000) × $3,284,577.11 = **$208.67**
+- **UEI C allocation:** (17.5 / 850,000) × $3,284,577.11 = **$67.62**
+- **UEI D allocation:** (3 / 850,000) × $3,284,577.11 = **$11.59**
 
-Every eligible participant receives something. The people who built it longest receive more. The compliance draws are paid first. Both reserve metrics hold. The clock resets. The commons continues.
+The illustration allocates only the approved award pool in proportion to eligible participation weight. Actual distributions remain conditional; no individual award is guaranteed. Pay queued obligations and validate both reserve tests before resetting the clock.
 
 ---
 

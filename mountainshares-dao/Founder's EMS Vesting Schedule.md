@@ -92,7 +92,7 @@ The DAO may adopt additional safeguards or role definitions for the founder, but
 
 Upon Phase 3 activation:
 
-- Verified founder EMS becomes eligible for release in equal installments over 60 qualifying Phase 3 months, at the same approved FVSR as other eligible EMS. Release and actual voluntary conversion are distinct; no lump sum, no accelerated or privileged cash-out. Review interaction with ordinary conversion caps, benefits elections, reserve safety and related-party approval before adoption.
+- Verified founder EMS becomes eligible for release in equal installments over 60 qualifying Phase 3 months, at the same approved FVSR as other eligible EMS. Release and actual voluntary conversion are distinct; no lump sum, no accelerated or privileged cash-out. Final cap interaction, benefits elections, reserve safety and related-party approval require documented review before monetary activation.
 - If the reserve ratio falls below the Phase 3 floor, founder conversions pause on the same basis and timeline as all other participants.
 
 No lump sum or preferential rate. Release clock pauses whenever Phase 3 qualification or required operating safeguards fail and resumes only after approved recovery; no catch-up acceleration. Private KTS capital remains governed by its separate executed instruments and cannot be paid through EMS.

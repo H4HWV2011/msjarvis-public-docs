@@ -105,13 +105,14 @@ Issuance is separate: maximum 12 verified physical and 8 verified digital hours 
 **Operational Reserve Ratio** governs day-to-day continuity of service, per-user caps, and phase commerce feature unlocks:
 
 ```
-Operational Reserve Ratio = Treasury USDC Reserve / Total Outstanding Spendable PMS (M$)
+Operational Reserve Ratio = eligible operating liquidity / outstanding spendable PMS (USD equivalent)
+Separately reconcile customer principal and eligible treasury; no double-counted assets.
 ```
 
 **Treasury Reserve Solvency Ratio** governs EMS buying-power expansion and is the primary conversion gate:
 
 ```
-Treasury Reserve Solvency Ratio = eligible liquid Treasury Reserve / prospective dollar exposure (see Parameter Tables §2.1)
+Treasury Reserve Solvency Ratio = eligible liquid Treasury Reserve / applicable prospective dollar exposure
 ```
 
 Both metrics are calculated daily by Ms. Allis, published on the dashboard with green/amber/red bands, and enforced by the Phase Management Controller.
@@ -209,7 +210,7 @@ Bonuses pause automatically:
 | Community Projects | 15.00% |
 | Total | 100.00% |
 
-Shared net receipts are standard fees less external funding, settlement and withdrawal costs, plus retained net non-fee earnings where authorized. Customer backing, seller proceeds, direct reserve receipts, restricted gifts and loan principal are excluded. The 0.55% component of loads and online purchases and the $1.25 ATM receipt go directly to the reserve before costs; no second assessment on POS. Negative net fee routes must be funded, not treated as profit. Existing free-public-connectivity commitments remain public-good obligations; the proposed redistribution of their dedicated 25% allocation requires express approval, budget and restricted-fund reconciliation. Developer compensation requires related-party review and lawful terms.
+Shared net receipts are standard fees less applicable external funding, settlement and withdrawal costs, plus retained net non-fee earnings where authorized. Direct reserve receipts are tracked separately before costs; reconcile each external cost once. Customer backing, seller proceeds, direct reserve receipts, restricted gifts and loan principal are excluded. The 0.55% component of loads and online purchases and the $1.25 ATM receipt go directly to the reserve before costs; no second assessment on POS. Negative net fee routes must be funded, not treated as profit. Existing free-public-connectivity commitments remain public-good obligations; the proposed redistribution of their dedicated 25% allocation requires express approval, budget and restricted-fund reconciliation. Developer compensation requires related-party review and lawful terms.
 
 #### 4.3.2 Treasury Reserve Funding Sources
 
