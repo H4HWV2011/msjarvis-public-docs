@@ -28,7 +28,7 @@ Anchors, in this sense, act like *guardrails* on representation learning: they l
 
 ## 3. Meaning‑Track and Analytical‑Track Representations
 
-In systems like Ms. Jarvis, polymathmatic geography already runs two intertwined representation paths:
+In systems like ALLIS, polymathmatic geography already runs two intertwined representation paths:
 
 - A **meaning‑track** oriented toward care, story, identity, and spiritual or psychological themes. Its embeddings highlight emotional tone, narrative patterns, and community‑specific tacets.  
 - An **analytical‑track** oriented toward infrastructure, GBIM, law, and quantitative structure. Its embeddings emphasize spatial adjacency, flows of value, institutional rules, and material risk.
