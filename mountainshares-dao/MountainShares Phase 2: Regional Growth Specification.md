@@ -54,11 +54,11 @@ No Phase 2 mechanism may create a path by which founder value is realized throug
 
 ---
 
-## 1. Foundation: What Phase 1 Built
+## 1. Foundation: Required Phase 1 Evidence
 
-Phase 2 does not start from zero. It starts from a proven, community-validated foundation built during Phase 1 at 704 Main Street and across Fayette County.
+Phase 2 requires a demonstrated, community-validated foundation from Phase 1 at 704 Main Street and across Fayette County. The following are prospective entry conditions and required evidence, not claims that Phase 1 has already operated or graduated.
 
-**What Phase 1 produced:**
+**What Phase 1 must demonstrate before graduation:**
 - A fully operational reserve-backed M$ economy with a tested safety threshold system enforced by Ms. Allis
 - A mature recognition ledger with thousands of verified UEIs, geo-tagged EMS hours, and real merchant transaction history
 - A statewide merchant network capable of supporting Stage 3 full-commerce activity
@@ -129,7 +129,7 @@ The commons cannot function unless both legal-standing obligations are maintaine
 
 Ordinary eligible EMS may convert voluntarily at $10 only with all gates met. Founder pre-launch EMS remains locked and included in prospective exposure until Phase 3. In-person POS and routine ATM access begin no earlier than this phase and require separate authorization.
 
-EMS buying-power expansion is conditionally active in Phase 2 at a 10× rate (1 EMS = $10 USD equivalent), subject to the reversion conditions in Section 2.2. No resident holds a vested right to this expanded buying power — conversion is user-initiated, optional, and incremental. The treasury pays USDC only for EMS that users actively choose to convert; vaulted EMS remains off-balance-sheet recognition until conversion.
+EMS buying-power expansion is conditionally active in Phase 2 at a 10× rate (1 EMS = $10 USD equivalent), subject to the reversion conditions in Section 2.2. No resident holds a vested right to this expanded buying power — conversion is user-initiated, optional, and incremental. The treasury funds only authorized, participant-elected conversions. Vaulted ordinary and founder EMS must remain included in prospective dollar exposure under Parameter Tables §2.1, irrespective of whether conversion is presently permitted. Financial-statement recognition and classification require independent accounting review; permanent nonfinancial recognition creates no convertible EMS obligation.
 
 All EMS not yet converted continues to vault. If Phase 3 conditions are met (500% Treasury Reserve Solvency), vaulted EMS may be converted at the Independent Sector / Do Good Institute Value of Volunteer Time (BLS-derived, not a federal or IRS rate) in effect on the Phase 3 activation date.
 
