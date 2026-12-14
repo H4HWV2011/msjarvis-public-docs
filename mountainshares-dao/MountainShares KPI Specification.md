@@ -71,7 +71,7 @@ The reserve-gated community buying-power expansion is a **community-layer benefi
 
 ## Treasury Reserve Solvency KPI (Core System Health Metric)
 
-Eligible liquid treasury divided by prospective dollar exposure: outstanding ordinary and locked founder EMS multiplied by the applicable rate, plus outstanding PMS principal. Separate 100% PMS backing; held bond security and loan principal excluded from eligible liquid treasury. Phase 2 $10/EMS and 300%; Phase 3 activation-date IS/DGI volunteer-time reference and 500%. Operating liquidity is a separate test.
+Eligible liquid treasury divided by prospective dollar exposure: outstanding ordinary and all outstanding founder EMS (locked and released but not converted) multiplied by the applicable rate, plus outstanding PMS principal. Separate 100% PMS backing; held bond security and loan principal excluded from eligible liquid treasury. Phase 2 $10/EMS and 300%; Phase 3 activation-date IS/DGI volunteer-time reference and 500%. Operating liquidity is a separate test.
 
 This KPI is the single most critical metric in the entire specification. All phase-level economic decisions, buying-power expansion activations, reversion events, and Phase 3 transition approvals depend on it.
 
@@ -83,13 +83,14 @@ This KPI is the single most critical metric in the entire specification. All pha
 | Formation & transition fees paid from Reserve | Fully paid | Carried forward | System reverts if fees outstanding at activation |
 | Minimum consecutive quarters at threshold before activation | 2 quarters | 2 quarters | Immediate reversion if metric drops below floor |
 
-**Monitoring cadence:** Calculated and published monthly. Governance alert triggered at 325% (early-warning band for Phase 2) and 525% (early-warning band for Phase 3) to allow corrective action before reversion.
+**Monitoring cadence:** Calculated daily for safety enforcement under Parameter Tables §2.1, with monthly formal reporting. Undefined ratios do not establish qualification. Governance alert triggered at 325% (early-warning band for Phase 2) and 525% (early-warning band for Phase 3) to allow corrective action before reversion.
 
 **Dashboard display:** Reserve solvency ratio displayed as the primary top-of-dashboard metric in all phase dashboards, with clear visual bands:
 
-- Green: at or above threshold
-- Amber: within 25 percentage points below threshold (early-warning)
-- Red: below threshold (reversion active or imminent)
+- Green: above the early-warning band (325% for Phase 2; 525% for Phase 3)
+- Amber: at or above the applicable floor but at or below its early-warning boundary
+- Red: below the applicable floor; automatic reversion applies
+- Undefined: no qualifying ratio established; do not interpret as a pass
 
 ---
 
@@ -110,7 +111,7 @@ Targets are provisional and must be revisited after 6 to 12 months of production
 
 ## Phase Architecture
 
-Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 in-person POS and discretionary ATM only after authorization; Phase 3 conditional FVSR, founder release and Jubilee; Phase 4 intended independent member governance. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding.
+Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 conditional participant-elected ordinary EMS conversion at $10, and in-person POS and discretionary ATM only after applicable authorization; Phase 3 conditional FVSR, founder release and Jubilee; Phase 4 intended independent member governance. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding.
 
 Historical year-numbered projections are illustrative, not activation criteria or forecasts. Revised economic parameters: loads and online purchases 2.55% each (2.00% standard + 0.55% direct reserve); in-person POS 1.85% from Phase 2; internal transfers 0.25% when enabled; ATM $1.25 direct reserve receipt before costs from Phase 2. Shared net receipts after applicable external costs: H4H 30%, MSDUNA treasury 30%, development 14.75%, developer 0.25%, community programs 10%, community projects 15%. Protected principal, seller proceeds and restricted funds are excluded. Existing connectivity obligations require express reconciliation before reallocating dedicated funds. See [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4.
 
