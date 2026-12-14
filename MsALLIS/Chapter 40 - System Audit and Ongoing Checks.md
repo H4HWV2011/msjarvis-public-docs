@@ -1,4 +1,4 @@
-# Chapter 40: System Audit and Operational Validation of the MountainShares Artificial Learning & Location Intelligence System (Ms. Allis)
+# Chapter 40: System Audit and Operational Validation of the MountainShares Administrative Learning and Location Intelligence System (Ms. Allis)
 
 *Proving the Stack: Community Infrastructure That Can Account for Itself*
 
