@@ -274,7 +274,7 @@ Phase 3 adds:
 - Strong direction to consult a benefits counselor before electing USD cash-out
 - **EMS Recognition Bonus** as an alternative to M$ or USD receipt
 
-The EMS Recognition Bonus allows a participant to take their Phase 3 distribution as permanent recognition hours rather than as a financial instrument. That design exists specifically so a participant can still receive acknowledgment and historical credit without necessarily triggering the same risks as cash or spendable balance. Because the phase-based rates increase realizable value, whether a vaulted-but-convertible balance or a dividend allocation is a countable resource or income for benefits purposes is under benefits-counsel review and should be confirmed before reliance.
+The EMS Recognition Bonus allows a participant to elect a permanent nonfinancial PNG/GIF badge and separate service-history entry instead of a monetary Phase 3 distribution, subject to lawful disposition and informed consent. It adds no convertible EMS. That design exists specifically so a participant can still receive acknowledgment and historical credit without necessarily triggering the same risks as cash or spendable balance. Because the phase-based rates increase realizable value, whether a vaulted-but-convertible balance or a dividend allocation is a countable resource or income for benefits purposes is under benefits-counsel review and should be confirmed before reliance.
 
 ---
 
