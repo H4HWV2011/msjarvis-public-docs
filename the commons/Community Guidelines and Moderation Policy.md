@@ -1,5 +1,7 @@
 # Polymathmatic Commons Context — The Commons as the Primary Entangled Subject Space
 
+> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Proposed economic amendments do not establish adopted terms, operational authorization, a current license or a contractual commitment. Historical changelog entries are retained.
+
 The Commons is the primary entangled subject space for these Community Guidelines: a **social–economic–digital** commons where behavior, speech, and creative work become data, and that data returns as geometry — feeds, flags, sanctions, EMS rewards, and governance surfaces that residents can see, contest, and reshape.
 
 These Guidelines sit alongside:
@@ -139,6 +141,10 @@ For significant sanctions (for example, long-term suspensions or loss of key fea
 
 ## 6. Creative Content, Attribution, and Rewards
 
+One EMS per verified qualifying hour; maximum 12 physical and 8 digital hours per person per day, 20 combined. No overlapping tasks or automatic credit for screen time, attendance or unverified interactions. Lifetime history remains separate from convertible units. Permanent recognition PNG/GIF badges have no monetary or redemption right.
+
+Platform hosting permission is not a commercial sale or resale license. Creator and institutional rights require separate clearance before heritage sales; no royalty split is established here.
+
 ### 6.1 Original Contributions
 
 When you post original creative work in The Commons (for example, artwork, photographs, writing, video, music, blog entries, journal reflections, or historic narratives, including item descriptions that add meaningful story or context), you:
@@ -182,9 +188,11 @@ Nothing in this section changes who owns copyright under Applicable Law; it desc
 
 ## 7. Interaction with MountainShares and Governance
 
+MountainShares is the intended member institution; MountainShares Commons is its participant-facing application. Phase 0 commissioning and authorized online-only tests; Phase 1 online commerce; Phase 2 in-person POS and routine ATM only after separate clearance; Phase 3 conditional EMS conversion and community benefit; Phase 4 intended independent governance handover. Application access is not financial-service authorization. External buyers may purchase online when enabled; EMS earning remains WV-only until approved state onboarding.
+
 - Violations of these Guidelines may, in serious cases, affect access to MountainShares-related features, including rewards, transfers, or governance participation, as permitted under the Rewards Program Terms, Program Rules, and DAO governance documents.
 - Loss of certain Platform or Program privileges does not create any right to compensation, except as expressly provided in higher-level Terms.
-- MountainShares payment and money-services activities are operated by the **MountainShares DAO/DUNA** as the licensee of record for the West Virginia Money Transmitter License and FinCEN MSB registration. Harmony for Hope, Inc. is the charitable program sponsor and legal operator of MountainShares but is not the money transmitter. Participants with money-services questions should direct them to the DAO/DUNA compliance function.
+- MountainShares payment and money-services activities are operated by the **MountainShares DAO/DUNA** as the intended licensee, subject to approval for the West Virginia Money Transmitter License and FinCEN MSB registration. Harmony for Hope, Inc. is the charitable program sponsor and legal operator of MountainShares but is not the money transmitter. Participants with money-services questions should direct them to the DAO/DUNA compliance function.
 
 ---
 

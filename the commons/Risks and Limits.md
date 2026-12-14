@@ -1,5 +1,7 @@
 # Risks and Limits — Plain Language Overview
 
+> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Proposed economic amendments do not establish adopted terms, operational authorization, a current license or a contractual commitment. Historical changelog entries are retained.
+
 *(Draft — For Discussion, Not Legal Advice)*
 
 **Version:** 2.1
@@ -10,7 +12,7 @@
 
 This document summarizes key risks and limits for people and institutions participating in The Commons and the MountainShares Program. It is a plain-language companion to the Commons Terms of Use, MountainShares Program Terms and Conditions, and related agreements. In any conflict, those higher-level documents control.
 
-> **Entity Status Notice:** Kidd's Technical Services ("KTS") is not yet a registered West Virginia LLC and has no EIN. References to "KTS" in this document mean Carrie Ann Kidd personally, operating under that trade name. No part of the MountainShares system — including EMS recognition, M$ balances, or any Commons account feature — creates a founder equity path through H4H or community EMS.
+ > **Entity Status Notice:** June 2026 trade-name statements are historical; current KTS corporate status and executed assignments require verification.
 
 > **Server Location Notice:** The operational server cluster and Ms. Allis / ALLIS node for H4H and MountainShares Commons is located at **704 Main Street, Mount Hope, West Virginia 25880** (Fayette County Community Arts Center).
 
@@ -20,6 +22,8 @@ This document summarizes key risks and limits for people and institutions partic
 ---
 
 ## 1. Benefits, Taxes, and Financial Risk
+
+BSA is voluntary and private. No guarantee of tax exclusion or benefit eligibility. Preserve service history and participant choice; monetary conversion and award elections require informed consent and authorization. Nonfinancial recognition creates no new convertible EMS. No automatic surrender, forced conversion or monetary award. Lawful reporting and limited legally required disclosure remain applicable.
 
 ### 1.1 Possible Impact on Public Benefits
 
@@ -50,7 +54,7 @@ Participants are responsible for understanding how income, assets, or in-kind su
 
 EMS recognition credits, M$ balances, and related activities may have tax implications depending on jurisdiction and the specific nature of each participant's activity. The time banking legal framework — under which vaulted EMS credits are structured as reciprocal community service exchanges while unconverted — is the basis of the system's design. The income and tax treatment of vaulted EMS credits, conversions, and distributions is under benefits-counsel review; no MountainShares-specific Private Letter Ruling has been obtained. This framework has not been confirmed by a private letter ruling specific to MountainShares, and individual tax treatment depends on individual circumstances.
 
-**Income may arise at conversion, not at earning.** Converting EMS to M$ or to USD creates income in the month of conversion. Vaulted, unconverted EMS does not constitute income or a countable asset under the time banking framework — but individual tax treatment depends on individual circumstances and should be confirmed with a qualified advisor.
+**Tax and benefit consequences depend on applicable rules and individual circumstances.** Earning, holding, conversion and distributions may have distinct consequences; no general exclusion or timing determination is established — but individual tax treatment depends on individual circumstances and should be confirmed with a qualified advisor.
 
 The MountainShares Program does not provide personalized tax advice. Participants and partner organizations are responsible for their own tax treatment and reporting.
 
@@ -64,13 +68,17 @@ MountainShares units, EMS recognition credits, and M$ balances are not bank depo
 |---|---|---|
 | **Phase 1** | 1 EMS = $1.00 equivalent | Default — active now |
 | **Phase 2** | 1 EMS = $10.00 equivalent | Treasury Reserve Solvency Ratio must be ≥ 300% for 2+ consecutive quarters; all transition costs paid; automatic reversion if ratio falls below 300% |
-| **Phase 3** | 1 EMS = FVSR in effect on Phase 3 activation date (current 2026 rate: $36.14) | Treasury Reserve Solvency Ratio must be ≥ 500% for 2+ consecutive quarters; all prior-phase costs paid; automatic reversion if ratio falls below 500% |
+| **Phase 3** | 1 EMS = FVSR in effect on Phase 3 activation date (April 2026 preliminary 2025 reference: $36.14) | Treasury Reserve Solvency Ratio must be ≥ 500% for 2+ consecutive quarters; all prior-phase costs paid; automatic reversion if ratio falls below 500% |
 
 There is no promise that any participant will be able to realize Phase 2 or Phase 3 rates. Those rates activate when the treasury earns them through community circulation — and they revert automatically if the treasury falls below the required floor. Participation should be understood as commons work and mutual support, not as a guaranteed financial investment or savings program.
 
 ---
 
 ## 2. EMS, Buying Power, and Vesting — Updated Structure
+
+See [Program Rules – Parameter Tables](../mountainshares-dao/Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) for proposed fees, eligible treasury and net-receipt allocation. December research establishes neither realized returns, universal participation targets nor actual capital needs. Phase 2 $10 and Phase 3 activation-date IS/DGI volunteer-time value require all qualification conditions, including 300%/500% prospective dollar coverage and separate PMS backing.
+
+Founder EMS remains locked through Phase 2 and is proposed for release over 60 qualifying Phase 3 months; reported units require verification. Private KTS capital is separate. Reserve shortfalls, rail costs, operating cash gaps and weak demand may suspend qualification; scenarios are not forecasts.
 
 ### 2.1 EMS Are Recognition Credits, Not Wages
 
@@ -216,6 +224,8 @@ Material changes will be communicated as described in the relevant Terms and agr
 ---
 
 ## 6. The Three-Box Structure — Risk to Participants
+
+The intended MountainShares DUNA or approved regulated entity, not H4H, is the proposed money-services operator. Licensing, custody, registration, bond, AML and provider approvals must be documented. Current KTS corporate status and executed IP assignments/licenses require verification; June trade-name statements are historical.
 
 The three-box entity structure (H4H / MountainShares Commons / KTS) is the primary legal and financial protection separating charitable assets, community EMS, and founder-side commercial rights. Participants benefit from this structure because it means:
 

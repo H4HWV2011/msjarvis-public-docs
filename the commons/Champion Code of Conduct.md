@@ -1,4 +1,6 @@
 # Champion Code of Conduct
+
+> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Proposed economic amendments do not establish adopted terms, operational authorization, a current license or a contractual commitment. Historical changelog entries are retained.
 *(Draft – Supplements Community Guidelines and Champion Agreements)*
 
 This Code of Conduct sets extra expectations for **Community Champions** and **Safety Champions** ("Champions") in addition to:
@@ -55,11 +57,15 @@ Champions must not:
 - Use any vulnerability to steal assets, damage systems, or harm users, merchants, or partners.
 - Share access credentials, private keys, or internal tools with anyone not authorized to use them.
 
-Champions who encounter payment-rail, wallet, or money-services components during testing should note that those functions are operated by the **MountainShares DAO/DUNA** as the licensee of record for the West Virginia Money Transmitter License and FinCEN MSB registration — not by Harmony for Hope, Inc. Vulnerabilities in those components should be reported through the same designated channels with that distinction noted clearly.
+Champions who encounter payment-rail, wallet, or money-services components during testing should note that those functions are operated by the **MountainShares DAO/DUNA** as the intended licensee, subject to approval for the West Virginia Money Transmitter License and FinCEN MSB registration — not by Harmony for Hope, Inc. Vulnerabilities in those components should be reported through the same designated channels with that distinction noted clearly.
 
 ---
 
 ## 4. Use of EMS, Reputation, and Influence
+
+One EMS per verified qualifying hour; maximum 12 physical and 8 digital hours per person per day, 20 combined. No overlapping tasks or automatic credit for screen time, attendance or unverified interactions. Lifetime history remains separate from convertible units. Permanent recognition PNG/GIF badges have no monetary or redemption right.
+
+H4H acknowledges [Active Southern West Virginia's Community Captain program](https://activeswv.org/community-captains/) as an original influence on Community Champions and recognition practices, including founder-reported permission for notebook adaptation. This is historical attribution, not a current partnership or authority to republish proprietary materials.
 
 Champions understand that:
 

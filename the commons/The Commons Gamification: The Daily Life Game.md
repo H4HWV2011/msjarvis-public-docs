@@ -1,5 +1,7 @@
 # The Commons Gamification: The Daily Life Game
 
+> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Proposed economic amendments do not establish adopted terms, operational authorization, a current license or a contractual commitment. Historical changelog entries are retained.
+
 > **Disciplinary Context: Appalachian Economic Commons**
 > This document instantiates Polymathmatic Geography principles P1, P9, and P16:
 > - **P1 – Every where is entangled:** Every quest, badge, and streak is tied to a specific place, activity, and community in West Virginia — not abstract engagement metrics. See https://github.com/H4HWV2011/msAllis-public-docs/blob/main/docs/Polymathmatical-Geography.md
@@ -26,6 +28,8 @@ The Commons game is designed for everyone: the elder who wants to share a recipe
 
 ## 2. Three-Stage Platform Arc
 
+MountainShares is the intended member institution; MountainShares Commons is its participant-facing application. Phase 0 commissioning and authorized online-only tests; Phase 1 online commerce; Phase 2 in-person POS and routine ATM only after separate clearance; Phase 3 conditional EMS conversion and community benefit; Phase 4 intended independent governance handover. Application access is not financial-service authorization. External buyers may purchase online when enabled; EMS earning remains WV-only until approved state onboarding.
+
 The Commons is not built all at once. It grows with the community and the economy.
 
 | Stage | Model | Feel | Phase |
@@ -40,6 +44,10 @@ Features, quests, badges, and leaderboards are designed to grow with the platfor
 
 ## 3. The Currency: Value Interactions
 
+One EMS per verified qualifying hour; maximum 12 physical and 8 digital hours per person per day, 20 combined. No overlapping tasks or automatic credit for screen time, attendance or unverified interactions. Lifetime history remains separate from convertible units. Permanent recognition PNG/GIF badges have no monetary or redemption right.
+
+H4H acknowledges [Active Southern West Virginia's Community Captain program](https://activeswv.org/community-captains/) as an original influence on Community Champions and recognition practices, including founder-reported permission for notebook adaptation. This is historical attribution, not a current partnership or authority to republish proprietary materials.
+
 The basic unit is a **value interaction** — a concrete, verified action that the community has decided matters.
 
 - Help a neighbor.
@@ -52,7 +60,7 @@ The basic unit is a **value interaction** — a concrete, verified action that t
 - Respond to a Ms. Allis data ping.
 - Show up.
 
-Value interactions stack into quests, streaks, and seasonal campaigns. They log EMS hours to the recognition ledger automatically when they qualify as commons work. They draw from the promo pool for bonus M$ rewards when the reserve ratio permits.
+Value interactions stack into quests, streaks, and seasonal campaigns. They log EMS only after qualifying duration and evidence are verified within daily limits. They draw from the promo pool for bonus M$ rewards when the reserve ratio permits.
 
 ---
 
@@ -69,8 +77,8 @@ Quests are structured challenges with defined completion conditions, time window
 | **Land and Mapping** | Complete a GIS data validation; map a local asset; submit a place record; verify a parcel | 1 EMS hr per verified hour |
 | **Data Stewardship** | Collect contact information (with consent) for local places and people; respond to a Ms. Allis verification ping to confirm data is current; update an outdated record | 1 EMS hr per verified hour; EMS awarded to record-holder for responding to verification ping |
 | **Community Events** | Attend a Commons-hosted event; volunteer at a community gathering; organize a local program | 1 EMS hr per verified hour |
-| **Governance Participation** | Vote in a DAO proposal; attend a governance session; review a proposal and submit feedback | 1 EMS hr per session |
-| **Emergency Preparedness** | Complete an emergency prep activity during an active NOAA alert period; participate in a resilience drill | 1 EMS hr per verified activity; promo bonus when reserve permits |
+| **Governance Participation** | Vote in a DAO proposal; attend a governance session; review a proposal and submit feedback | Verified qualifying service duration; no automatic hour per vote or session |
+| **Emergency Preparedness** | Complete an emergency prep activity during an active NOAA alert period; participate in a resilience drill | Actual verified qualifying hours; promo bonus only if approved and funded |
 
 ---
 
@@ -141,6 +149,8 @@ Streaks reward consistent participation over time. They are visible on the parti
 ---
 
 ## 8. Visual Badge System — The Commons Layer
+
+Permanent recognition is a nonfinancial PNG/GIF or equivalent visual record; no redemption or extra vote. Badges are distinct from monetary credit issuance.
 
 Badges in The Commons follow the same visual design language as the MountainShares contribution game. See [MountainShares Gamification: The Contribution Game](../mountainshares-dao/MountainShares%20Gamification%3A%20The%20Contribution%20Game.md) Section 5 for the full design principles.
 
@@ -227,7 +237,7 @@ The Commons has **community-visible leaderboards** that celebrate local contribu
 
 ## 10. How The Commons Game Feeds MountainShares
 
-Every qualifying Commons activity automatically logs EMS hours to the recognition ledger.
+Verified qualifying service logs actual approved hours within issuance limits; participation alone does not create EMS.
 
 | Commons Action | MountainShares Effect |
 |---------------|----------------------|
