@@ -1,6 +1,6 @@
 # MountainShares Gamification: The Contribution Game
 
-> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Financial functions require separate qualification and authorization. December economic parameters are proposed for institutional review, not an effective tariff, executed contract, proven financial performance or license. Historical versions and changelog entries are preserved.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding; financial functions require applicable legal and operational clearance.
 
 > **Disciplinary Context: Appalachian Economic Commons**
 > This document instantiates Polymathmatic Geography principles P1, P9, and P16:
@@ -9,7 +9,7 @@
 > - **P16 – Power accountable to place:** Governance standing — votes, roles, voice — is earned by contributing time to the commons, not by financial stake or invitation status.
 
 **Version:** 2.0
-**Date:** June 17, 2026
+**Date:** December 13, 2026
 **Status:** DAO Governance Document — Structural Rewrite
 **Scope:** MountainShares — West Virginia Pilot, Phase 0 through Phase 3
 **Related documents:** [The Commons Gamification](../the%20commons/The%20Commons%20Gamification%3A%20The%20Daily%20Life%20Game.md), [DAO Governance Charter](MountainShares%20DAO%20Governance%20Charter.md), [Phase 1 Specification](MountainShares%20Phase%201%3A%20Economic%20Safety%20Specification.md), [Phase 2 Specification](MountainShares%20Phase%202%3A%20Regional%20Growth%20Specification.md), [Phase 3 Specification](MountainShares%20Phase%203%3A%20Surplus%20Distribution%20Specification.md), [Program Rules](MountainShares%20Program%20Rules(Draft).md), [KPI Specification v3.0](MountainShares%20KPI%20Specification.md), [Safety Champion Program](Safety%20Champion%20Program%20.md)

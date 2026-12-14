@@ -1,14 +1,14 @@
 # MountainShares Funder Overview
 
-> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Financial functions require separate qualification and authorization. December economic parameters are proposed for institutional review, not an effective tariff, executed contract, proven financial performance or license. Historical versions and changelog entries are preserved.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding; financial functions require applicable legal and operational clearance.
 
-> **Numerical reconciliation:** December amendments and Parameter Tables §4 govern proposed economics. Legacy numerical examples retained below are historical illustrations only and must not be implemented as current tariffs or activation targets.
+> **Economic parameters:** [Program Rules – Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4 contains the revised design parameters; prior dated illustrations are historical, not operative tariffs or activation criteria.
 *Harmony for Hope, Inc. – West Virginia Pilot*
 
 **Version:** 2.1
-**Date:** June 19, 2026
+**Date:** December 13, 2026
 **Status:** Funder-Facing Overview — Structural Rewrite
-**Scope:** West Virginia statewide — Phase 1 operational, Phase 2 and Phase 3 forward-looking
+**Scope:** West Virginia EMS earning; external online purchasing where authorized; Phase 0 development and later phase design
 **Related documents:** [MountainShares Program Rules](MountainShares%20Program%20Rules(Draft).md), [Program Rules – Parameter Tables](Program%20Rules%20%E2%80%93%20Parameter%20Tables.md), [Phase 1 Specification](MountainShares%20Phase%201%3A%20Economic%20Safety%20Specification.md), [Phase 2 Specification](MountainShares%20Phase%202%3A%20Regional%20Growth%20Specification.md), [Phase 3 Specification](MountainShares%20Phase%203%3A%20Surplus%20Distribution%20Specification.md), [Complete System Overview](MountainShares%3A%20Complete%20System%20Overview%20and%20Benefits.md), [DAO Governance Charter](MountainShares%20DAO%20Governance%20Charter.md)
 
  > **Entity Status Notice:** June 2026 instruments describe KTS as an individual trade name; the December portfolio identifies separate KTS corporate records. Current registration, assignment and executed licensing require documentary confirmation.
@@ -30,14 +30,14 @@ MountainShares operates inside a three-box entity structure that is the legal an
 | Entity | Legal Form | Role | Key Constraint |
 |---|---|---|---|
 | **Harmony for Hope, Inc. (H4H)** | 501(c)(3) nonprofit | Charitable anchor; program sponsor; legal operator | Cannot be a path for founder equity; must operate within IRS nonprofit rules; not the money transmitter |
-| **MountainShares Commons / DUNA** | Decentralized Unincorporated Nonprofit Association | Community-owned ledger, governance, EMS/M$ system; money-services licensee of record (WV MTL, FinCEN MSB, surety bond, BSA/AML, cash-out rails) | Community EMS holders receive no equity, ownership, or profit-participation rights; securities-law treatment under review by securities counsel |
+| **MountainShares Commons / DUNA** | Decentralized Unincorporated Nonprofit Association | Community-owned ledger, governance, EMS/M$ system; intended regulated money-services operator (WV MTL, FinCEN MSB, surety bond, BSA/AML, cash-out rails) | Community EMS holders receive no equity, ownership, or profit-participation rights; securities-law treatment under review by securities counsel |
 | **Kidd's Technical Services (KTS)** | To-be-formed WV LLC/PBC | Founder commercial engine; ALLIS IP holder | Not yet formed; no EIN; founder rights do not activate until formation and registration |
 
 No mechanism in this structure creates a path by which founder value is realized through H4H or community EMS. Any such path found in operation is a Critical finding requiring immediate resolution.
 
 ### 1.2 Harmony for Hope, Inc.
 
-Harmony for Hope, Inc. ("H4H") was established in 2011 and received 501(c)(3) status effective March 16, 2017. H4H is a 501(c)(3) nonprofit organization based in Mount Hope, West Virginia, and the program sponsor and legal operator of MountainShares and The Commons ecosystem for the West Virginia pilot. H4H is not the money transmitter for MountainShares; that role belongs to the MountainShares DAO/DUNA as licensee of record.
+Harmony for Hope, Inc. ("H4H") was established in 2011 and received 501(c)(3) status effective March 16, 2017. H4H is a 501(c)(3) nonprofit organization based in Mount Hope, West Virginia, and the program sponsor and legal operator of MountainShares and The Commons ecosystem for the West Virginia pilot. H4H is not the money transmitter for MountainShares; that role belongs to the MountainShares DAO/DUNA as intended licensee subject to approval.
 
 H4H is responsible for:
 
@@ -53,13 +53,13 @@ H4H is not a bank, credit union, investment advisor, or money transmitter. It op
 
 ### 1.3 Kidd's Technical Services (KTS)
 
-Kidd's Technical Services ("KTS") is the technical firm that has designed and implemented the core infrastructure for MountainShares and Ms. Allis. KTS is currently not yet a registered West Virginia LLC and has no EIN. All present obligations and rights held under the KTS name belong to Carrie Ann Kidd personally until the LLC is formed.
+Kidd's Technical Services ("KTS") is the technical firm that has designed and implemented the core infrastructure for MountainShares and Ms. Allis. The June records describe KTS as a trade name; the December portfolio identifies separate corporate records. Current entity status and assignments require documentary confirmation.
 
 KTS has:
 
 - Designed and built the **Ms. Allis Geospatial Intelligence Platform**, including a microservices architecture orchestrating 80+ services, the Geographic Belief Information Model (GBIM) for spatially aware knowledge, GeoDB and PostGIS schemas, ChromaDB-based vector search, and the LLM orchestration layer and API gateway
 - Implemented the **MountainShares mutual-credit and rewards back end**, including EMS recognition and vaulting logic, PMS handling and fee flows, Phase Safety Specifications with reserve-ratio bands and hard triggers, and DAO and governance scaffolding integrated with Ms. Allis
-- Contributed **6,067.5 hours** of senior technical work between March 23, 2025 and May 14, 2026, valued at $150/hour for a documented capital contribution of **$910,125**, as detailed in the Founder's Technical Investment Statement
+- Maintains separate H4H contributed-service and KTS technical records, as described in §5. The May 14 record is a historical valuation reference, not current cash capital.
 
 IP structure:
 - The MountainShares mutual-credit system and commons governance configurations are developed for use by H4H as part of its charitable mission
@@ -72,7 +72,7 @@ This is a founder's capital contribution into a commons infrastructure, not a ve
 MountainShares includes a DAO-style governance layer organized as a Decentralized Unincorporated Nonprofit Association (DUNA) and a transparent AI assistant, Ms. Allis, both operating under H4H's legal framework.
 
 **MountainShares Commons / DUNA:**
-- Is the **licensee of record** for money-services activities: WV Money Transmitter License, FinCEN MSB registration, required surety bond, BSA/AML compliance program, and cash-out rails
+- Is the intended licensee, subject to approval for money-services activities: WV Money Transmitter License, FinCEN MSB registration, required surety bond, BSA/AML compliance program, and cash-out rails
 - Provides community governance over adjustable parameters: EMS→M$ base rates, per-user caps, promo pool sizes, phase transition advisory votes, and certain program thresholds
 - Operates on a "one UEI = one vote" principle once minimum participation criteria are met, with super-majority and super-super-majority thresholds for structural or high-impact changes
 - Is explicitly constrained: cannot override hard triggers, reserve-ratio safety bands, or legal/compliance requirements. Hard triggers are automatic and non-overridable by any vote at any threshold.
@@ -88,7 +88,7 @@ H4H remains the final authority for legal, fiduciary, and mission-aligned decisi
 
 ## 2. Program Model and Fee Structure
 
-December review parameters: loads and online purchases 2.55% each (2.00% standard + 0.55% direct reserve); in-person POS 1.85% from Phase 2; internal transfers 0.25% when enabled; ATM $1.25 direct reserve receipt before costs from Phase 2. Shared net receipts after applicable external costs: H4H 30%, MSDUNA treasury 30%, development 14.75%, developer 0.25%, community programs 10%, community projects 15%. Protected principal, seller proceeds and restricted funds are excluded. Existing connectivity obligations require express reconciliation before reallocating dedicated funds. See [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4.
+Revised economic parameters: loads and online purchases 2.55% each (2.00% standard + 0.55% direct reserve); in-person POS 1.85% from Phase 2; internal transfers 0.25% when enabled; ATM $1.25 direct reserve receipt before costs from Phase 2. Shared net receipts after applicable external costs: H4H 30%, MSDUNA treasury 30%, development 14.75%, developer 0.25%, community programs 10%, community projects 15%. Protected principal, seller proceeds and restricted funds are excluded. Existing connectivity obligations require express reconciliation before reallocating dedicated funds. See [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4.
 
 MountainShares operates as a **closed-loop rewards and prepaid-value system** with a two-layer design:
 
@@ -97,30 +97,29 @@ MountainShares operates as a **closed-loop rewards and prepaid-value system** wi
 
 ### 2.1 Fee Overview
 
-All fee parameters are governed by FA-001 (Fee Amendment No. 1, effective June 2026) and the Program Rules – Parameter Tables. The governing values are:
+Fee parameters follow [Program Rules – Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md). Financial activation requires clearance; FA-001 remains a separate technical-services instrument.
 
-| Fee Type | Current Rate | Primary Purpose |
+| Fee type | Revised rate | Function |
 |---|---|---|
-| Load fee | 2.85% of fiat load | Operations, treasury, platform, community |
-| Internal transfer fee | 0.25% | Treasury Reserve (100%) |
-| Merchant fee | 1.80% | Treasury building through commerce |
-| ATM / refund fee | $1.25 flat per transaction | Treasury Reserve |
-| Supplemental treasury assessment | +0.55% of gross transaction volume | Treasury Reserve (supplemental, assessed on volume not fee revenue) |
+| PMS load | 2.55% | 2.00% standard + 0.55% direct reserve |
+| Online purchase | 2.55% | 2.00% standard + 0.55% direct reserve |
+| In-person POS | 1.85% | Phase 2+ only; standard fee |
+| Internal transfer | 0.25% | Standard fee when enabled |
+| ATM withdrawal | $1.25 flat | Phase 2+; direct reserve receipt before costs |
 
 ### 2.2 Fee Revenue Allocation
 
-All collected fee revenue is allocated per the following fixed split:
+| Account | Share of net shared receipts |
+|---|---:|
+| H4H | 30.00% |
+| MSDUNA Treasury Reserve | 30.00% |
+| Development | 14.75% |
+| Developer | 0.25% |
+| Community Programs | 10.00% |
+| Community Projects | 15.00% |
+| Total | 100.00% |
 
-| Bucket | Allocation | Recipient / Purpose |
-|---|---|---|
-| 1 | 30% | Harmony for Hope, Inc. (H4H Operations) — nonprofit administration, staffing, compliance, legal, program delivery |
-| 2 | 30% | Treasury Reserve — grows backing reserve; supports phase transition thresholds and liquidity |
-| 3 | 15% | Platform Development — ongoing development of The Commons app, Ms. Allis infrastructure, technical systems |
-| 4 | 15% | Community Connectivity – Operations — public-good connectivity programs (always available, never paywalled) |
-| 5 | 10% | Community Connectivity – Infrastructure — public-good connectivity infrastructure (always available, never paywalled) |
-| — | +0.55% | Treasury Reserve (Supplemental) — assessed separately on gross transaction volume |
-
-> **Community Connectivity Note:** Buckets 4 and 5 together represent 25% of fee revenue and are dedicated to public-good community connectivity. These programs and the infrastructure supporting them are permanently available to all community members and are never paywalled. Education, mutual aid, and cultural preservation activities remain as EMS-earning activities for participants and as eligible programming categories, but are not separately enumerated as fee-revenue buckets.
+The 0.55% load and online component and the $1.25 ATM fee are direct reserve receipts before costs, not included again in the shared pool. Existing free connectivity and restricted-fund obligations remain protected. See [Program Rules – Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §4 for cost treatment, prior connectivity allocation reconciliation and related-party controls.
 
 Governance floors that cannot be reduced by ordinary DAO vote:
 - Minimum Treasury Reserve allocation: 20%
@@ -134,14 +133,7 @@ From the user's perspective: "Load $100" always results in a **100 M$ balance** 
 
 ### 2.4 Why This Fee Structure Matters to Funders
 
-Every transaction type contributes to both operations and reserve growth:
-- Load fees fund operations and build reserves simultaneously
-- Transfer fees flow 100% to the Treasury Reserve
-- Merchant fees are the primary treasury-building mechanism as commerce scales
-- The +0.55% supplemental assessment creates continuous compounding reserve growth proportional to volume
-- Community Connectivity buckets (25% combined) ensure permanent, publicly accessible programming without cost barriers
-
-As MountainShares activity increases, the treasury grows. This compounding mechanism is central to the system's long-term sustainability and the path to Phase 2 and Phase 3 threshold clearance without requiring continuous external grant injections.
+Reserve receipts depend on actual net payment margins, seller settlement, operating costs and authorized retained commercial earnings. Negative-margin routes consume operating or reserve funds; greater volume does not guarantee reserve growth. Community connectivity remains a public-good commitment.
 
 ---
 
@@ -261,18 +253,18 @@ The Phase 3 dividend inverts the Central Appalachian extraction model. Wealth ge
 
 ## 5. Founder's Technical Investment and Capacity Evidence
 
-The December 11 portfolio reports 9,303 H4H contribution hours through December 10, including recent work awaiting corroboration; $1,395,450 is a charitable tracking reference at $150/hour, not cash, audited assets or approved match. The overlapping KTS corporate record reports 6,067.5 hours without an assigned valuation; do not add records. The reported 1.3 million founder EMS is a separate unverified research input, proposed for release over 60 qualifying Phase 3 months. Private KTS capital is separate; its draft Phase 2 trigger conflicts with the December direction and requires contract reconciliation.
+The December 11 portfolio reports 9,303 H4H contribution hours through December 10, including recent work awaiting corroboration; $1,395,450 is a charitable tracking reference at $150/hour, not cash, audited assets or approved match. The overlapping KTS corporate record reports 6,067.5 hours without an assigned valuation; do not add records. The reported 1.3 million founder EMS is a separate unverified research input, scheduled for release over 60 qualifying Phase 3 months. Private KTS capital is separate; its draft Phase 2 trigger conflicts with the December direction and requires contract reconciliation.
 
-KTS (Carrie Ann Kidd personally, pending LLC formation) has made a substantial founder's capital contribution to MountainShares and Ms. Allis:
+The historical May 2026 technical-service record includes:
 
 - **6,067.5 hours** of senior geospatial, AI, and systems architecture work from March 23, 2025 through May 14, 2026
-- Valued at **$150/hour**, totaling a documented capital contribution of **$910,125**
+- At the historical $150/hour reference, $910,125 in tracked value, not a verified cash contribution or current payable
 - Detailed timesheets, monthly roll-ups, and milestone logs are available to support grant audits and due diligence
-- Infrastructure is not hypothetical — the Ms. Allis node and server cluster are physically operational at 704 Main Street, Mount Hope, WV 25880
+- Infrastructure development records provide evidence of technical work; current deployment and production status require separate verification
 
 For funders, this contribution:
 - Demonstrates significant **pre-award investment** and real technical capacity
-- Provides **in-kind match documentation** for eligible grant programs accepting such match
+- May support grant match documentation only where independently verified and accepted by the funder
 - Reduces technical risk — core infrastructure already exists and has been tested rather than being conceptual
 - Is treated as founder's capital into a commons system; no charitable deduction is claimed for the value of time, and no expectation of profit distributions from H4H is created by this contribution
 
@@ -324,7 +316,7 @@ This constraint architecture is specifically designed to protect funders, partic
 
 Active Southern West Virginia's [Community Captain program](https://activeswv.org/community-captains/) informed H4H's Community Champions approach, including founder-reported permission to adapt the notebook for artists and musicians. Existing historical acknowledgment is retained. This is program lineage, not a current partnership, approval or financial endorsement.
 
-December 2026 Economic Outlook and Institutional Review and December 11 public information portfolio inform these amendments. Conditional financial model outcomes are not a probability of success, an established participation threshold, or a minimum Phase 0 funding requirement. Actual demand, net margins, operating cash, task supply and legal qualification must be verified.
+December 2026 Economic Outlook and Institutional Review and December 11 public information portfolio inform these revisions. Conditional financial model outcomes are not a probability of success, an established participation threshold, or a minimum Phase 0 funding requirement. Actual demand, net margins, operating cash, task supply and legal qualification must be verified.
 
 MountainShares is a community-governed, nonprofit-operated rewards and prepaid-value system that:
 
@@ -350,7 +342,7 @@ For funders, this overview provides a coherent picture of who operates MountainS
 - **UEI:** Unique Economic Identity; each participant's persistent identity in the system and governance structure.
 - **Participation Weight (PW):** Phase 3 dividend allocation score — Verified Months Active × Activity Multiplier.
 - **Benefits-Sensitive Account (BSA):** Enhanced-protection account for participants receiving or potentially receiving means-tested public benefits.
-- **EMS Recognition Bonus:** Phase 3 optional distribution form — permanent recognition hours instead of M$ or USD. Irrevocable per event. Not income or assets. Benefits impact under benefits-counsel review; no MountainShares-specific PLR obtained.
+- **EMS Recognition Bonus:** Voluntary permanent nonfinancial PNG/GIF recognition and separate service history, not additional redeemable EMS. No assurance of tax or benefit exclusion; no automatic monetary award or surrender.
 - **Hard Trigger:** Automatic system rule enforced by Ms. Allis and the Phase Management Controller. Non-overridable by any governance vote at any threshold.
 - **Reversion Cascade:** Automatic return to prior-phase buying-power rules when reserve thresholds fall below the applicable floor.
 - **Structural Boundary Breach:** Any mechanism that creates founder equity through H4H, community EMS, or the community surplus pool.

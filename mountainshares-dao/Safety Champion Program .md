@@ -1,6 +1,6 @@
 # Safety Champion Program
 
-> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Financial functions require separate qualification and authorization. December economic parameters are proposed for institutional review, not an effective tariff, executed contract, proven financial performance or license. Historical versions and changelog entries are preserved.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding; financial functions require applicable legal and operational clearance.
 
 > **Disciplinary Context: Appalachian Economic Commons**
 > This document instantiates Polymathmatic Geography principles P1, P9, P16, and related axioms for the Appalachian economic commons:
@@ -9,9 +9,9 @@
 > - **P16 – Power accountable to place:** Champions are WV residents and WV-grounded institutions. Their role exists specifically to make the system answerable to the people and places it serves, not to external benchmarks or remote reviewers.
 
 **Version:** 2.1
-**Date:** June 19, 2026
+**Date:** December 13, 2026
 **Status:** DAO Governance Document — Structural Rewrite
-**Scope:** West Virginia statewide — Phase 1 operational, Phase 2 and Phase 3 forward-looking
+**Scope:** West Virginia EMS earning; external online purchasing where authorized; Phase 0 development and later phase design
 **Related documents:** [DAO Governance Charter](MountainShares%20DAO%20Governance%20Charter.md), [Audit and Risk Management Plan](Audit%20and%20Risk%20Management%20Plan.md), [Phase 1 Specification](MountainShares%20Phase%201%3A%20Economic%20Safety%20Specification.md), [KPI Specification v3.0](MountainShares%20KPI%20Specification.md), [Complete System Overview](MountainShares%3A%20Complete%20System%20Overview%20and%20Benefits.md)
 
  > **Entity Status Notice:** June 2026 instruments describe KTS as an individual trade name; the December portfolio identifies separate KTS corporate records. Current registration, assignment and executed licensing require documentary confirmation.

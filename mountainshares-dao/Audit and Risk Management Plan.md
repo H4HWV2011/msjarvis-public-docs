@@ -1,6 +1,6 @@
 # Audit and Risk Management Plan
 
-> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Financial functions require separate qualification and authorization. December economic parameters are proposed for institutional review, not an effective tariff, executed contract, proven financial performance or license. Historical versions and changelog entries are preserved.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding; financial functions require applicable legal and operational clearance.
 
 > **Disciplinary Context: Appalachian Economic Commons**
 > This document instantiates Polymathmatic Geography principles P1, P9, P16, and related axioms for the Appalachian economic commons:
@@ -11,9 +11,9 @@
 > - **Bounties and corrective action:** Post-incident reviews and risk-register updates (5.2–5.3, 4) create structured hooks where future bounty or corrective programs can be anchored to specific failure modes and mitigations.
 
 **Version:** 2.1
-**Date:** June 19, 2026
+**Date:** December 13, 2026
 **Status:** DAO Governance Document — Structural Rewrite
-**Scope:** West Virginia statewide — Phase 1 operational, Phase 2 and Phase 3 forward-looking
+**Scope:** West Virginia EMS earning; external online purchasing where authorized; Phase 0 development and later phase design
 **Related documents:** [Program Rules](MountainShares%20Program%20Rules(Draft).md), [Program Rules – Parameter Tables](Program%20Rules%20%E2%80%93%20Parameter%20Tables.md), [Phase 1 Specification](MountainShares%20Phase%201%3A%20Economic%20Safety%20Specification.md), [Phase 2 Specification](MountainShares%20Phase%202%3A%20Regional%20Growth%20Specification.md), [Phase 3 Specification](MountainShares%20Phase%203%3A%20Surplus%20Distribution%20Specification.md), [DAO Governance Charter](MountainShares%20DAO%20Governance%20Charter.md), [KPI Specification v3.0](MountainShares%20KPI%20Specification.md)
 
 > **DRAFT – AUDIT AND RISK PLAN**
@@ -51,7 +51,7 @@ The Audit and Risk Management Plan is designed to:
 
 ### 2.1 Financial and Treasury Audits
 
-December review parameters: loads and online purchases 2.55% each (2.00% standard + 0.55% direct reserve); in-person POS 1.85% from Phase 2; internal transfers 0.25% when enabled; ATM $1.25 direct reserve receipt before costs from Phase 2. Shared net receipts after applicable external costs: H4H 30%, MSDUNA treasury 30%, development 14.75%, developer 0.25%, community programs 10%, community projects 15%. Protected principal, seller proceeds and restricted funds are excluded. Existing connectivity obligations require express reconciliation before reallocating dedicated funds. See [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4.
+Revised economic parameters: loads and online purchases 2.55% each (2.00% standard + 0.55% direct reserve); in-person POS 1.85% from Phase 2; internal transfers 0.25% when enabled; ATM $1.25 direct reserve receipt before costs from Phase 2. Shared net receipts after applicable external costs: H4H 30%, MSDUNA treasury 30%, development 14.75%, developer 0.25%, community programs 10%, community projects 15%. Protected principal, seller proceeds and restricted funds are excluded. Existing connectivity obligations require express reconciliation before reallocating dedicated funds. See [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4.
 
 Eligible liquid treasury divided by prospective dollar exposure: outstanding ordinary and locked founder EMS multiplied by the applicable rate, plus outstanding PMS principal. Separate 100% PMS backing; held bond security and loan principal excluded from eligible liquid treasury. Phase 2 $10/EMS and 300%; Phase 3 activation-date IS/DGI volunteer-time reference and 500%. Operating liquidity is a separate test.
 
@@ -403,10 +403,10 @@ Any material changes are documented with version numbers, dates, and a brief cha
 - **Structural Boundary Breach:** Any mechanism that creates founder equity through H4H, community EMS, or the community surplus pool. Classified as Level 4 Critical incident regardless of financial magnitude.
 - **Durable Audit Trail:** The combination of internal audit logs, IPFS-anchored governance records, and Ms. Allis automated event logs that together constitute the reconstructable history of MountainShares operations.
 - **Benefits-Sensitive Account (BSA):** An account with enhanced protections for participants receiving or potentially receiving means-tested public benefits.
-- **EMS Recognition Bonus:** Phase 3 optional distribution form — permanent recognition hours instead of M$ or USD; irrevocable per event; not income or assets for any purpose; any benefits or tax treatment under benefits-counsel review.
+- **EMS Recognition Bonus:** Voluntary permanent nonfinancial PNG/GIF recognition and separate service history, not additional redeemable EMS. No assurance of tax or benefit exclusion; no automatic monetary award or surrender.
 - **Participation Weight (PW):** Phase 3 dividend allocation score — Verified Months Active × Activity Multiplier.
 - **Dividend Farming:** Simulating or fabricating community activity to artificially inflate Participation Weight. Prohibited; subject to permanent PW forfeiture.
-- **Three-Box Structure:** Entity wall separating H4H (charitable anchor), MountainShares Commons/DUNA (community ledger and money-services licensee of record), and KTS (founder commercial engine).
+- **Three-Box Structure:** Entity wall separating H4H (charitable anchor), MountainShares Commons/DUNA (community ledger and intended regulated money-services operator), and KTS (founder commercial engine).
 
 ---
 

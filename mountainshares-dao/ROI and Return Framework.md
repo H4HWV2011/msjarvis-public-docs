@@ -1,6 +1,6 @@
 # MountainShares ROI and Return Framework
 
-> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Financial functions require separate qualification and authorization. December economic parameters are proposed for institutional review, not an effective tariff, executed contract, proven financial performance or license. Historical versions and changelog entries are preserved.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding; financial functions require applicable legal and operational clearance.
 
 **Applies to:** MountainShares-related participation, operations, community-value measurement, and any future private-capital discussion  
 **Does not apply to:** A current securities offering, promise of investment return, charitable solicitation, or binding distribution agreement
@@ -227,7 +227,7 @@ MountainShares should report performance in separate categories rather than coll
 
 ## 10. Forecasting policy
 
-December 2026 Economic Outlook and Institutional Review and December 11 public information portfolio inform these amendments. Conditional financial model outcomes are not a probability of success, an established participation threshold, or a minimum Phase 0 funding requirement. Actual demand, net margins, operating cash, task supply and legal qualification must be verified.
+December 2026 Economic Outlook and Institutional Review and December 11 public information portfolio inform these revisions. Conditional financial model outcomes are not a probability of success, an established participation threshold, or a minimum Phase 0 funding requirement. Actual demand, net margins, operating cash, task supply and legal qualification must be verified.
 
 43,008 adaptive cases tested over 720 months; 4,510 met conditional lifecycle criteria (no account deficit, full founder release, at least two Jubilee events, terminal Phase 3 and nonnegative trailing-year net flow in six accounts). Some passes experienced reserve interruptions. The study's $1M treasury and $15M operating examples are not Phase 0 requirements.
 

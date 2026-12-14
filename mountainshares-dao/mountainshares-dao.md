@@ -1,6 +1,6 @@
 # MountainShares DAO
 
-> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Financial functions require separate qualification and authorization. December economic parameters are proposed for institutional review, not an effective tariff, executed contract, proven financial performance or license. Historical versions and changelog entries are preserved.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding; financial functions require applicable legal and operational clearance.
 
 > **Disciplinary Context**  
 > - **Instrument:** Economic Commons – a deliberately designed, closed‑loop payment and governance system treated as shared institutional infrastructure rather than a speculative asset.  
@@ -15,7 +15,7 @@ MountainShares is a DAO‑based economic and governance system intended to keep 
 
 Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 in-person POS and discretionary ATM only after authorization; Phase 3 conditional FVSR, founder release and Jubilee; Phase 4 intended independent member governance. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding.
 
-Conditional community surplus benefits may be available only under lawful approved Jubilee rules, not as investment yield. December 2026 Economic Outlook and Institutional Review and December 11 public information portfolio inform these amendments. Conditional financial model outcomes are not a probability of success, an established participation threshold, or a minimum Phase 0 funding requirement. Actual demand, net margins, operating cash, task supply and legal qualification must be verified.
+Conditional community surplus benefits may be available only under lawful approved Jubilee rules, not as investment yield. December 2026 Economic Outlook and Institutional Review and December 11 public information portfolio inform these revisions. Conditional financial model outcomes are not a probability of success, an established participation threshold, or a minimum Phase 0 funding requirement. Actual demand, net margins, operating cash, task supply and legal qualification must be verified.
 
 - Encourage more economic activity and value circulation within participating local communities, rather than defaulting to distant financial and platform intermediaries.  
 - Give residents, nonprofits, and local businesses a documented, auditable role in shaping shared rules, resource allocation, and priorities.  

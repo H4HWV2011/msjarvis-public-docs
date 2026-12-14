@@ -1,8 +1,8 @@
 # MountainShares KPI Specification — Phases 0 through 3, Years 1–5+
 
-> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Financial functions require separate qualification and authorization. December economic parameters are proposed for institutional review, not an effective tariff, executed contract, proven financial performance or license. Historical versions and changelog entries are preserved.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding; financial functions require applicable legal and operational clearance.
 
-> **Numerical reconciliation:** December amendments and Parameter Tables §4 govern proposed economics. Legacy numerical examples retained below are historical illustrations only and must not be implemented as current tariffs or activation targets.
+> **Economic parameters:** [Program Rules – Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4 contains the revised design parameters; prior dated illustrations are historical, not operative tariffs or activation criteria.
 
 **Version 3.1 | Phases 0–3 | Years 1 through 5+**
 **Document Owner:** Harmony for Hope, Inc.
@@ -79,7 +79,7 @@ This KPI is the single most critical metric in the entire specification. All pha
 
 | KPI | Phase 2 Threshold | Phase 3 Threshold | Reversion Trigger |
 |---|---|---|---|
-| Treasury Reserve / (Total EMS + M$) | ≥ 300% | ≥ 500% | < 300% (Phase 2) / < 500% (Phase 3) |
+| eligible liquid treasury / prospective dollar exposure | ≥ 300% | ≥ 500% | < 300% (Phase 2) / < 500% (Phase 3) |
 | Formation & transition fees paid from Reserve | Fully paid | Carried forward | System reverts if fees outstanding at activation |
 | Minimum consecutive quarters at threshold before activation | 2 quarters | 2 quarters | Immediate reversion if metric drops below floor |
 
@@ -112,7 +112,7 @@ Targets are provisional and must be revisited after 6 to 12 months of production
 
 Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 in-person POS and discretionary ATM only after authorization; Phase 3 conditional FVSR, founder release and Jubilee; Phase 4 intended independent member governance. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding.
 
-Historical year-numbered projections are illustrative, not activation criteria or forecasts. December review parameters: loads and online purchases 2.55% each (2.00% standard + 0.55% direct reserve); in-person POS 1.85% from Phase 2; internal transfers 0.25% when enabled; ATM $1.25 direct reserve receipt before costs from Phase 2. Shared net receipts after applicable external costs: H4H 30%, MSDUNA treasury 30%, development 14.75%, developer 0.25%, community programs 10%, community projects 15%. Protected principal, seller proceeds and restricted funds are excluded. Existing connectivity obligations require express reconciliation before reallocating dedicated funds. See [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4.
+Historical year-numbered projections are illustrative, not activation criteria or forecasts. Revised economic parameters: loads and online purchases 2.55% each (2.00% standard + 0.55% direct reserve); in-person POS 1.85% from Phase 2; internal transfers 0.25% when enabled; ATM $1.25 direct reserve receipt before costs from Phase 2. Shared net receipts after applicable external costs: H4H 30%, MSDUNA treasury 30%, development 14.75%, developer 0.25%, community programs 10%, community projects 15%. Protected principal, seller proceeds and restricted funds are excluded. Existing connectivity obligations require express reconciliation before reallocating dedicated funds. See [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4.
 
 The MountainShares rollout progresses through four operational phases, each with distinct geographic scope, participant scale, and structural function:
 
@@ -324,7 +324,7 @@ Phase 0 establishes the operational foundation for everything that follows. The 
 - First NPS/ARC grant application submitted for FCCAC restoration (Q3 2026).
 - KTS entity formation and EIN procurement initiated; Treasury Reserve-funded where applicable and authorized (Q3–Q4 2026).
 
-**Financial Projections — Phase 0**
+**Historical June 2026 illustration — Phase 0 (superseded assumptions)**
 
 | Variable | Value |
 |---|---|
@@ -341,7 +341,7 @@ Phase 0 establishes the operational foundation for everything that follows. The 
 | Allocation to App Development (15%) | ~$176 |
 | Allocation to Community Connectivity – Infrastructure (10%) | ~$118 |
 
-> **Community Connectivity Note:** The Community Connectivity – Operations and Community Connectivity – Infrastructure buckets together represent 25% of fee revenue. These funds support public-good connectivity and are permanently public-facing and never paywalled. Education, mutual aid, and cultural preservation remain EMS-earning activities, but are not separate fee-revenue buckets.
+> **Historical allocation note:** The illustration above uses the June five-account split. The revised six-account net-receipt design is defined in Parameter Tables §4; existing public connectivity and restricted-fund commitments remain protected.
 
 Phase 0 is not designed to be revenue-positive. Operations are primarily funded by the founder's in-kind technical investment and the Year 1 Seed Ask of $30,000. Where lawfully authorized, procurement and formation costs (including KTS entity formation, legal counsel, and system procurement) may draw on the Treasury Reserve.
 
@@ -365,7 +365,7 @@ Phase 0 is not designed to be revenue-positive. Operations are primarily funded 
 - FCCAC resident artist program formally launched (Q1 2027).
 - Full corridor-scale ALLIS hardware procurement (Q4 2027), contingent on grant awards; procurement costs drawn on Treasury Reserve where authorized.
 
-**Financial Projections — Phase 1**
+**Historical June 2026 illustration — Phase 1 (superseded assumptions)**
 
 | Variable | Value |
 |---|---|
@@ -382,7 +382,7 @@ Phase 0 is not designed to be revenue-positive. Operations are primarily funded 
 | Allocation to App Development (15%) | ~$6,353 |
 | Allocation to Community Connectivity – Infrastructure (10%) | ~$4,235 |
 
-> **Community Connectivity Note:** The Community Connectivity – Operations and Community Connectivity – Infrastructure buckets together represent 25% of fee revenue. These funds support public-good connectivity and are permanently public-facing and never paywalled. Education, mutual aid, and cultural preservation remain EMS-earning activities, but are not separate fee-revenue buckets.
+> **Historical allocation note:** The illustration above uses the June five-account split. The revised six-account net-receipt design is defined in Parameter Tables §4; existing public connectivity and restricted-fund commitments remain protected.
 
 ---
 
@@ -406,7 +406,7 @@ Phase 0 is not designed to be revenue-positive. Operations are primarily funded 
 - DUNA transition and KTS arm's-length structuring costs funded from Treasury Reserve where authorized.
 - Reserve solvency dashboard published publicly.
 
-**Financial Projections — Phase 2**
+**Historical June 2026 illustration — Phase 2 (superseded assumptions)**
 
 | Variable | Value |
 |---|---|
@@ -423,7 +423,7 @@ Phase 0 is not designed to be revenue-positive. Operations are primarily funded 
 | Allocation to App Development (15%) | ~$200,550 |
 | Allocation to Community Connectivity – Infrastructure (10%) | ~$133,700 |
 
-> **Community Connectivity Note:** The Community Connectivity – Operations and Community Connectivity – Infrastructure buckets together represent 25% of fee revenue. These funds support public-good connectivity and are permanently public-facing and never paywalled. Education, mutual aid, and cultural preservation remain EMS-earning activities, but are not separate fee-revenue buckets.
+> **Historical allocation note:** The illustration above uses the June five-account split. The revised six-account net-receipt design is defined in Parameter Tables §4; existing public connectivity and restricted-fund commitments remain protected.
 
 ---
 
@@ -448,7 +448,7 @@ Phase 3 unfolds across four operational sub-stages: ramp, threshold, safety marg
 - Diaspora USD storefront fully operational; Appalachian Premium product line live.
 - Reserve solvency ratio monitored monthly against 500% target; early-warning alerts at 525%.
 
-**Financial Projections — Phase 3 Ramp**
+**Historical June 2026 illustration — Phase 3 Ramp (superseded assumptions)**
 
 | Variable | Value |
 |---|---|
@@ -465,22 +465,22 @@ Phase 3 unfolds across four operational sub-stages: ramp, threshold, safety marg
 | Allocation to App Development (15%) | ~$1,227,120 |
 | Allocation to Community Connectivity – Infrastructure (10%) | ~$818,080 |
 
-> **Community Connectivity Note:** The Community Connectivity – Operations and Community Connectivity – Infrastructure buckets together represent 25% of fee revenue. These funds support public-good connectivity and are permanently public-facing and never paywalled. Education, mutual aid, and cultural preservation remain EMS-earning activities, but are not separate fee-revenue buckets.
+> **Historical allocation note:** The illustration above uses the June five-account split. The revised six-account net-receipt design is defined in Parameter Tables §4; existing public connectivity and restricted-fund commitments remain protected.
 
 #### Phase 3 Threshold (2030, Year 5)
 
-**Target End-of-Year Participants.** ~315,800 (inner-core sustainability threshold).
+**Phase 3 qualification.** No fixed sustainability count; apply Phase 2 §11 and measured economics.
 **Target Merchants.** ~2,500.
 
 **Key Activities and Milestones**
 
-- Inner-core sustainability threshold of 315,800 active participants reached.
-- 500% reserve floor structurally sustainable through combined inflows (fees + diaspora premium + grants + founder match).
+- Verify all Phase 3 graduation conditions and sustainable operating receipts.
+- Demonstrate prospective 500% reserve coverage from eligible liquid assets after costs; no assumption of sustainability from enrollment alone.
 - EMS buying-power expansion confirmed active; reversion contingency documented and tested.
 - Project enters steady-state operations; emergency reserve protocols documented and tested.
 - Documentation handoff: full operational runbook published to GitHub; community governance fully takes responsibility for ongoing operations under H4H umbrella.
 
-**Financial Projections — Phase 3 Threshold**
+**Historical June 2026 illustration — Phase 3 Threshold (superseded assumptions)**
 
 | Variable | Value |
 |---|---|
@@ -497,16 +497,16 @@ Phase 3 unfolds across four operational sub-stages: ramp, threshold, safety marg
 | Allocation to App Development (15%) | ~$3,601,455 |
 | Allocation to Community Connectivity – Infrastructure (10%) | ~$2,400,970 |
 
-> **Community Connectivity Note:** The Community Connectivity – Operations and Community Connectivity – Infrastructure buckets together represent 25% of fee revenue. These funds support public-good connectivity and are permanently public-facing and never paywalled. Education, mutual aid, and cultural preservation remain EMS-earning activities, but are not separate fee-revenue buckets.
+> **Historical allocation note:** The illustration above uses the June five-account split. The revised six-account net-receipt design is defined in Parameter Tables §4; existing public connectivity and restricted-fund commitments remain protected.
 
 #### Phase 3 Safety Margin (2031, Year 6)
 
-**Target End-of-Year Participants.** ~383,000 (margin-of-safety target).
+**Phase 3 safety margin.** Determined by actual eligible reserve and operating liquidity.
 **Target Merchants.** ~4,000.
 
 The safety margin year provides operational headroom against shock, seasonal variation, and unforeseen disruption. Reaching this target confirms structural resilience beyond bare sustainability.
 
-**Financial Projections — Phase 3 Safety Margin**
+**Historical June 2026 illustration — Phase 3 Safety Margin (superseded assumptions)**
 
 | Variable | Value |
 |---|---|
@@ -523,7 +523,7 @@ The safety margin year provides operational headroom against shock, seasonal var
 | Allocation to App Development (15%) | ~$5,689,508 |
 | Allocation to Community Connectivity – Infrastructure (10%) | ~$3,793,005 |
 
-> **Community Connectivity Note:** The Community Connectivity – Operations and Community Connectivity – Infrastructure buckets together represent 25% of fee revenue. These funds support public-good connectivity and are permanently public-facing and never paywalled. Education, mutual aid, and cultural preservation remain EMS-earning activities, but are not separate fee-revenue buckets.
+> **Historical allocation note:** The illustration above uses the June five-account split. The revised six-account net-receipt design is defined in Parameter Tables §4; existing public connectivity and restricted-fund commitments remain protected.
 
 #### Phase 3 Mature (2032+, Year 7+)
 
@@ -532,7 +532,7 @@ The safety margin year provides operational headroom against shock, seasonal var
 
 Steady-state operations. All KPIs at or above Phase 3 mature targets. Reserve backing stable at 500%. Treasury surplus accumulating beyond reserve requirements; surplus directed into expanded Community Connectivity infrastructure and operations, additional ALLIS infrastructure, and corridor extensions into adjacent Appalachian states.
 
-**Financial Projections — Phase 3 Mature (steady-state)**
+**Historical June 2026 illustration — Phase 3 Mature (steady-state) (superseded assumptions)**
 
 | Variable | Annual Value |
 |---|---|
@@ -549,11 +549,11 @@ Steady-state operations. All KPIs at or above Phase 3 mature targets. Reserve ba
 | Allocation to App Development (15%) | ~$6,981,000 |
 | Allocation to Community Connectivity – Infrastructure (10%) | ~$4,654,000 |
 
-> **Community Connectivity Note:** The Community Connectivity – Operations and Community Connectivity – Infrastructure buckets together represent 25% of fee revenue. These funds support public-good connectivity and are permanently public-facing and never paywalled. Education, mutual aid, and cultural preservation remain EMS-earning activities, but are not separate fee-revenue buckets.
+> **Historical allocation note:** The illustration above uses the June five-account split. The revised six-account net-receipt design is defined in Parameter Tables §4; existing public connectivity and restricted-fund commitments remain protected.
 
 ---
 
-## 6. Financial Projections Summary (All Phases)
+## 6. Historical Financial Projections Summary (June 2026 assumptions; not operative)
 
 | Year | Phase | Avg Participants | Total Fee Revenue | To Treasury Reserve | To H4H Operations |
 |---|---|---|---|---|---|
@@ -565,13 +565,13 @@ Steady-state operations. All KPIs at or above Phase 3 mature targets. Reserve ba
 | 2031 | Phase 3 safety margin | ~349,400 | ~$37,930,050 | ~$11,379,015 | ~$11,379,015 |
 | 2032+ | Phase 3 mature | 400,000+ | ~$46,540,000 | ~$13,962,000 | ~$13,962,000 |
 
-All projections assume conservative-to-moderate adoption rates within the published phase ranges. Actual performance will be reviewed quarterly and the projections revised as live data accumulates.
+The tables preserve the June planning illustrations and their old tariff and allocation assumptions, not a forecast, adopted target or current cash-flow calculation. The December study tests materially different net-fee, spending and reserve relationships. Actual performance must be measured quarterly; no calendar-based phase activation.
 
 ---
 
 ## 7. Reserve Building Strategy
 
-The 500% reserve floor at Phase 3 mature requires approximately $300 million in liquid backing for the projected $60 million in M$ circulation. The reserve is built through four converging streams, each calibrated against the phase progression. **Before any EMS buying-power expansion may activate, all Treasury Reserve-funded formation, procurement, and transition costs must have been fully paid from the reserve, and the reserve must independently satisfy the applicable solvency ratio threshold.**
+The Phase 3 floor is five times the prospective dollar exposure of outstanding ordinary and founder EMS plus PMS principal, with separate 100% PMS backing. It cannot be inferred from a projected spendable balance alone. Prior formation and transition costs must be lawfully settled and the applicable reserve tests independently satisfied.
 
 **Stream 1: Transaction Fee Allocation (30% of Total Fee Revenue)**
 
@@ -632,7 +632,7 @@ For each additional KPI, display:
 - Current value.
 - 3 to 6 month trend.
 - Target range for the current phase, with visual bands (green, orange, red).
-- Phase progression marker indicating position relative to the inner-core threshold (% of 315,800).
+- Phase progression marker based on measured qualification criteria, reserve headroom and account liquidity.
 - EMS appreciation status indicator: Inactive / Conditionally Active / Reversion Active.
 - Segment breakdowns by geography, organization type, and designated equity groups, where legally and ethically permissible.
 
