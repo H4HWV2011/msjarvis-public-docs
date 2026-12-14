@@ -33,7 +33,7 @@ This notice is for anyone who receives or may receive means-tested public benefi
 
 You may ask to have your account designated as a **Benefits-Sensitive Account (BSA)** at any time, and you can remove this designation at any time with one click in your account settings.
 
-**If you are unsure whether this applies to you, you can turn on BSA protections as a precaution.** You control this setting. No verification is required, no questions are asked, and you can change it whenever your situation changes. BSA status is private — it is never shared with other Commons members, never reported to any government agency, and never sold or shared with any third party.
+**If you are unsure whether this applies to you, you can turn on BSA protections as a precaution.** You control this setting. No verification is required, no questions are asked, and you can change it whenever your situation changes. BSA status is private, not visible to other Commons members and never sold. Limited authorized processing and legally required reporting or disclosure remain subject to Section 9 and the Privacy Policy.
 
 ---
 
@@ -51,7 +51,7 @@ It is:
 - A record in the community recognition ledger of time you contributed to the commons
 - Comparable to traditional time bank credits — the same model used by community time banks nationwide
 - Intended as reciprocal service recognition; tax and benefit classification of earning, holding and conversion requires individual review. No MountainShares-specific private letter ruling is established.
-- Permanent and non-transferable — it cannot be sold, gifted, or taken away
+- Verified contribution history is preserved separately from outstanding convertible EMS; transfer and conversion restrictions follow the governing program rules
 - Visible on your dashboard in the recognition ledger
 
 It is **not:**
@@ -71,7 +71,7 @@ It is **not:**
 | **Phase 2** | 1 EMS = $10.00 USD equivalent | Treasury Reserve Solvency Ratio ≥ 300% for 2+ consecutive quarters; all transition costs paid; automatic reversion if ratio falls below 300% |
 | **Phase 3** | 1 EMS = **FVSR** in effect on Phase 3 activation date (April 2026 preliminary 2025 reference: $36.14) | Treasury Reserve Solvency Ratio ≥ 500% for 2+ consecutive quarters; all prior-phase costs paid; automatic reversion if ratio falls below 500% |
 
-No participant — BSA-flagged or otherwise — holds a vested right to Phase 2 or Phase 3 buying-power rates. The higher rates activate only if the treasury achieves the required threshold and remain active only as long as the treasury maintains it. If the treasury falls below the threshold, the system automatically reverts. This is not a risk — it is the safety architecture.
+No participant — BSA-flagged or otherwise — holds a vested right to Phase 2 or Phase 3 buying-power rates. The higher rates activate only if the treasury achieves the required threshold and remain active only as long as the treasury maintains it. If the treasury falls below the threshold, the system automatically reverts. Reversion is a safety control, but it can affect the timing and availability of conversion.
 
 **No equity instrument reaches any resident through EMS, M$, BSA, or any other Commons account mechanism.** Any document, communication, or representation to the contrary is incorrect and should be reported to H4H immediately. Securities-law treatment is under review by securities counsel; this document makes no representation as to whether EMS or M$ is or is not a security.
 
@@ -87,7 +87,7 @@ It is:
 - Created when you deposit your own USD into the system via an approved payment channel
 - Spendable inside The Commons for goods and services from local merchants
 - Subject to monthly loading caps for BSA accounts (to help you stay within asset limits)
-- Available for ATM cash-out subject to program rules, availability, and fees
+- Available for routine ATM cash-out no earlier than Phase 2, subject to separate authorization, BSA safeguards, program rules and fees
 
 It is **not:**
 - A bank account or savings account
@@ -101,17 +101,17 @@ For BSA participants, the most important rule is the **monthly loading cap** —
 
 ## 4. How BSA Protections Work in Each Phase
 
-MountainShares is the intended member institution; MountainShares Commons is its participant-facing application. Phase 0 commissioning and authorized online-only tests; Phase 1 online commerce; Phase 2 in-person POS and routine ATM only after separate clearance; Phase 3 conditional EMS conversion and community benefit; Phase 4 intended independent governance handover. Application access is not financial-service authorization. External buyers may purchase online when enabled; EMS earning remains WV-only until approved state onboarding.
+MountainShares is the intended member institution; MountainShares Commons is its participant-facing application. Phase 0 commissioning and authorized online-only tests; Phase 1 online commerce; Phase 2 conditional participant-elected ordinary EMS conversion at $10 per eligible hour, with in-person POS and routine ATM only after separate clearance; Phase 3 conditional conversion at FVSR and community benefit; Phase 4 intended independent governance handover. Application access is not financial-service authorization. External buyers may purchase online when enabled; EMS earning remains WV-only until approved state onboarding.
 
 Loading caps are proposed controls, not safe-harbor resource thresholds. No routine ATM in Phase 0/1; lawful refund rights remain.
 
-### Phase 1 — Current Operation
+### Phase 1 — Planned Online Commerce
 
 ```
 EMS status: Vaulted recognition credits. Tax and benefit treatment requires individual review; no MountainShares-specific ruling or exemption established.
 M$ status: Prepaid stored value. Your own deposited money. Subject to BSA loading cap.
-Conversion: EMS → M$ conversion available within program caps, but does not activate Phase 2 rates.
-BSA loading cap: Active. Defaults to protect SSI $2,000 individual asset limit.
+Conversion: EMS → M$ conversion disabled in Phase 0 and Phase 1; eligible ordinary EMS remains vaulted.
+BSA loading cap: Applies when authorized loading is enabled; a program cap cannot guarantee compliance with household resource limits.
 Forced conversion: Never. You always choose.
 ```
 
@@ -133,7 +133,7 @@ BSA protection in Phase 2: Benefits counselor referral displayed prominently bef
 **What BSA protects in Phase 2:**
 - Prominent benefits counselor referral before any Phase 2 conversion prompt
 - System will not automatically convert vaulted EMS — your election is required for each conversion
-- You can convert a small amount first and observe the impact on your benefits before proceeding
+- Obtain individual benefits advice before any conversion, including small or staged conversions; a small conversion is not necessarily exempt
 - You can disable BSA status if you are no longer receiving benefits and proceed without the referral prompts
 - Staged conversion support: the system allows you to schedule partial conversions across months
 
@@ -150,9 +150,9 @@ EMS Recognition Bonus: An alternative to cash conversion — described in Sectio
 ```
 
 **What BSA protects in Phase 3:**
-- **60-day advance notice** before any Phase 3 distribution event fires — giving you time to consult a benefits counselor before any income is created
+- **60-day advance notice** before any Phase 3 distribution event fires — giving you time to consult a benefits counselor before making a distribution election
 - **Projected allocation information** provided before the distribution event, so you can calculate the impact before electing
-- **EMS Recognition Bonus election** available (see Section 6) — allows you to receive permanent recognition hours instead of M$ or USD if you need to avoid creating income or assets
+- **EMS Recognition Bonus election** available (see Section 6) — allows you to elect permanent nonfinancial PNG/GIF recognition instead of M$ or USD, subject to lawful disposition and individual benefits review
 - Benefits counselor referral displayed prominently at every Phase 3 decision point
 - System will never force a Phase 3 conversion — your election is required
 
@@ -218,7 +218,7 @@ When a Phase 3 distribution event fires, BSA participants are offered the option
 **Scenario 1: You receive SSI and want to participate safely in Phase 1**
 - Enable BSA protections in account settings
 - Log verified qualifying hours within daily limits; preserve lifetime recognition separately. Benefit and tax treatment requires review.
-- Load small amounts of M$ for local shopping (system enforces the BSA cap automatically)
+- Where loading is authorized for your account, load within the BSA cap for eligible online purchases; in-person POS is not enabled in Phase 1
 - Your verified history accumulates and may qualify for participation weight; consult a benefits counselor about the treatment of vaulted balances.
 
 **Scenario 2: Phase 2 activates and you have 50 vaulted EMS hours**
@@ -320,8 +320,8 @@ Traditional reciprocal time banks provide a possible research precedent, not an 
 MountainShares extends this framework digitally:
 - EMS credits log community service hours with full auditability, geo-tagging, and timestamp
 - M$ represents your own deposited funds — not earnings from time credits
-- Phase 2 and Phase 3 conversion is **when countable income may arise** — and you control the timing and amount
-- The EMS Recognition Bonus election provides a non-income path specifically for situations where conversion would create benefits exposure
+- Earning, holding, conversion and distribution may each have distinct income or resource consequences; participant control of conversion does not determine the legal timing of income
+- The EMS Recognition Bonus election provides a nonfinancial alternative; its effect on income or resources requires individual review
 
 **Legal review status:** H4H legal and benefits counsel are reviewing time bank classification alignment with IRS precedent and prepaid account treatment for benefits purposes; no MountainShares-specific Private Letter Ruling has been obtained. This notice is a draft pending benefits attorney review before Phase 1 activation. Nothing in this notice is legal advice or a legal determination. You should always rely on guidance from your benefits agencies and qualified advisors when making decisions about your benefits.
 
@@ -346,7 +346,7 @@ The Commons is not a program that asks you to risk your benefits to participate.
 - Enable or disable BSA protections at any time, without verification or questions
 - Record verified qualifying hours within the same 12 physical plus 8 digital daily issuance limits regardless of BSA status; preserve lifetime history
 - Choose when and how much to convert in Phase 2 and Phase 3
-- Elect the EMS Recognition Bonus in Phase 3 as a non-income alternative
+- Elect the EMS Recognition Bonus in Phase 3 as a nonfinancial alternative, subject to individual review
 - Re-enable BSA protections if your situation changes at any point
 - Participate fully in all Commons activities with BSA protections active
 
