@@ -69,9 +69,9 @@ https://mammakidd.substack.com/p/building-west-virginia-food-commons?r=54iutn
 21. We're Paying $30,000 for People to Try and Steal From You  
     https://mammakidd.substack.com/p/were-paying-30000-for-people-to-try?r=54iutn
 
-## AI, Ms. Jarvis, and Quantarithmia
+## AI, ALLIS, and Quantarithmia
 
-22. Ms. Jarvis: A Technical Case Study in Advanced Distributed AI Architecture  
+22. ALLIS: A Technical Case Study in Advanced Distributed AI Architecture  
     https://mammakidd.substack.com/publish/posts/published
 
 23. When Appalachian Heritage Meets Artificial General Intelligence  
