@@ -14,12 +14,12 @@
 
 ## What This Chapter Is About
 
-This chapter explains how Ms. Jarvis keeps each person's conversational memory
+This chapter explains how ALLIS keeps each person's conversational memory
 completely separate, governed, and free of surveillance-shaped data.
 
 The central question for rural developers is:
 
-> "When Ms. Jarvis remembers past conversations, how does she keep each
+> "When ALLIS remembers past conversations, how does she keep each
 > person's memory separate, governed, and non-surveillance-shaped?"
 
 The answer is the per-user direct-sum routing module: a live, tested piece of
@@ -58,7 +58,7 @@ In mathematics, a direct sum of spaces means each component is completely
 separate — no element of one space leaks into another, and the full combined
 space is simply the collection of all the individual parts.
 
-In Ms. Jarvis, this means:
+In ALLIS, this means:
 
 - User Alpha's conversational memory occupies its own space
 - User Beta's conversational memory occupies its own space
@@ -97,7 +97,7 @@ it to the correct history, private, and staged collection names, and writes and
 reads only within that user's family. There is no code path that routes a new
 write to a shared or legacy collection.
 
-For rural developers: if you deploy Ms. Jarvis for community members in Fayette
+For rural developers: if you deploy ALLIS for community members in Fayette
 County, each member's slug will generate their own three-collection family. No
 member can see, overwrite, or contaminate another member's conversational
 subspace.
@@ -176,7 +176,7 @@ not just in a privacy policy document.**
 
 ## 50.5 Step 2 — Staged Tier: Per-User Without Requiring Consent
 
-The staged tier allows Ms. Jarvis to hold something lightly — to put it in a
+The staged tier allows ALLIS to hold something lightly — to put it in a
 user's space without yet committing to making it permanent.
 
 **Staging probe result for `ch50_demo_alpha`:**
@@ -428,7 +428,7 @@ It claims only:
 Per-user direct-sum decomposition is an as-built feature of conversational
 memory in the July 2026 production stack.
 
-Each user in Mount Hope, across Fayette County, or anywhere Ms. Jarvis is
+Each user in Mount Hope, across Fayette County, or anywhere ALLIS is
 deployed has their own history, private, and staged conversation collections.
 Durable tiers require retention consent. Staged tiers provide a non-durable
 buffer. Forbidden surveillance-shaped metadata is suppressed at the routing
