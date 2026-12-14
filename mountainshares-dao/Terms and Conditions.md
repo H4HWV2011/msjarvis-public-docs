@@ -1,5 +1,7 @@
 # MountainShares Terms and Conditions
 
+> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Financial functions require separate qualification and authorization. December economic parameters are proposed for institutional review, not an effective tariff, executed contract, proven financial performance or license. Historical versions and changelog entries are preserved.
+
 ## Harmony for Hope, Inc.  
 ### MountainShares Commons / DUNA
 
@@ -10,7 +12,7 @@
 
 ---
 
-> **Money-Services Notice:** The MountainShares DAO/DUNA — not H4H — is the licensee of record for money-services activities associated with MountainShares, including the West Virginia Money Transmitter License (WV MTL), the FinCEN MSB registration, the required surety bond, BSA/AML compliance program obligations, and the cash-out rails. H4H is the charitable program sponsor and legal operator of MountainShares but is not the money transmitter. All payment flows, fund custody, and regulatory money-services obligations run through the MountainShares DAO/DUNA as licensee. Users and counterparties should direct money-services inquiries to the DAO/DUNA compliance function.
+ > **Money-Services Notice:** MountainShares through its intended DUNA or approved regulated entity is the proposed money-services operator, not H4H. No current license, registration, bond, custody or processor approval is asserted.
 
 ---
 
@@ -63,7 +65,7 @@ H4H does not issue founder equity through MountainShares, does not convert EMS i
 
 The MountainShares Commons is the community governance and mutual-credit system through which participants engage in local exchange, contribution recognition, and collective decision-making.
 
-The MountainShares DAO/DUNA is the licensee of record for money-services activities, including the West Virginia Money Transmitter License (WV MTL), the FinCEN MSB registration, the required surety bond, BSA/AML compliance program obligations, and the cash-out rails. The Commons operates through the DUNA legal wrapper as the community layer for:
+The MountainShares DAO/DUNA is the intended licensee, subject to approval for money-services activities, including the West Virginia Money Transmitter License (WV MTL), the FinCEN MSB registration, the required surety bond, BSA/AML compliance program obligations, and the cash-out rails. The Commons operates through the DUNA legal wrapper as the community layer for:
 
 - the EMS ledger,
 - the M$ system,
@@ -103,6 +105,10 @@ Participation in MountainShares is a conditional program right, not a property r
 
 ## 5. EMS and M$ Rules
 
+One EMS per verified qualifying WV hour, at most 12 physical and 8 digital hours per person per day, 20 combined. No double counting or automatic credit for screen time; lifetime history remains uncapped. Outside-WV earning requires separate state onboarding. Permanent PNG/GIF recognition does not create a redeemable balance.
+
+Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 in-person POS and discretionary ATM only after authorization; Phase 3 conditional FVSR, founder release and Jubilee; Phase 4 intended independent member governance. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding.
+
 ### 5.1 EMS Recognition
 
 EMS is the contribution-recognition layer of the MountainShares Commons.
@@ -137,6 +143,8 @@ Any appreciating or founder-capital instrument exists, if at all, exclusively on
 ---
 
 ## 6. Treasury, Reserve, and Phase Controls
+
+Eligible liquid treasury divided by prospective dollar exposure: outstanding ordinary and locked founder EMS multiplied by the applicable rate, plus outstanding PMS principal. Separate 100% PMS backing; held bond security and loan principal excluded from eligible liquid treasury. Phase 2 $10/EMS and 300%; Phase 3 activation-date IS/DGI volunteer-time reference and 500%. Operating liquidity is a separate test.
 
 ### 6.1 Treasury Purpose
 
@@ -177,6 +185,8 @@ No participant has a vested right to any future feature until it is lawfully act
 ---
 
 ## 7. Conversion, Cash-Out, and Legal Compliance
+
+No routine cash-out before Phase 2 or without approved payment services. Statutory refund, error-resolution and consumer rights are not waived. December review parameters: loads and online purchases 2.55% each (2.00% standard + 0.55% direct reserve); in-person POS 1.85% from Phase 2; internal transfers 0.25% when enabled; ATM $1.25 direct reserve receipt before costs from Phase 2. Shared net receipts after applicable external costs: H4H 30%, MSDUNA treasury 30%, development 14.75%, developer 0.25%, community programs 10%, community projects 15%. Protected principal, seller proceeds and restricted funds are excluded. Existing connectivity obligations require express reconciliation before reallocating dedicated funds. See [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4.
 
 Any conversion of internal system instruments into external value shall remain subject to:
 
@@ -233,6 +243,8 @@ Participation in MountainShares does not grant any participant an ownership inte
 ---
 
 ## 11. Benefits-Sensitive Participation
+
+Voluntary private designation; no automatic monetary conversion or benefits guarantee. Permanent nonfinancial recognition is separate from redeemable EMS; lawful disclosure and reporting duties remain.
 
 MountainShares is designed with benefits-sensitive safeguards intended to reduce avoidable harm to participants whose eligibility for public benefits may be affected by financial structure or reporting.
 

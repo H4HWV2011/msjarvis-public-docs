@@ -1,5 +1,9 @@
 # MountainShares KPI Specification — Phases 0 through 3, Years 1–5+
 
+> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Financial functions require separate qualification and authorization. December economic parameters are proposed for institutional review, not an effective tariff, executed contract, proven financial performance or license. Historical versions and changelog entries are preserved.
+
+> **Numerical reconciliation:** December amendments and Parameter Tables §4 govern proposed economics. Legacy numerical examples retained below are historical illustrations only and must not be implemented as current tariffs or activation targets.
+
 **Version 3.1 | Phases 0–3 | Years 1 through 5+**
 **Document Owner:** Harmony for Hope, Inc.
 **Maintained at:** 704 Main Street, Mount Hope, West Virginia 25880
@@ -45,8 +49,8 @@ Community EMS appreciation is **deferred, conditional, and reserve-gated**. Comm
 
 | Phase | Treasury Reserve Requirement | Additional Condition |
 |---|---|---|
-| Phase 2 buying-power expansion | Reserve ≥ **300%** of total EMS + M$ outstanding | All Treasury Reserve-funded formation and transition fees fully paid |
-| Phase 3 buying-power expansion | Reserve ≥ **500%** of total EMS + M$ outstanding | Phase 2 conditions satisfied and sustained |
+| Phase 2 buying-power expansion | Reserve ≥ **300%** of prospective dollar exposure | All Treasury Reserve-funded formation and transition fees fully paid |
+| Phase 3 buying-power expansion | Reserve ≥ **500%** of prospective dollar exposure | Phase 2 conditions satisfied and sustained |
 
 ### Reversion Mechanism
 
@@ -67,9 +71,11 @@ The reserve-gated community buying-power expansion is a **community-layer benefi
 
 ## Treasury Reserve Solvency KPI (Core System Health Metric)
 
+Eligible liquid treasury divided by prospective dollar exposure: outstanding ordinary and locked founder EMS multiplied by the applicable rate, plus outstanding PMS principal. Separate 100% PMS backing; held bond security and loan principal excluded from eligible liquid treasury. Phase 2 $10/EMS and 300%; Phase 3 activation-date IS/DGI volunteer-time reference and 500%. Operating liquidity is a separate test.
+
 This KPI is the single most critical metric in the entire specification. All phase-level economic decisions, buying-power expansion activations, reversion events, and Phase 3 transition approvals depend on it.
 
-**Definition.** Treasury Reserve Solvency Ratio = Treasury Reserve balance ÷ Total outstanding (EMS + M$).
+**Definition.** Treasury Reserve Solvency Ratio = eligible liquid Treasury Reserve ÷ prospective dollar exposure.
 
 | KPI | Phase 2 Threshold | Phase 3 Threshold | Reversion Trigger |
 |---|---|---|---|
@@ -96,13 +102,17 @@ This document defines Version 3.1 Key Performance Indicators for the MountainSha
 - Measure the usefulness of the system for commons work and local economic life at each phase.
 - Provide early signals of equity and structural impact in line with the MountainShares thesis.
 - Track Treasury Reserve solvency as the gating condition for any buying-power expansion.
-- Anchor the phased trajectory toward the inner-core sustainability threshold of approximately 315,800 active participants by the end of Year 5 (2030).
+- Measure phase qualification against actual financial and operational evidence; no universal participant threshold or fixed calendar is established.
 
 Targets are provisional and must be revisited after 6 to 12 months of production data in each phase, with revisions documented in a KPI changelog and approved through the MountainShares DUNA governance process.
 
 ---
 
 ## Phase Architecture
+
+Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 in-person POS and discretionary ATM only after authorization; Phase 3 conditional FVSR, founder release and Jubilee; Phase 4 intended independent member governance. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding.
+
+Historical year-numbered projections are illustrative, not activation criteria or forecasts. December review parameters: loads and online purchases 2.55% each (2.00% standard + 0.55% direct reserve); in-person POS 1.85% from Phase 2; internal transfers 0.25% when enabled; ATM $1.25 direct reserve receipt before costs from Phase 2. Shared net receipts after applicable external costs: H4H 30%, MSDUNA treasury 30%, development 14.75%, developer 0.25%, community programs 10%, community projects 15%. Protected principal, seller proceeds and restricted funds are excluded. Existing connectivity obligations require express reconciliation before reallocating dedicated funds. See [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4.
 
 The MountainShares rollout progresses through four operational phases, each with distinct geographic scope, participant scale, and structural function:
 
@@ -112,15 +122,17 @@ The MountainShares rollout progresses through four operational phases, each with
 | Phase 1 | 2027 (Year 2) | Fayette County | ~2,000 | County-scale public rollout |
 | Phase 2 | 2028 (Year 3) | New River Gorge corridor + southern WV | ~40,000 | Regional corridor expansion |
 | Phase 3 ramp | 2029 (Year 4) | Statewide push | ~175,000 | Statewide adoption begins |
-| **Phase 3 threshold** | **2030 (Year 5)** | **Statewide + diaspora** | **~315,800** | **Inner-core sustainability reached** |
-| Phase 3 safety margin | 2031 (Year 6) | Statewide + diaspora | ~383,000 | Margin-of-safety target |
-| Phase 3 mature | 2032+ | Statewide + diaspora | 400,000+ | Steady-state operations |
+| **Phase 3 qualification** | **Gate-dependent** | **WV earning + authorized outside buyers** | **≥10,000 active UEIs across ≥10 counties; all Phase 2 §11 criteria apply** | **No proven sustainability threshold** |
+| Phase 3 safety margin | Evidence-dependent | WV + external purchasing | Not established | Test liquidity and reserve headroom |
+| Phase 3 mature | Evidence-dependent | WV + external purchasing | Not forecast | Qualified operation |
 
-The inner-core threshold of approximately 315,800 active participants is the level at which the 500% reserve floor becomes structurally sustainable through the combined inflows of transaction fees, diaspora premium, federal and foundation grants, and the founder's in-kind match. The margin-of-safety target of approximately 383,000 provides operational headroom against shock and seasonal variation. Phase 3 mature operations target 400,000 or more participants with up to 8,000 active merchants statewide and significant West Virginia diaspora engagement through the USD storefront.
+The December study establishes no universal participant threshold. Outcomes depend on net margins, task issuance, operating cash, market reach and reserve exposure.
 
 ---
 
 ## 1. Monetary Health KPIs
+
+Track gross merchandise volume, net receipts, merchant settlement, costs, account runway, eligible treasury, ordinary/founder EMS and qualifying founder release months.
 
 Monetary health KPIs assess whether MountainShares circulate actively within the local economy and whether transaction activity is broadly distributed, rather than concentrated in a small number of accounts.
 
@@ -165,6 +177,8 @@ Monetary health KPIs assess whether MountainShares circulate actively within the
 ---
 
 ## 2. Participation and Retention KPIs
+
+Separate registrations, active people, buyers, merchants, enterprise customers, organizational task supply and verified hours. Report WV and outside markets separately. One EMS per verified qualifying WV hour, at most 12 physical and 8 digital hours per person per day, 20 combined. No double counting or automatic credit for screen time; lifetime history remains uncapped. Outside-WV earning requires separate state onboarding. Permanent PNG/GIF recognition does not create a redeemable balance.
 
 ### 2.1 Monthly Active Users (MAU) Rate
 
@@ -378,7 +392,7 @@ Phase 0 is not designed to be revenue-positive. Operations are primarily funded 
 **Target End-of-Year Participants.** ~15,000–40,000.
 **Target Merchants.** 300–800.
 **Reserve Backing Phase.** Active Build — 300% backing target. All Treasury Reserve-funded transition and formation fees must be fully paid before buying-power expansion activates.
-**EMS Appreciation Status.** **Conditionally active** once: (a) Treasury Reserve ≥ 300% of total EMS + M$ outstanding, AND (b) all formation and transition fees have been paid from the Treasury Reserve. Until both conditions are met, baseline exchange value only. If reserve falls below 300%, system reverts automatically to Phase 1 parameters.
+**EMS Appreciation Status.** **Conditionally active** once: (a) Treasury Reserve ≥ 300% of prospective dollar exposure, AND (b) all formation and transition fees have been paid from the Treasury Reserve. Until both conditions are met, baseline exchange value only. If reserve falls below 300%, system reverts automatically to Phase 1 parameters.
 
 **Key Activities and Milestones**
 
@@ -419,7 +433,7 @@ Phase 3 unfolds across four operational sub-stages: ramp, threshold, safety marg
 
 **Geographic Scope.** All 55 West Virginia counties; full diaspora engagement through USD storefront.
 **Reserve Backing Phase.** Full Sustainability — 500% backing target reached and maintained from threshold year forward.
-**EMS Appreciation Status.** **Conditionally active** once Treasury Reserve ≥ 500% of total EMS + M$ outstanding for two consecutive quarters. Reverts to Phase 2 parameters automatically if reserve falls below 500%. Reverts to Phase 1 parameters if reserve falls below 300%.
+**EMS Appreciation Status.** **Conditionally active** once Treasury Reserve ≥ 500% of prospective dollar exposure for two consecutive quarters. Reverts to Phase 2 parameters automatically if reserve falls below 500%. Reverts to Phase 1 parameters if reserve falls below 300%.
 
 #### Phase 3 Ramp (2029, Year 4)
 

@@ -1,5 +1,9 @@
 # MountainShares: Complete System Overview and Benefits
 
+> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Financial functions require separate qualification and authorization. December economic parameters are proposed for institutional review, not an effective tariff, executed contract, proven financial performance or license. Historical versions and changelog entries are preserved.
+
+> **Numerical reconciliation:** December amendments and Parameter Tables §4 govern proposed economics. Legacy numerical examples retained below are historical illustrations only and must not be implemented as current tariffs or activation targets.
+
 > **Disciplinary Context: Appalachian Economic Commons**
 > This document instantiates Polymathmatic Geography principles P1, P9, P16, and related axioms for the Appalachian economic commons:
 > - **P1 – Every where is entangled / Leakage and enclosure:** The MountainShares system must be read as a coupled whole — EMS recognition, PMS/M$ spending, treasury reserve math, governance, benefits-sensitive protections, and the entity structure all shape each other. Nothing about value circulation is isolated.
@@ -14,11 +18,11 @@
 **Scope:** West Virginia statewide overview across Phase 1, Phase 2, and Phase 3
 **Related documents:** MountainShares Program Rules, Program Rules – Parameter Tables, Phase 1 Specification, Phase 2 Specification, Phase 3 Specification, DAO Governance Charter, KPI Specification v3.0, FA-001 Fee Amendment, EMS Securities Treatment — Counsel Prep, Money-Services Entity Relocation Map
 
-> **Entity Status Notice:** Kidd's Technical Services ("KTS") is not yet a registered West Virginia LLC and has no EIN. References to "KTS" in this document mean Carrie Ann Kidd personally, operating under that trade name. Formation of the WV LLC is the gating step before founder equity, ALLIS IP holding, and KTS-side capitalization instruments take legal effect. No part of the MountainShares community system creates a founder equity path through H4H or community EMS.
+ > **Entity Status Notice:** June 2026 instruments describe KTS as an individual trade name; the December portfolio identifies separate KTS corporate records. Current registration, assignment and executed licensing require documentary confirmation.
 
 > **Server Location Notice:** The operational server cluster and Ms. Allis / ALLIS node for H4H and MountainShares Commons is located at **704 Main Street, Mount Hope, West Virginia 25880** (Fayette County Community Arts Center).
 
-> **Money-Services Notice:** The **MountainShares DAO / DUNA is the licensee of record** for money transmission (WV Money Transmitter License) and FinCEN Money Services Business registration; it holds the surety bond, runs the BSA/AML program, and operates the fiat cash-out rails. **Harmony for Hope, Inc. is not the money transmitter.** This structure is contingent on counsel confirming a license is required and that the WV Division of Financial Institutions will license the DUNA directly; otherwise a separate DUNA-controlled licensed entity substitutes for "DUNA."
+ > **Money-Services Notice:** MountainShares through its intended DUNA or approved regulated entity is the proposed money-services operator, not H4H. No current license, registration, bond, custody or processor approval is asserted.
 
 > **EMS Conversion — Governing Rule:** Community EMS maintains a stable baseline exchange value. Phase-based buying-power expansion schedules are **inactive** unless and until the Treasury Reserve achieves the applicable solvency threshold (300% at Phase 2; 500% at Phase 3), all Treasury Reserve-funded transition and formation costs have been paid, and no reversion event has occurred. If the reserve metric falls below the applicable threshold, the system automatically reverts to prior-phase specifications. These rates are conditional, revocable, and not vested, and are realized only through participant-elected conversion; no resident holds a vested or guaranteed right to any buying-power rate. EMS confers no equity, ownership, membership interest, or profit-sharing interest in H4H, the DUNA, KTS, or any entity. **The securities-law treatment of EMS, M$, and the phase-based conversion mechanism is under review by securities counsel; this document makes no representation as to whether any of these is or is not a security or investment contract.** Any appreciating founder-side instrument exists exclusively on the KTS side under separate, counsel-reviewed documentation.
 
@@ -36,6 +40,8 @@
 ---
 
 ## 1. What MountainShares Is
+
+Active Southern West Virginia's [Community Captain program](https://activeswv.org/community-captains/) informed H4H's Community Champions approach, including founder-reported permission to adapt the notebook for artists and musicians. Existing historical acknowledgment is retained. This is program lineage, not a current partnership, approval or financial endorsement.
 
 MountainShares is a community economic system built for West Virginia and the broader Appalachian commons. It combines a recognition ledger, a spendable community currency layer, a reserve-backed treasury, a merchant/community commerce network, free public internet infrastructure, and a governed path toward long-term community surplus distribution.
 
@@ -58,7 +64,7 @@ MountainShares operates inside a three-box entity structure. This structure is n
 | Entity | Role | What It Does |
 |---|---|---|
 | **Harmony for Hope, Inc. (H4H)** | 501(c)(3) charitable anchor; program sponsor | Maintains **its own** nonprofit compliance (Form 990, WV SOS annual report, registered agent, charitable registration), oversees the program framework together with the DAO, receives 30% of fee revenue for operations. **Not the money transmitter.** |
-| **MountainShares Commons / DUNA** | Community-owned ledger and governance layer **and licensed money-services function** | Holds UEIs, EMS recognition ledger, PMS/M$ system, DAO governance, participation records, and community surplus logic; **is the licensee of record for the WV Money Transmitter License and FinCEN MSB registration; holds the surety bond and BSA/AML program; operates the fiat cash-out rails** |
+| **MountainShares Commons / DUNA** | Community-owned ledger and governance layer **and proposed regulated money-services function** | Holds UEIs, EMS recognition ledger, PMS/M$ system, DAO governance, participation records, and community surplus logic; **is the intended licensee, subject to approval for the WV Money Transmitter License and FinCEN MSB registration; would hold the required surety bond and BSA/AML program; would operate authorized fiat cash-out rails** |
 | **Kidd's Technical Services (KTS)** | To-be-formed founder commercial engine | Holds founder-side commercial rights and ALLIS-related commercialization outside H4H and outside community EMS; **holds no money-services license** |
 
 This structural wall matters because it keeps founder-side value from being realized through charitable assets or community labor credits. No EMS hour, no M$ balance, and no community surplus allocation is a founder equity path. Any mechanism that creates such a path is a structural boundary breach and must be treated as a Critical finding.
@@ -97,6 +103,8 @@ The distinction is deliberate: PMS handles transactional utility; EMS handles re
 
 ## 4. The Reserve System
 
+Eligible liquid treasury divided by prospective dollar exposure: outstanding ordinary and locked founder EMS multiplied by the applicable rate, plus outstanding PMS principal. Separate 100% PMS backing; held bond security and loan principal excluded from eligible liquid treasury. Phase 2 $10/EMS and 300%; Phase 3 activation-date IS/DGI volunteer-time reference and 500%. Operating liquidity is a separate test.
+
 The safety of MountainShares depends on reserve math that is continuously monitored by Ms. Allis. Two metrics govern the system.
 
 ### 4.1 Operational Reserve Ratio
@@ -114,7 +122,7 @@ This ratio determines whether the system can safely support its current spendabl
 This metric governs EMS buying-power expansion and the long-term maturity of the system.
 
 ```
-Treasury Reserve Solvency Ratio = Treasury Reserve / (Total Outstanding EMS + Total Outstanding M$)
+Treasury Reserve Solvency Ratio = eligible liquid Treasury Reserve / prospective dollar exposure (Parameter Tables §2.1)
 ```
 
 This is the main gate for higher EMS conversion schedules. It also determines whether the system is eligible to enter later phases of development.
@@ -129,6 +137,8 @@ The other answers: *Is the treasury strong enough to support a higher recognitio
 ---
 
 ## 5. The Three Phases
+
+Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 in-person POS and discretionary ATM only after authorization; Phase 3 conditional FVSR, founder release and Jubilee; Phase 4 intended independent member governance. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding. Founder EMS locked until Phase 3 and proposed for release over 60 qualifying months; private KTS capital separate.
 
 MountainShares scales through three governed phases. Each phase adds capacity, but only when reserve conditions are met.
 
@@ -208,6 +218,10 @@ In legal and structural terms, that is crucial. The system recognizes labor firs
 
 ## 7. Fees, Treasury Growth, and Sustainability
 
+December review parameters: loads and online purchases 2.55% each (2.00% standard + 0.55% direct reserve); in-person POS 1.85% from Phase 2; internal transfers 0.25% when enabled; ATM $1.25 direct reserve receipt before costs from Phase 2. Shared net receipts after applicable external costs: H4H 30%, MSDUNA treasury 30%, development 14.75%, developer 0.25%, community programs 10%, community projects 15%. Protected principal, seller proceeds and restricted funds are excluded. Existing connectivity obligations require express reconciliation before reallocating dedicated funds. See [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4.
+
+Potential additional channels: net store margins, external premiums, enterprise services, affiliate arrangements, rights-cleared heritage sales and restricted grants. No signed terms or achieved commercial performance asserted.
+
 MountainShares uses fees to fund operations, long-term reserve growth, and free public internet infrastructure. This creates a compounding treasury model rather than a one-time subsidy model.
 
 ### 7.1 Standard Fees
@@ -239,6 +253,8 @@ A commons cannot survive on idealism alone. It needs operating revenue, legal co
 ---
 
 ## 8. Benefits-Sensitive Protections
+
+Voluntary private BSA designation, informed election and no benefits guarantee. One EMS per verified qualifying WV hour, at most 12 physical and 8 digital hours per person per day, 20 combined. No double counting or automatic credit for screen time; lifetime history remains uncapped. Outside-WV earning requires separate state onboarding. Permanent PNG/GIF recognition does not create a redeemable balance.
 
 MountainShares is designed with specific protections for participants who rely on means-tested public benefits. These protections are not a side note — they are a central design feature.
 
@@ -364,7 +380,7 @@ That is what makes it ambitious, but also what makes the documents and boundarie
 - **PMS / M$:** Purchased MountainShares; spendable network balance issued when USD is loaded into the system.
 - **EMS:** Earned MountainShares; recognition credits for verified community contribution. Conditional, reserve-gated, participant-elected conversion; not vested; confers no equity or ownership. Securities treatment under counsel review.
 - **Operational Reserve Ratio:** Treasury USDC Reserve ÷ Total Outstanding Spendable PMS (M$).
-- **Treasury Reserve Solvency Ratio:** Treasury Reserve ÷ (Total Outstanding EMS + Total Outstanding M$).
+- **Treasury Reserve Solvency Ratio:** eligible liquid Treasury Reserve ÷ prospective dollar exposure (Parameter Tables §2.1).
 - **FVSR (Volunteer Time Value Rate):** The Independent Sector / Do Good Institute Value of Volunteer Time — a BLS-derived rate published annually by Independent Sector and the Do Good Institute. Not a federal or IRS rate. The Phase 3 EMS buying-power rate is the rate in effect on the date the DAO formally activates Phase 3 — not the rate at document publication. The current rate (2026) is $36.14. If Phase 3 activates in a later year, the applicable rate is that year's published Independent Sector value.
 - **UEI:** Unique Economic Identity; each participant's persistent identity in the system and governance structure.
 - **Benefits-Sensitive Account:** An account with enhanced protections for participants receiving or potentially receiving means-tested public benefits.

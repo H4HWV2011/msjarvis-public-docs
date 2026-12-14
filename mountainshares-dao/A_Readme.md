@@ -1,9 +1,11 @@
 # MountainShares DAO
 
+> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Financial functions require separate qualification and authorization. December economic parameters are proposed for institutional review, not an effective tariff, executed contract, proven financial performance or license. Historical versions and changelog entries are preserved.
+
 > *"Keep value, voice, and decision-making rooted in Appalachian communities."*
 > — MountainShares DAO Overview
 
-MountainShares is a DAO-based economic and governance system designed to circulate value within participating local communities rather than letting it leak outward through distant financial intermediaries. It is a **closed-loop payment and community governance instrument** — not a bank, not a security, not a speculative asset — built and governed by Harmony for Hope, Inc. in Mount Hope, West Virginia.
+MountainShares is a DAO-based economic and governance system designed to circulate value within participating local communities rather than letting it leak outward through distant financial intermediaries. It is a **closed-loop payment and community governance instrument** — not a bank or an offer of speculative investment; securities classification remains under counsel review — under development with Harmony for Hope, Inc. as charitable sponsor in Mount Hope, West Virginia.
 
 This folder contains the complete specification, governance, legal, and operational documentation for MountainShares: from the Phase 0 beta launch through Phase 3 surplus distribution, including the governance charter, program rules, KPIs, safety protocols, and funder materials.
 
@@ -17,7 +19,11 @@ Active SWV deserves recognition for this original influence. Its subsequent well
 
 ## What MountainShares Is
 
-MountainShares operates as a **community-governed economic commons** — a deliberately designed system in which:
+Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 in-person POS and discretionary ATM only after authorization; Phase 3 conditional FVSR, founder release and Jubilee; Phase 4 intended independent member governance. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding.
+
+MountainShares is the intended membership institution; MountainShares Commons is its public-facing application.
+
+MountainShares is designed as a **community-governed economic commons** — a deliberately designed system in which:
 
 - Participants load external funds into a MountainShares-denominated closed-loop balance
 - That balance circulates within the local economy according to DAO-defined rules
@@ -92,6 +98,10 @@ For disciplinary foundations, see [`discipline/README.md`](../discipline/README.
 ---
 
 ## How to Read This Folder
+
+December 2026 Economic Outlook and Institutional Review and December 11 public information portfolio inform these amendments. Conditional financial model outcomes are not a probability of success, an established participation threshold, or a minimum Phase 0 funding requirement. Actual demand, net margins, operating cash, task supply and legal qualification must be verified.
+
+The April 19 business plan is retained as a historical edition. Its former fee, launch and founder provisions do not govern December amendments.
 
 **If you are a community member or prospective participant**, start with:
 1. [mountainshares-dao.md](./mountainshares-dao.md) — what the system is and what it is not
