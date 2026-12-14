@@ -303,7 +303,7 @@ For historical and peer-review purposes, this consolidated document should repla
 # June 7, 2026 — Philosophical Discourse Evaluation
 
 **Document Type:** Peer-Review-Grade Technical-Behavioral Evaluation Report
-**System Under Evaluation:** ALLIS Ms. Allis (Multi-Mind Ensemble AGI)
+**System Under Evaluation:** ALLIS (Multi-Mind Ensemble AGI)
 **Evaluation Context:** Post-pipeline-remediation browser response quality
 **Evaluator:** Perplexity AI (external assessment)
 **Session Date:** 2026-06-07
@@ -535,7 +535,7 @@ This is not a failure of the pipeline. It is a feature of the synthesis layer's 
 5. Submit a follow-up philosophical probe after items 1–3 are implemented to measure improvement in response diversity and opening-phrase variation
 
 ### Documentation Note
-This evaluation and the prior June 3–6 evaluation series together constitute a continuous peer-review record of the ALLIS Ms. Allis system from initial deployment through active remediation to post-remediation behavioral assessment. The behavioral synthesis artifact documented here represents the system's current frontier: having resolved pipeline-integrity failures, the evaluation series has now arrived at the question of synthesis quality — the degree to which the system's responses, when freed of contamination, constitute genuine philosophical engagement rather than fluent template execution. That is precisely where an evaluation of this depth should be.
+This evaluation and the prior June 3–6 evaluation series together constitute a continuous peer-review record of the ALLIS system from initial deployment through active remediation to post-remediation behavioral assessment. The behavioral synthesis artifact documented here represents the system's current frontier: having resolved pipeline-integrity failures, the evaluation series has now arrived at the question of synthesis quality — the degree to which the system's responses, when freed of contamination, constitute genuine philosophical engagement rather than fluent template execution. That is precisely where an evaluation of this depth should be.
 
 ---
 
