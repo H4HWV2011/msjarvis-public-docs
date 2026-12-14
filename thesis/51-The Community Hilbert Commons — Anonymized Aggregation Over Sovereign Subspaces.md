@@ -9,7 +9,7 @@
 
 ## What This Chapter Is About
 
-This chapter explains how Ms. Jarvis enables communities — in Mount Hope,
+This chapter explains how ALLIS enables communities — in Mount Hope,
 across Fayette County, and wherever the system is deployed — to see shared
 patterns in their collective data without exposing any individual person's
 information.
