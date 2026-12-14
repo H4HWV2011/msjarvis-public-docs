@@ -1,6 +1,6 @@
 # Government Commons Node & Ms. Allis Partnership Overview
 
-> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Proposed economic amendments do not establish adopted terms, operational authorization, a current license or a contractual commitment. Historical changelog entries are retained.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding; financial functions require applicable legal and operational clearance.
 
 *(Draft for Discussion – Not Legal Advice)*
 
@@ -309,7 +309,7 @@ All of this should be specified in the Node Operations MOU and licensing terms, 
 
 ## 9. Benefits and ROI for Each Party
 
-See [Program Rules – Parameter Tables](../mountainshares-dao/Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) for proposed fees, eligible treasury and net-receipt allocation. December research establishes neither realized returns, universal participation targets nor actual capital needs. Phase 2 $10 and Phase 3 activation-date IS/DGI volunteer-time value require all qualification conditions, including 300%/500% prospective dollar coverage and separate PMS backing.
+See [Program Rules – Parameter Tables](../mountainshares-dao/Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) for revised fees, eligible treasury and net-receipt allocation. December research establishes neither realized returns, universal participation targets nor actual capital needs. Phase 2 $10 and Phase 3 activation-date IS/DGI volunteer-time value require all qualification conditions, including 300%/500% prospective dollar coverage and separate PMS backing.
 
 ### 9.1 For Agencies
 

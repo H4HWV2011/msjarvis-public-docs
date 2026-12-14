@@ -1,11 +1,11 @@
 # Risks and Limits — Plain Language Overview
 
-> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Proposed economic amendments do not establish adopted terms, operational authorization, a current license or a contractual commitment. Historical changelog entries are retained.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding; financial functions require applicable legal and operational clearance.
 
 *(Draft — For Discussion, Not Legal Advice)*
 
 **Version:** 2.1
-**Date:** June 19, 2026
+**Date:** December 13, 2026
 **Status:** Plain Language Participant Notice — Structural Rewrite
 **Scope:** West Virginia statewide — all phases
 **Related documents:** [BSA — Benefits-Sensitive Accounts](BSA-Benefits%E2%80%91Sensitive%20Accounts%20.md), [Program Rules](../mountainshares-dao/MountainShares%20Program%20Rules(Draft).md), [Program Rules – Parameter Tables](../mountainshares-dao/Program%20Rules%20%E2%80%93%20Parameter%20Tables.md), [Phase 1 Specification](../mountainshares-dao/MountainShares%20Phase%201%3A%20Economic%20Safety%20Specification.md), [Phase 2 Specification](../mountainshares-dao/MountainShares%20Phase%202%3A%20Regional%20Growth%20Specification.md), [Phase 3 Specification](../mountainshares-dao/MountainShares%20Phase%203%3A%20Surplus%20Distribution%20Specification.md), [DAO Governance Charter](../mountainshares-dao/MountainShares%20DAO%20Governance%20Charter.md), [Audit and Risk Management Plan](../mountainshares-dao/Audit%20and%20Risk%20Management%20Plan.md)
@@ -76,9 +76,9 @@ There is no promise that any participant will be able to realize Phase 2 or Phas
 
 ## 2. EMS, Buying Power, and Vesting — Updated Structure
 
-See [Program Rules – Parameter Tables](../mountainshares-dao/Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) for proposed fees, eligible treasury and net-receipt allocation. December research establishes neither realized returns, universal participation targets nor actual capital needs. Phase 2 $10 and Phase 3 activation-date IS/DGI volunteer-time value require all qualification conditions, including 300%/500% prospective dollar coverage and separate PMS backing.
+See [Program Rules – Parameter Tables](../mountainshares-dao/Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) for revised fees, eligible treasury and net-receipt allocation. December research establishes neither realized returns, universal participation targets nor actual capital needs. Phase 2 $10 and Phase 3 activation-date IS/DGI volunteer-time value require all qualification conditions, including 300%/500% prospective dollar coverage and separate PMS backing.
 
-Founder EMS remains locked through Phase 2 and is proposed for release over 60 qualifying Phase 3 months; reported units require verification. Private KTS capital is separate. Reserve shortfalls, rail costs, operating cash gaps and weak demand may suspend qualification; scenarios are not forecasts.
+Founder EMS remains locked through Phase 2 and is scheduled for release over 60 qualifying Phase 3 months; reported units require verification. Private KTS capital is separate. Reserve shortfalls, rail costs, operating cash gaps and weak demand may suspend qualification; scenarios are not forecasts.
 
 ### 2.1 EMS Are Recognition Credits, Not Wages
 
@@ -264,7 +264,7 @@ Participation is voluntary and at each participant's own risk within the limits 
 | Structural boundary breach | Level 4 Critical incident protocol; annual legal review | Report concerns to H4H or via Champion reporting channel |
 | Service discontinuation | Material change notice per Terms | Review governing documents; do not treat M$ as long-term savings |
 | Governance outcome not preferred | Hard constraints protect participants from capture; one-UEI one-vote | Participate in governance; understand hard constraints cannot be overridden |
-| Tax liability on conversion | Income arises at conversion, not at earning; benefits-counsel review applies | Consult a qualified tax advisor before Phase 2/3 conversion elections |
+| Tax and benefit treatment | Earning, holding, conversion and distributions may have different consequences | Consult qualified advisors before relying on an exclusion or electing monetary conversion |
 
 ---
 
