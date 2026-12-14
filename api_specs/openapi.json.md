@@ -1,9 +1,9 @@
-# Ms. Jarvis Academic Partnership Gateway v4.3
+# ALLIS Academic Partnership Gateway v4.3
 
-This document describes the public, glass‑box API surface of the Ms. Jarvis Academic Partnership Gateway and the ULTIMATE orchestrator. It corresponds to:
+This document describes the public, glass‑box API surface of the ALLIS Academic Partnership Gateway and the ULTIMATE orchestrator. It corresponds to:
 
 - `api_specs/openapi.json` (Academic Partnership Gateway v4.3)
-- `api_specs/openapi-ultimate.json` (Ms. Jarvis ULTIMATE v1.0.0)
+- `api_specs/openapi-ultimate.json` (ALLIS ULTIMATE v1.0.0)
 
 For conceptual background on how this API fits into the broader research program, see:
 
