@@ -68,7 +68,7 @@ Phase 2 requires a demonstrated, community-validated foundation from Phase 1 at 
 - A DAO with demonstrated quorum and a governance track record
 - Benefits-Sensitive Account protections under benefits-counsel review (final confirmation pending, given the phase-based conversion rates)
 - Confirmed buying-power expansion gate logic: Phase 2 gate opens only after the Treasury Reserve Solvency Ratio meets the 300% threshold with all formation fees paid
-- All KTS formation and H4H/DUNA transition costs paid from the Treasury Reserve before Phase 2 activation, and DUNA money-services licensure and capitalization in place before Phase 2 cash-out
+- All applicable approved KTS formation and H4H/DUNA transition costs paid from the Treasury Reserve before Phase 2 activation, and actual operator money-services authorization and capitalization in place before Phase 2 cash-out. Formation and qualified handover remain separate under the [Phase 4 DUNA Transition Specification](MountainShares%20Phase%204%20-%20DUNA%20Transition%20Specification.md)
 
 All EMS hours, ranks, and badges from Phase 0 and Phase 1 carry forward permanently at stable baseline value. Groundbreaker and Phase 1 founding badges are locked. The founding governance record is permanently anchored in the Phase 0 Pre-Launch Audit Report.
 
