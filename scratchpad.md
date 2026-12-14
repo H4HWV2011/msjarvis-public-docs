@@ -4,7 +4,7 @@ Profile avatar
 Read, https://github.com/H4HWV2011/msjarvis-public-docs/blob/main/thesis/54-pilot%20trust-boundary.md, 
 GitHub
 GitHub
- , then using these instrcutions begin providing commands to close out the Administrative production stack as-build. To bring the MountainShares / Ms. Jarvis stack from its current recovered state to an as-built administrative-production state, several explicit gaps must be addressed. While the administrative recovery of the core pair (jarvis-main-brain and jarvis-hilbert-state) establishes a stable, local baseline, full administrative-production closure requires completing the following requirements:
+ , then using these instrcutions begin providing commands to close out the Administrative production stack as-build. To bring the MountainShares / ALLIS stack from its current recovered state to an as-built administrative-production state, several explicit gaps must be addressed. While the administrative recovery of the core pair (jarvis-main-brain and jarvis-hilbert-state) establishes a stable, local baseline, full administrative-production closure requires completing the following requirements:
 1. Service Inventory and Scoped Lifecycle Ownership
 Establish an Authoritative Service Inventory: Every running container, service, image, volume, network, and port in the broad historical environment must be fully inventoried.
 Classify Components: Each component must be formally classified (e.g., core production, platform dependency, data service, security boundary, controlled pilot, candidate, or historical remnant).
