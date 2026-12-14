@@ -350,7 +350,7 @@ trace IDs, and undemonstrated services are removed and replaced with
 verified as-built status.
 
 For community members in Mount Hope and across West Virginia: the rows that
-power Ms. Jarvis's civic answers have all passed ten independent checks
+power ALLIS's civic answers have all passed ten independent checks
 before they are allowed to reach you. If a row fails any one of those ten
 checks, it stays in the internal governance layer — visible for repair, but
 silent to the public instrument. That is what it means for admissibility to
