@@ -113,7 +113,7 @@ By participating as a Community Champion or Safety Champion, you acknowledge tha
 | Version | Date | Summary |
 |---|---|---|
 | 1.0 | Prior | Initial draft |
-| 1.1 | June 19, 2026 | **Amendment A — §4 EMS characterization updated:** added closed-loop mutual-credit framing, no-equity/no-ownership statement, and securities-counsel-review notice consistent with full document stack. **Amendment B — §4 FVSR attribution added:** dollar value for volunteer/contribution time references the Independent Sector / Do Good Institute rate ($36.14, 2026), BLS-derived, not a federal or IRS rate. **Amendment C — §3 money-services clarification added:** Champions testing payment-rail or wallet components should note that those functions are operated by the MountainShares DAO/DUNA as licensee of record (WV MTL, FinCEN MSB), not H4H. No naming changes required (Ms. Allis used correctly throughout; no "Ms. Jarvis" or "Egeria" instances present). |
+| 1.1 | June 19, 2026 | **Amendment A — §4 EMS characterization updated:** added closed-loop mutual-credit framing, no-equity/no-ownership statement, and securities-counsel-review notice consistent with full document stack. **Amendment B — §4 FVSR attribution added:** dollar value for volunteer/contribution time references the Independent Sector / Do Good Institute rate ($36.14, 2026), BLS-derived, not a federal or IRS rate. **Amendment C — §3 money-services clarification added:** Champions testing payment-rail or wallet components should note that those functions are operated by the MountainShares DAO/DUNA as licensee of record (WV MTL, FinCEN MSB), not H4H. No naming changes required (Ms. Allis used correctly throughout; no "ALLIS" or "Egeria" instances present). |
 
 ---
 
