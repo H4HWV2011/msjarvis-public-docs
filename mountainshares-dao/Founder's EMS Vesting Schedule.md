@@ -1,5 +1,7 @@
 # Founder Pre-Launch EMS Recognition and Governance Schedule
 
+> **Institutional review — December 13, 2026:** Proposed amendments for board, counsel, financial and technical review. No adoption, license, operational activation or contractual amendment is represented. Phase 0 development proceeds within available resources and lawful limits; financial permissions remain separately gated. Historical changelog entries are retained.
+
 ## Kidd's Technical Services, LLC / Carrie Ann Kidd
 ### MountainShares DAO — Harmony for Hope, Inc.
 
@@ -31,11 +33,11 @@ This document is incorporated by reference into the MountainShares DAO Governanc
 
 ### 1.1 Recognition Ledger Status
 
-All pre-launch EMS hours logged through FTIS-001 prior to Phase 0 activation are:
+Verified qualifying pre-launch EMS, distinct from FTIS-001 technical capital hours, are:
 
 - **Fully recorded** in the MountainShares recognition ledger with complete date, hour, task, and milestone metadata.
 - **Counted in full** for governance participation and participation-weight calculations as described in the Governance Charter and Phase 3 Surplus Distribution Specification.
-- **Designated as founder pre-launch EMS**, a label used solely for transparency and auditing; it does not change how EMS behaves economically.
+- **Designated as founder pre-launch EMS**, separately tagged for audit, reserve exposure and restricted release.
 
 The recognition ledger records these hours as a historical contribution record. They are treated as EMS within the system — closed-loop community mutual credit subject to the same rules that apply to any participant — and confer no equity, ownership, or profit-participation rights. The securities-law treatment of EMS is under review by securities counsel; this document makes no representation as to whether EMS is or is not a security.
 
@@ -46,7 +48,7 @@ Founder EMS is **not a special treasury liability** and does not receive any pre
 Specifically:
 
 - Founder EMS is included in the same outstanding EMS figures used for treasury and safety calculations, on the same basis as other participants' EMS.
-- No separate "founder vault," shadow ledger, or special conversion pool exists.
+- Founder EMS is separately tagged and locked; no private capital, shadow liability or preferential rate is created. The reported 1.3 million units are a research input pending independent ledger reconciliation, not a verified balance or debt.
 - All EMS balances, including founder balances, are governed by Phase 0/1/2/3 rules, reserve-ratio floors, and safety mechanisms defined in the Program Rules.
 
 MountainShares EMS is closed-loop community mutual credit within the DUNA. No EMS balance, including founder balances, creates equity or ownership in H4H, the DUNA, KTS, or any other entity. The securities-law treatment of EMS is under review by securities counsel; this document makes no representation as to whether EMS is or is not a security.
@@ -55,7 +57,7 @@ MountainShares EMS is closed-loop community mutual credit within the DUNA. No EM
 
 Founder pre-launch EMS counts in full for:
 
-- **DAO governance participation:** All logged founder EMS contributes to governance standing, voting weight, and proposal rights under the Governance Charter.
+- **DAO governance participation:** Verified founder contributions may establish eligibility and stewardship standing; one eligible person has one vote. Jubilee participation weight is separate.
 - **Participation weight:** Pre-launch EMS is counted as Verified Months Active for participation-weight calculations under Phase 3 and related specifications, subject to Activity Multiplier tables.
 - **Permanent recognition:** Pre-launch EMS is permanently recorded and cannot be reduced, expired, or removed by governance vote, except in cases of documented fraud or error under defined audit procedures.
 
@@ -65,23 +67,23 @@ Founder governance weight is understood as **stewardship** of the commons, not o
 
 ## 2. EMS Conversion and Phase Gates (Founder Account)
 
-This section governs how EMS held by the founder's account may convert within the EMS system. It does not create any separate founder-only schedule.
+This section governs the proposed protective release schedule for verified founder EMS only, not private KTS capital.
 
 ### 2.1 Phase 0 and Phase 1
 
 During Phase 0 and Phase 1:
 
 - The founder may earn additional EMS under the same rules as any participant.
-- Founder EMS is subject to the same per-user M$ monthly caps, redemption limits, and usage rules as any participant at her assigned tier.
+- Founder pre-launch EMS remains locked; no spendable or monetary conversion.
 - No special USD cash-out rights, accelerated schedules, or exceptions are created for founder EMS.
 
-Founder EMS confers no equity, ownership, or profit-participation rights and is not an investment contract. It is closed-loop community mutual credit, bounded by Phase 0/1 safety rules, with its securities-law treatment under review by securities counsel.
+Founder EMS confers no equity, ownership, or profit-participation rights and is not intended as an investment contract; classification remains under counsel review. It is closed-loop community mutual credit, bounded by Phase 0/1 safety rules, with its securities-law treatment under review by securities counsel.
 
 ### 2.2 Phase 2
 
 Upon Phase 2 activation:
 
-- Founder EMS follows the same conversion rules, caps, and reserve-ratio conditions as all other participant accounts.
+- Founder pre-launch EMS remains locked throughout Phase 2 and remains included in prospective reserve exposure.
 - Any adjustments to founder roles in Phase 2 (e.g., additional stewardship responsibilities, conflict-of-interest procedures, or recusal requirements) are defined in the Governance Charter, COI-001, and related governance documents — not via special EMS economics.
 
 The DAO may adopt additional safeguards or role definitions for the founder, but it may not grant special equity-like rights, appreciation, or privileged conversion mechanics to founder EMS.
@@ -90,10 +92,10 @@ The DAO may adopt additional safeguards or role definitions for the founder, but
 
 Upon Phase 3 activation:
 
-- Founder EMS may convert to M$ and, where permitted, to USD under the same monthly caps, internal schedules, and reserve-ratio floors as any other participant at her tier.
+- Verified founder EMS becomes eligible for release in equal installments over 60 qualifying Phase 3 months, at the same approved FVSR as other eligible EMS. Release and actual voluntary conversion are distinct; no lump sum, no accelerated or privileged cash-out. Review interaction with ordinary conversion caps, benefits elections, reserve safety and related-party approval before adoption.
 - If the reserve ratio falls below the Phase 3 floor, founder conversions pause on the same basis and timeline as all other participants.
 
-There is no lump-sum founder EMS conversion, no preferential rate, and no separate "founder vault" at Phase 3. Founder EMS participates on equal terms with community EMS.
+No lump sum or preferential rate. Release clock pauses whenever Phase 3 qualification or required operating safeguards fail and resumes only after approved recovery; no catch-up acceleration. Private KTS capital remains governed by its separate executed instruments and cannot be paid through EMS.
 
 ---
 
@@ -114,7 +116,7 @@ This schedule governs **only** EMS treatment inside the MountainShares program a
 The founder participates in the MountainShares program under benefits-sensitive circumstances. This section describes design intent only and is not legal, tax, or benefits advice.
 
 - EMS is designed as a closed-loop community mutual-credit system with explicit benefits-safety protections, applied equally to founder and non-founder accounts. Its securities-law treatment is under review by securities counsel; this document makes no representation as to whether it is or is not a security.
-- The founder's EMS is subject to the same phase rules, caps, and Benefits-Sensitive Account protections as any other participant.
+- The founder's EMS is subject to ordinary safety and BSA protections plus the proposed founder lock and release restrictions; final cap interaction requires approval.
 - Any separate income, distributions, or equity returns outside EMS (for example, from KTS or other sources) are governed by separate instruments and applicable benefits rules, not by EMS or this schedule.
 
 Participants, including the founder, are encouraged to seek professional benefits and legal counsel before making decisions involving conversions or other financial steps.
@@ -128,7 +130,7 @@ Participants, including the founder, are encouraged to seek professional benefit
 The annual MountainShares governance report shall disclose:
 
 - Total founder EMS hours recorded (as of the reporting date).
-- How founder EMS is treated identically to community EMS with respect to caps, conversion rules, and reserve-ratio protections.
+- Locked, released and outstanding founder EMS, same valuation and reserve protections, qualifying months and any approved separate release limits.
 - Any governance roles or stewardship responsibilities held by the founder relevant to EMS governance and risk management.
 
 The report will not present founder EMS as equity or as an ownership stake. It is reported as contribution history and EMS participation only.
@@ -138,7 +140,7 @@ The report will not present founder EMS as equity or as an ownership stake. It i
 All participants are informed that:
 
 - The founder contributed substantial pre-launch hours that are fully documented and recognized in the EMS ledger.
-- Founder EMS operates under the same rules and safety mechanisms as community EMS; there is no hidden founder extraction mechanism inside the EMS program.
+- Founder EMS has the same valuation and safety mechanisms as community EMS, with an additional locked release schedule; no private capitalization through EMS.
 - Founder capital or equity, if any, resides in separate instruments outside EMS and is not part of the community mutual-credit system.
 
 This transparency is intended to reinforce trust that the EMS commons serves the community first and that founder participation is aligned with that purpose.

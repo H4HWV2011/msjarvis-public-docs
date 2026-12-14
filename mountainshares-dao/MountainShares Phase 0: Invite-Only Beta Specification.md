@@ -1,5 +1,9 @@
 # MountainShares Phase 0: Invite-Only Beta Specification
 
+> **Institutional review — December 13, 2026:** Proposed amendments for board, counsel, financial and technical review. No adoption, license, operational activation or contractual amendment is represented. Phase 0 development proceeds within available resources and lawful limits; financial permissions remain separately gated. Historical changelog entries are retained.
+
+**Proposed prospective reserve test:** `E_p = r_p × (outstanding ordinary EMS + outstanding founder EMS) + outstanding PMS principal`; `F_2 = 3 × E_2` at $10/EMS; `F_3 = 5 × E_3` at the Phase 3 activation-date FVSR. Eligible liquid treasury excludes separately protected PMS backing, held bond security and loan principal; maintain 100% PMS principal backing separately. Treasury solvency is eligible treasury divided by the applicable dollar exposure, not a sum of hours and dollars. Operating liquidity and statutory permissible-investment tests remain separate; legal definitions and zero-exposure handling require approval.
+
 > **Disciplinary Context: Appalachian Economic Commons**
 > This document instantiates Polymathmatic Geography principles P1, P9, P16, and related axioms for the Appalachian economic commons:
 > - **P1 – Every where is entangled / Leakage and enclosure:** Phase 0 is the first moment the closed-loop system touches real place — real wallets, real UEIs, real EMS hours logged against real people and geographies in West Virginia. Every design choice here shapes leakage and enclosure patterns in Phase 1 and beyond. See https://github.com/H4HWV2011/msAllis-public-docs/blob/main/docs/Polymathmatical-Geography.md
@@ -14,13 +18,13 @@
 **Scope:** West Virginia Pilot — Invite-Only Beta
 **Incorporated by reference into:** MountainShares DAO Governance Charter (Section 7.2), MountainShares Phase 1 Economic Safety Specification, MountainShares Program Rules
 
-> **Entity Status Notice:** Kidd's Technical Services ("KTS") is not yet a registered West Virginia LLC and has no EIN. References to "KTS" in this document mean Carrie Ann Kidd personally, operating under that trade name. Formation of the WV LLC is the gating step before founder equity, ALLIS IP holding, and KTS-side capitalization instruments take legal effect.
+ > **Entity Status Notice:** June 2026 records describe KTS as an individual trade name. The December public portfolio identifies separate KTS corporate records. Current formation, assignment and executed license status require documentary confirmation; no entity formation or transfer of rights is presumed.
 
 > **Server Location Notice:** The operational server cluster and Ms. Allis / ALLIS node for H4H and MountainShares Commons is located at **704 Main Street, Mount Hope, West Virginia 25880** (Fayette County Community Arts Center).
 
-> **Money-Services Notice:** The MountainShares DAO/DUNA — not H4H — is the licensee of record for money-services activities associated with MountainShares, including the West Virginia Money Transmitter License (WV MTL), the FinCEN MSB registration, the required surety bond, BSA/AML compliance program obligations, and the cash-out rails. H4H is the charitable program sponsor and legal operator of MountainShares but is not the money transmitter. All payment flows, fund custody, and regulatory money-services obligations run through the MountainShares DAO/DUNA as licensee. Users and counterparties should direct money-services inquiries to the DAO/DUNA compliance function.
+ > **Money-Services Notice:** MountainShares, through the intended DUNA or approved regulated entity, is the proposed money-services operator, not H4H. Licensing, registration, custody, bond, AML and processor approval must be verified before regulated use; no present license or live cash-out is asserted.
 
-> **EMS Appreciation Notice:** Community EMS maintains stable baseline exchange value throughout Phase 0 and Phase 1. Community EMS holders receive no equity, ownership, or profit-participation rights in H4H or KTS. Securities-law treatment of EMS is under review by securities counsel; this document makes no representation as to whether EMS is or is not a security. Buying-power expansion schedules are **inactive** unless and until the Treasury Reserve achieves the applicable solvency threshold (300% of total EMS + M$ outstanding at Phase 2; 500% at Phase 3), all Treasury Reserve-funded transition and formation costs have been paid, and no reversion event has occurred. If the reserve metric falls below the applicable threshold, the system automatically reverts to prior-phase specifications to maintain continuity of service. No resident holds a vested appreciation right prior to threshold clearance. Phase 0 EMS hours are baseline mutual-credit units only — they carry no present appreciation right and no conversion right to fiat.
+> **EMS Appreciation Notice:** Community EMS maintains stable baseline exchange value throughout Phase 0 and Phase 1. Community EMS holders receive no equity, ownership, or profit-participation rights in H4H or KTS. Securities-law treatment of EMS is under review by securities counsel; this document makes no representation as to whether EMS is or is not a security. Buying-power expansion schedules are **inactive** unless and until the Treasury Reserve achieves the applicable solvency threshold (300% of prospective dollar exposure (Parameter Tables §2.1) at Phase 2; 500% at Phase 3), all Treasury Reserve-funded transition and formation costs have been paid, and no reversion event has occurred. If the reserve metric falls below the applicable threshold, the system automatically reverts to prior-phase specifications to maintain continuity of service. No resident holds a vested appreciation right prior to threshold clearance. Phase 0 EMS hours are baseline mutual-credit units only — they carry no present appreciation right and no conversion right to fiat.
 
 ---
 
@@ -31,7 +35,7 @@ This specification operates within the three-box entity structure governing Moun
 | Entity | Role | Phase 0 Relevance |
 |---|---|---|
 | Harmony for Hope, Inc. (H4H) | 501(c)(3) charitable anchor; program sponsor; not the money transmitter | Holds governance authority during Phase 0; authorizes Phase 1 launch |
-| MountainShares Commons / DUNA | Community-owned mutual-credit ledger and governance layer; money-services licensee of record (WV MTL, FinCEN MSB, surety bond, BSA/AML, cash-out rails) | EMS ledger, UEIs, Community Champions, voting eligibility |
+| MountainShares Commons / DUNA | Community-owned mutual-credit ledger and governance layer; money-services intended licensee (WV MTL, FinCEN MSB, surety bond, BSA/AML, cash-out rails) | EMS ledger, UEIs, Community Champions, voting eligibility |
 | Kidd's Technical Services (KTS) | To-be-formed for-profit LLC/PBC; founder-owned commercial engine | Ms. Allis / ALLIS deployment at 704 Main Street; founder-side rights documented separately |
 
 No Phase 0 mechanism may create a path by which founder value is realized through H4H or community EMS. Any such path found in testing is a **Critical** security finding requiring resolution before Phase 1 launch.
@@ -97,8 +101,8 @@ All qualifying Phase 0 activity is logged in the **unlimited recognition ledger*
 
 Community EMS holders receive no equity, ownership, or profit-participation rights in H4H or KTS. Securities-law treatment of EMS is under review by securities counsel; this document makes no representation as to whether EMS is or is not a security. The system's buying-power expansion schedule is inactive during Phase 0. Specifically:
 
-- **Phase 2 buying-power expansion** requires Treasury Reserve ≥ 300% of total EMS + M$ outstanding, with all Treasury Reserve-funded formation and transition fees fully paid. That condition is not met in Phase 0.
-- **Phase 3 buying-power expansion** requires Treasury Reserve ≥ 500% of total EMS + M$ outstanding. That condition is not met in Phase 0.
+- **Phase 2 buying-power expansion** requires Treasury Reserve ≥ 300% of prospective dollar exposure (Parameter Tables §2.1), with all Treasury Reserve-funded formation and transition fees fully paid. That condition is not met in Phase 0.
+- **Phase 3 buying-power expansion** requires Treasury Reserve ≥ 500% of prospective dollar exposure (Parameter Tables §2.1). That condition is not met in Phase 0.
 - If the reserve metric ever falls below the applicable threshold in a later phase, the system automatically reverts to prior-phase specifications. No resident loses their principal EMS balance on reversion; buying-power expansion is simply suspended.
 
 No participant in Phase 0 holds or accumulates any vested appreciation right. EMS earned in Phase 0 enters Phase 1 at stable baseline exchange value.
@@ -107,8 +111,8 @@ No participant in Phase 0 holds or accumulates any vested appreciation right. EM
 
 | Parameter | Phase 0 Value | Notes |
 |---|---|---|
-| EMS → M$ conversion | **Disabled by default** | No spendable M$ issued from EMS during Phase 0 except by explicit system monitor authorization for testing purposes |
-| PMS loads (USD → M$) | **Restricted — by invitation only** | Enabled only for specific test scenarios; all loads are monitored |
+| EMS → M$ conversion | **Vaulted / disabled** | Simulation or isolated test credits only; no monetary EMS conversion |
+| PMS loads (USD → M$) | **Restricted — by invitation only** | Simulation until authorized custody and payment tests; then monitored online-only PMS, including authorized outside buyers |
 | Per-user spendable cap | **Test amounts only** | Not the Phase 1 production caps; set per test scenario |
 | Cash-out / ATM | **Disabled** | No fiat conversion of any kind during Phase 0 |
 | Benefits-Sensitive Accounts | **All accounts treated as benefits-sensitive by default** | Maximum protection during beta |
@@ -139,6 +143,8 @@ EMS hours may be logged for the following Phase 0 activities:
 
 ### 4.2 EMS Rate During Phase 0
 
+Verified qualifying WV service only: maximum 12 physical plus 8 digital hours per person per day; combined 20 EMS. No duplicate or overlapping issuance.
+
 - **Recognition rate:** 1 EMS hour per 1 documented qualifying hour — same as Phase 1.
 - **Conversion to spendable M$:** Disabled by default during Phase 0 (see Section 3.3).
 - All EMS logged in Phase 0 carries forward to Phase 1 at stable baseline exchange value and counts toward voting eligibility, role eligibility, and rank progression.
@@ -153,7 +159,7 @@ EMS hours may be logged for the following Phase 0 activities:
 Red-team participants are authorized to attempt to identify vulnerabilities in:
 
 - Reserve ratio calculation and reporting logic.
-- Treasury Reserve solvency ratio calculation (Reserve ÷ (Total EMS + M$)).
+- Treasury Reserve solvency ratio calculation (eligible reserve ÷ prospective dollar exposure).
 - EMS buying-power expansion gate logic — confirming gates are inactive below thresholds.
 - Reversion trigger logic — confirming automatic reversion when reserve falls below applicable floor.
 - EMS logging accuracy and tamper-resistance.
@@ -188,6 +194,8 @@ All findings are logged, credited as EMS hours, and incorporated into the pre-la
 ---
 
 ## 6. Phase 0 → Phase 1 Graduation Criteria
+
+Phase 0 commissioning is not contingent on outside participants or funding commitments; the ten-champion criterion is a graduation requirement, not a prerequisite to start development. No POS or ATM; no protected operation or live funds without separate authorization.
 
 Phase 0 ends and Phase 1 public launch may begin **only when ALL of the following are satisfied:**
 
