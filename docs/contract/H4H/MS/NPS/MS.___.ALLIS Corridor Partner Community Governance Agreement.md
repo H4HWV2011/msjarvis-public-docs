@@ -11,7 +11,7 @@
 
 ## Recitals
 
-This Agreement is entered into between **Kidd's Technical Services**, owner and operator of the Artificial Learning & Location Intelligence System (“ALLIS”), a platform developed and operated independently by Kidd's Technical Services (“Operator”), and the Corridor Partner Organization named above (“Partner”).
+This Agreement is entered into between **Kidd's Technical Services**, owner and operator of the Administrative Learning and Location Intelligence System (“ALLIS”), a platform developed and operated independently by Kidd's Technical Services (“Operator”), and the Corridor Partner Organization named above (“Partner”).
 
 The **“MS.” prefix** in the node designation identifies this deployment as part of the **MountainShares program** operated by **Harmony for Hope, Inc.** (“H4H”), a West Virginia nonprofit corporation. Under the **MountainShares Sponsorship Tier**, H4H funds or underwrites the costs of deploying ALLIS nodes so that community and agency partners can participate **at no direct financial cost** to them. H4H is not a party to this Agreement and does not own or operate ALLIS. H4H’s role is limited to sponsoring the no‑cost deployment tier and operating the MountainShares program governance framework.
 
