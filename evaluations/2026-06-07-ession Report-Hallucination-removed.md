@@ -7,7 +7,7 @@
 
 ## I. Session Overview and Scope
 
-This document constitutes a formal end-of-day record of the June 7, 2026 development session conducted by Carrie Kidd with the Ms. Allis intelligence system (also referred to as "ALLIS" in production service naming conventions). The session spanned behavioral observation, epistemic stress testing, architecture analysis incorporating external model consultation (Claude), live terminal verification of divergence scoring, and a preliminary conversation about the MountainShares smart contract suite. The session closed with deliberate restraint — several issues were identified but consciously left unresolved pending further observation .
+This document constitutes a formal end-of-day record of the June 7, 2026 development session conducted by Carrie Kidd with the ALLIS intelligence system (whose production service identifiers retain legacy naming conventions). The session spanned behavioral observation, epistemic stress testing, architecture analysis incorporating external model consultation (Claude), live terminal verification of divergence scoring, and a preliminary conversation about the MountainShares smart contract suite. The session closed with deliberate restraint — several issues were identified but consciously left unresolved pending further observation .
 
 ***
 
