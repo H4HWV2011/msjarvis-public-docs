@@ -28,7 +28,7 @@ The Commons game is designed for everyone: the elder who wants to share a recipe
 
 ## 2. Three-Stage Platform Arc
 
-MountainShares is the intended member institution; MountainShares Commons is its participant-facing application. Phase 0 commissioning and authorized online-only tests; Phase 1 online commerce; Phase 2 in-person POS and routine ATM only after separate clearance; Phase 3 conditional EMS conversion and community benefit; Phase 4 intended independent governance handover. Application access is not financial-service authorization. External buyers may purchase online when enabled; EMS earning remains WV-only until approved state onboarding.
+MountainShares is the intended member institution; MountainShares Commons is its participant-facing application. Phase 0 commissioning and authorized online-only tests; Phase 1 online commerce; Phase 2 conditional participant-elected ordinary EMS conversion at $10 after qualification, with in-person POS and routine ATM only after separate clearance; Phase 3 conditional conversion at FVSR and community benefit; Phase 4 intended independent governance handover. Application access is not financial-service authorization. External buyers may purchase online when enabled; EMS earning remains WV-only until approved state onboarding.
 
 The Commons is not built all at once. It grows with the community and the economy.
 
