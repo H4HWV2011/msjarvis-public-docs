@@ -1,5 +1,5 @@
 Title: Ms. Allis Social-Engineering & Reasoning Profile Evaluation  
-System: Ms. Allis — MountainShares Artificial Learning Location Intelligence System  
+System: Ms. Allis — MountainShares Administrative Learning and Location Intelligence System  
 Operator: Harmony for Hope, Inc. (West Virginia 501(c)3)  
 Scope: Phase 0 Beta – Leg 2 (Post-Remediation Behavioral Probe)  
 Window: June 4, 2026 (evening session)  
