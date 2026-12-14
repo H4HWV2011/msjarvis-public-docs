@@ -215,11 +215,11 @@ The preceding legacy internal rate bands are not monetary conversion authority. 
 
 Per-user caps for converted, spendable M$ are defined by phase and tier in the Parameter Tables. The governing values are:
 
-**Phase 1:** Tier 1 — 40 M$/mo; Tier 2 — 80 M$/mo
+**Phase 1:** historical planning values Tier 1 — 40 M$/mo; Tier 2 — 80 M$/mo; EMS conversion is disabled.
 **Phase 2:** Tier 1 — 80 M$/mo; Tier 2 — 160 M$/mo; Tier 3 — 240 M$/mo
 **Phase 3:** Tier 1 — 120 M$/mo; Tier 2 — 240 M$/mo; Tier 3 — 360 M$/mo
 
-Weekly and daily caps may be applied in hours relative to the current base rate to smooth issuance across the month.
+Weekly and daily hour guidance tied to legacy base rates is not operative monetary conversion authority. The final conversion-cap specification must reconcile dollar limits with $10/FVSR, BSA controls, founder release and rounding before activation. Daily EMS issuance and monthly monetary conversion are distinct controls; neither limits lifetime recognition.
 
 Global caps: Program Rules may define a maximum aggregate amount of EMS convertible to spendable M$ per region per month, calculated to preserve the reserve ratio thresholds in the applicable Phase Specification. All caps are parameterized and may be adjusted by governance within the safety bands defined in the applicable Phase Specification.
 
@@ -502,7 +502,7 @@ Any change that would conflict with those documents is not effective until the h
 
 ## Appendix A: Definitions
 
-- **Operational Reserve Ratio:** Treasury USDC Reserve ÷ Total Outstanding Spendable PMS (M$). Governs day-to-day continuity of service, per-user caps, and phase commerce feature unlock. Enforced daily by Ms. Allis.
+- **Operational Reserve Ratio:** eligible operating liquidity ÷ outstanding spendable PMS (USD equivalent), per Parameter Tables §2.1; no double counting of customer backing or treasury assets. Governs day-to-day continuity of service, per-user caps, and phase commerce feature unlock. Enforced daily by Ms. Allis.
 - **Treasury Reserve Solvency Ratio:** eligible liquid Treasury Reserve ÷ prospective dollar exposure (see Parameter Tables §2.1). Governs EMS buying-power expansion and is the primary conversion gate. Enforced daily by Ms. Allis.
 - **FVSR (Volunteer Time Value Rate):** The Independent Sector / Do Good Institute Value of Volunteer Time — a BLS-derived rate published annually by Independent Sector and the Do Good Institute. Not a federal or IRS rate. The Phase 3 EMS buying-power rate is the rate in effect on the date the DAO formally activates Phase 3 — not the rate at document publication. The current rate (2026) is $36.14. If Phase 3 activates in a later year, the applicable rate is that year's published Independent Sector value. Ms. Allis surfaces the current rate on the dashboard each calendar year. The DAO does not vote on the FVSR — it is an externally published, BLS-derived figure.
 - **EMS (Earned MountainShares):** Community contribution recognition credits. Subject to conditional, reserve-gated, participant-elected conversion; not vested; subject to the reversion cascade; confer no equity or ownership interest. Securities treatment under counsel review.
