@@ -79,6 +79,7 @@ For disciplinary foundations, see [`discipline/README.md`](../discipline/README.
 | [MountainShares Phase 1: Economic Safety Specification.md](./MountainShares%20Phase%201%3A%20Economic%20Safety%20Specification.md) | The economic safety layer — benefit protection protocols, welfare-safe spending guardrails, fraud prevention, and the safety architecture for community members whose income includes public benefits. |
 | [MountainShares Phase 2: Regional Growth Specification.md](./MountainShares%20Phase%202%3A%20Regional%20Growth%20Specification.md) | The regional expansion specification — how MountainShares grows beyond Mount Hope into the broader New River Gorge region and southern West Virginia, including hub network design and inter-community exchange. |
 | [MountainShares Phase 3: Surplus Distribution Specification.md](./MountainShares%20Phase%203%3A%20Surplus%20Distribution%20Specification.md) | The surplus distribution framework — how accumulated system surplus is identified, validated, and distributed back into the community commons in accordance with governance rules. |
+| [MountainShares Phase 4 - DUNA Transition Specification.md](./MountainShares%20Phase%204%20-%20DUNA%20Transition%20Specification.md) | Proposed West Virginia DUNA formation, member-built governing principles, one-person-one-vote, qualified transfer from H4H stewardship and continuing financial safeguards. |
 
 ### Operations, Safety, and Audit
 
