@@ -1,12 +1,12 @@
 # MountainShares Growth
 
-> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Financial functions require separate qualification and authorization. December economic parameters are proposed for institutional review, not an effective tariff, executed contract, proven financial performance or license. Historical versions and changelog entries are preserved.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding; financial functions require applicable legal and operational clearance.
 
-> **Numerical reconciliation:** December amendments and Parameter Tables §4 govern proposed economics. Legacy numerical examples retained below are historical illustrations only and must not be implemented as current tariffs or activation targets.
+> **Economic parameters:** [Program Rules – Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4 contains the revised design parameters; prior dated illustrations are historical, not operative tariffs or activation criteria.
 ## Harmony for Hope, Inc. — Mount Hope, West Virginia
 
 **Version:** 2.1
-**Date:** June 19, 2026
+**Date:** December 13, 2026
 **Status:** DAO Governance Document — Structural Rewrite
 **Scope:** West Virginia statewide — Phase 0 through Phase 3
 **Related documents:** [MountainShares Funder Overview](MountainShares%20Funder%20Overview%20.md), [Phase 1 Specification](MountainShares%20Phase%201%3A%20Economic%20Safety%20Specification.md), [Phase 2 Specification](MountainShares%20Phase%202%3A%20Regional%20Growth%20Specification.md), [Phase 3 Specification](MountainShares%20Phase%203%3A%20Surplus%20Distribution%20Specification.md), [Complete System Overview](MountainShares%3A%20Complete%20System%20Overview%20and%20Benefits.md), [KPI Specification v3.0](MountainShares%20KPI%20Specification.md), [Program Rules – Parameter Tables](Program%20Rules%20%E2%80%93%20Parameter%20Tables.md)

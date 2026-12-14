@@ -1,12 +1,12 @@
 # MountainShares Terms and Conditions
 
-> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Financial functions require separate qualification and authorization. December economic parameters are proposed for institutional review, not an effective tariff, executed contract, proven financial performance or license. Historical versions and changelog entries are preserved.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding; financial functions require applicable legal and operational clearance.
 
 ## Harmony for Hope, Inc.  
 ### MountainShares Commons / DUNA
 
 **Version:** 1.1  
-**Date:** June 19, 2026  
+**Date:** December 13, 2026
 **Status:** Draft — For Board, Counsel, and Community Review Prior to Phase 0 Activation  
 **Related Documents:** MountainShares DAO Governance Charter, Program Rules – Parameter Tables, MountainShares Phase 1: Economic Safety Specification, MountainShares Phase 2: Regional Growth Specification, MountainShares Phase 3: Surplus Distribution Specification, Risks and Limits, Architecture and Licensing, Founder Capital Instrument Agreement
 
@@ -48,7 +48,7 @@ No participant should treat EMS or M$ as a speculative asset or financial invest
 
 ### 3.1 Harmony for Hope, Inc.
 
-Harmony for Hope, Inc. serves as the initial charitable anchor and operational sponsor for MountainShares during early implementation and transition. H4H is not the money transmitter for MountainShares; that role belongs to the MountainShares DAO/DUNA as licensee of record.
+Harmony for Hope, Inc. serves as the initial charitable anchor and operational sponsor for MountainShares during early implementation and transition. H4H is not the money transmitter for MountainShares; that role belongs to the MountainShares DAO/DUNA as intended licensee subject to approval.
 
 H4H may provide:
 
@@ -186,7 +186,7 @@ No participant has a vested right to any future feature until it is lawfully act
 
 ## 7. Conversion, Cash-Out, and Legal Compliance
 
-No routine cash-out before Phase 2 or without approved payment services. Statutory refund, error-resolution and consumer rights are not waived. December review parameters: loads and online purchases 2.55% each (2.00% standard + 0.55% direct reserve); in-person POS 1.85% from Phase 2; internal transfers 0.25% when enabled; ATM $1.25 direct reserve receipt before costs from Phase 2. Shared net receipts after applicable external costs: H4H 30%, MSDUNA treasury 30%, development 14.75%, developer 0.25%, community programs 10%, community projects 15%. Protected principal, seller proceeds and restricted funds are excluded. Existing connectivity obligations require express reconciliation before reallocating dedicated funds. See [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4.
+No routine cash-out before Phase 2 or without approved payment services. Statutory refund, error-resolution and consumer rights are not waived. Revised economic parameters: loads and online purchases 2.55% each (2.00% standard + 0.55% direct reserve); in-person POS 1.85% from Phase 2; internal transfers 0.25% when enabled; ATM $1.25 direct reserve receipt before costs from Phase 2. Shared net receipts after applicable external costs: H4H 30%, MSDUNA treasury 30%, development 14.75%, developer 0.25%, community programs 10%, community projects 15%. Protected principal, seller proceeds and restricted funds are excluded. Existing connectivity obligations require express reconciliation before reallocating dedicated funds. See [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4.
 
 Any conversion of internal system instruments into external value shall remain subject to:
 
@@ -198,7 +198,7 @@ Any conversion of internal system instruments into external value shall remain s
 
 No participant may assume that M$ or any related system balance is automatically redeemable for U.S. dollars or other fiat value.
 
-Any proposed cash-out, ATM-style access, fiat conversion bridge, or related payment feature may be delayed, modified, suspended, or removed if required to avoid unlawful money transmission, licensing, securities, tax, or consumer-protection risk. All cash-out rails are operated by the MountainShares DAO/DUNA as licensee of record, not by H4H.
+Any proposed cash-out, ATM-style access, fiat conversion bridge, or related payment feature may be delayed, modified, suspended, or removed if required to avoid unlawful money transmission, licensing, securities, tax, or consumer-protection risk. All cash-out rails are operated by the MountainShares DAO/DUNA as intended licensee subject to approval, not by H4H.
 
 Founder-specific EMS conversion rights are not created by these Terms and shall not be implied from any founder contribution, leadership role, or historical system authorship.
 
@@ -329,7 +329,7 @@ Where documents appear to conflict, they shall be interpreted, to the maximum ex
 
 - the no-equity character of community EMS and M$ participation;
 - the securities-law status of EMS and M$ as a matter under review by securities counsel, with no representation as to whether either is or is not a security;
-- the separation between H4H, the DUNA (as money-services licensee of record), and KTS;
+- the separation between H4H, the DUNA (as intended regulated money-services operator), and KTS;
 - benefits-sensitive protections;
 - and the founder's status as steward rather than owner of the Commons.
 

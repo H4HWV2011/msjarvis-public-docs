@@ -1,13 +1,13 @@
 # MountainShares DAO
 
-> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Financial functions require separate qualification and authorization. December economic parameters are proposed for institutional review, not an effective tariff, executed contract, proven financial performance or license. Historical versions and changelog entries are preserved.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding; financial functions require applicable legal and operational clearance.
 
 > *"Keep value, voice, and decision-making rooted in Appalachian communities."*
 > — MountainShares DAO Overview
 
 MountainShares is a DAO-based economic and governance system designed to circulate value within participating local communities rather than letting it leak outward through distant financial intermediaries. It is a **closed-loop payment and community governance instrument** — not a bank or an offer of speculative investment; securities classification remains under counsel review — under development with Harmony for Hope, Inc. as charitable sponsor in Mount Hope, West Virginia.
 
-This folder contains the complete specification, governance, legal, and operational documentation for MountainShares: from the Phase 0 beta launch through Phase 3 surplus distribution, including the governance charter, program rules, KPIs, safety protocols, and funder materials.
+This folder contains the complete specification, governance, legal, and operational documentation for MountainShares: from the Phase 0 commissioning through Phase 3 surplus distribution and the intended Phase 4 governance transition, including the governance charter, program rules, KPIs, safety protocols, and funder materials.
 
 ---
 
@@ -99,9 +99,9 @@ For disciplinary foundations, see [`discipline/README.md`](../discipline/README.
 
 ## How to Read This Folder
 
-December 2026 Economic Outlook and Institutional Review and December 11 public information portfolio inform these amendments. Conditional financial model outcomes are not a probability of success, an established participation threshold, or a minimum Phase 0 funding requirement. Actual demand, net margins, operating cash, task supply and legal qualification must be verified.
+December 2026 Economic Outlook and Institutional Review and December 11 public information portfolio inform these revisions. Conditional financial model outcomes are not a probability of success, an established participation threshold, or a minimum Phase 0 funding requirement. Actual demand, net margins, operating cash, task supply and legal qualification must be verified.
 
-The April 19 business plan is retained as a historical edition. Its former fee, launch and founder provisions do not govern December amendments.
+The April 19 business plan is retained as a historical edition. Its former fee, launch and founder provisions do not govern December revisions.
 
 **If you are a community member or prospective participant**, start with:
 1. [mountainshares-dao.md](./mountainshares-dao.md) — what the system is and what it is not

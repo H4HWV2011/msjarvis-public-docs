@@ -1,8 +1,8 @@
 # MountainShares: Complete System Overview and Benefits
 
-> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Financial functions require separate qualification and authorization. December economic parameters are proposed for institutional review, not an effective tariff, executed contract, proven financial performance or license. Historical versions and changelog entries are preserved.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding; financial functions require applicable legal and operational clearance.
 
-> **Numerical reconciliation:** December amendments and Parameter Tables §4 govern proposed economics. Legacy numerical examples retained below are historical illustrations only and must not be implemented as current tariffs or activation targets.
+> **Economic parameters:** [Program Rules – Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4 contains the revised design parameters; prior dated illustrations are historical, not operative tariffs or activation criteria.
 
 > **Disciplinary Context: Appalachian Economic Commons**
 > This document instantiates Polymathmatic Geography principles P1, P9, P16, and related axioms for the Appalachian economic commons:
@@ -13,7 +13,7 @@
 > - **Community wealth building:** MountainShares is designed not merely as a payment layer, but as a long-horizon community wealth architecture that preserves recognition, builds reserves, and ultimately returns surplus to the people who built the commons.
 
 **Version:** 3.2
-**Date:** June 19, 2026
+**Date:** December 13, 2026
 **Status:** System Overview — Structural Rewrite (securities framing + money-services relocation + connectivity allocation)
 **Scope:** West Virginia statewide overview across Phase 1, Phase 2, and Phase 3
 **Related documents:** MountainShares Program Rules, Program Rules – Parameter Tables, Phase 1 Specification, Phase 2 Specification, Phase 3 Specification, DAO Governance Charter, KPI Specification v3.0, FA-001 Fee Amendment, EMS Securities Treatment — Counsel Prep, Money-Services Entity Relocation Map
@@ -138,7 +138,7 @@ The other answers: *Is the treasury strong enough to support a higher recognitio
 
 ## 5. The Three Phases
 
-Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 in-person POS and discretionary ATM only after authorization; Phase 3 conditional FVSR, founder release and Jubilee; Phase 4 intended independent member governance. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding. Founder EMS locked until Phase 3 and proposed for release over 60 qualifying months; private KTS capital separate.
+Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 in-person POS and discretionary ATM only after authorization; Phase 3 conditional FVSR, founder release and Jubilee; Phase 4 intended independent member governance. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding. Founder EMS locked until Phase 3 and scheduled for release over 60 qualifying months; private KTS capital separate.
 
 MountainShares scales through three governed phases. Each phase adds capacity, but only when reserve conditions are met.
 
@@ -218,7 +218,7 @@ In legal and structural terms, that is crucial. The system recognizes labor firs
 
 ## 7. Fees, Treasury Growth, and Sustainability
 
-December review parameters: loads and online purchases 2.55% each (2.00% standard + 0.55% direct reserve); in-person POS 1.85% from Phase 2; internal transfers 0.25% when enabled; ATM $1.25 direct reserve receipt before costs from Phase 2. Shared net receipts after applicable external costs: H4H 30%, MSDUNA treasury 30%, development 14.75%, developer 0.25%, community programs 10%, community projects 15%. Protected principal, seller proceeds and restricted funds are excluded. Existing connectivity obligations require express reconciliation before reallocating dedicated funds. See [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4.
+Revised economic parameters: loads and online purchases 2.55% each (2.00% standard + 0.55% direct reserve); in-person POS 1.85% from Phase 2; internal transfers 0.25% when enabled; ATM $1.25 direct reserve receipt before costs from Phase 2. Shared net receipts after applicable external costs: H4H 30%, MSDUNA treasury 30%, development 14.75%, developer 0.25%, community programs 10%, community projects 15%. Protected principal, seller proceeds and restricted funds are excluded. Existing connectivity obligations require express reconciliation before reallocating dedicated funds. See [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4.
 
 Potential additional channels: net store margins, external premiums, enterprise services, affiliate arrangements, rights-cleared heritage sales and restricted grants. No signed terms or achieved commercial performance asserted.
 
@@ -226,25 +226,27 @@ MountainShares uses fees to fund operations, long-term reserve growth, and free 
 
 ### 7.1 Standard Fees
 
-| Fee Type | Current Rate | Function |
+| Fee type | Revised rate | Function |
 |---|---|---|
-| Load fee | 2.85% | Supports operations, treasury, and platform funding when USD is loaded into PMS |
-| Internal transfer fee | 0.25% | Supports network maintenance on eligible user-to-user transactions |
-| Merchant fee | 1.80% | Primary treasury-building mechanism during real commerce |
-| ATM / refund fee | $1.25 flat | Supports reserve stability during cash-out events (operated under the DUNA's licensed rails) |
+| PMS load | 2.55% | 2.00% standard + 0.55% direct reserve |
+| Online purchase | 2.55% | 2.00% standard + 0.55% direct reserve |
+| In-person POS | 1.85% | Phase 2+ only; standard fee |
+| Internal transfer | 0.25% | Standard fee when enabled |
+| ATM withdrawal | $1.25 flat | Phase 2+; direct reserve receipt before costs |
 
 ### 7.2 Fee Allocation
 
-| Bucket | Allocation | Purpose |
-|---|---|---|
-| 1 | 30% | H4H operations |
-| 2 | 30% | Treasury Reserve |
-| 3 | 15% | Platform development |
-| 4 | 15% | Community Connectivity – Operations (free public internet nodes: staffing, maintenance, monitoring, service costs) |
-| 5 | 10% | Community Connectivity – Infrastructure (free public internet node buildout: hardware, installation, expansion) |
-| — | +0.55% | Supplemental Treasury Reserve assessment on gross transaction volume |
+| Account | Share of net shared receipts |
+|---|---:|
+| H4H | 30.00% |
+| MSDUNA Treasury Reserve | 30.00% |
+| Development | 14.75% |
+| Developer | 0.25% |
+| Community Programs | 10.00% |
+| Community Projects | 15.00% |
+| Total | 100.00% |
 
-A combined 25% of fee revenue is dedicated to MountainShares free public internet nodes (Wi-Fi and LoRa community mesh), built and operated as a public good — never metered or paywalled. This allocation means the treasury grows not only through direct reserve funding but also through ordinary use of the system. As commerce increases, reserve strength can increase too.
+The 0.55% load and online component and the $1.25 ATM fee are direct reserve receipts before costs, not included again in the shared pool. Existing free connectivity and restricted-fund obligations remain protected. See [Program Rules – Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §4 for cost treatment, prior connectivity allocation reconciliation and related-party controls.
 
 ### 7.3 Why This Matters
 
@@ -384,7 +386,7 @@ That is what makes it ambitious, but also what makes the documents and boundarie
 - **FVSR (Volunteer Time Value Rate):** The Independent Sector / Do Good Institute Value of Volunteer Time — a BLS-derived rate published annually by Independent Sector and the Do Good Institute. Not a federal or IRS rate. The Phase 3 EMS buying-power rate is the rate in effect on the date the DAO formally activates Phase 3 — not the rate at document publication. The current rate (2026) is $36.14. If Phase 3 activates in a later year, the applicable rate is that year's published Independent Sector value.
 - **UEI:** Unique Economic Identity; each participant's persistent identity in the system and governance structure.
 - **Benefits-Sensitive Account:** An account with enhanced protections for participants receiving or potentially receiving means-tested public benefits.
-- **EMS Recognition Bonus:** A Phase 3 distribution election allowing a participant to convert dividend allocation into permanent recognition hours rather than M$ or USD. Income/asset treatment under benefits-counsel review; no MountainShares-specific PLR obtained.
+- **EMS Recognition Bonus:** Voluntary permanent nonfinancial PNG/GIF recognition and separate service history, not additional redeemable EMS. No assurance of tax or benefit exclusion; no automatic monetary award or surrender.
 - **Participation Weight (PW):** The score used in Phase 3 to determine a participant's share of the surplus distribution pool.
 - **Community Connectivity Nodes:** MountainShares free public internet nodes (Wi-Fi and LoRa community mesh) deployed at trailheads, civic sites, libraries, and community anchors across West Virginia. Funded by fee-allocation Bucket 4 (operations) and Bucket 5 (buildout); kept open to the public as a public good, never metered or paywalled.
 - **Reversion Cascade:** The automatic return to prior-phase buying-power rules when reserve thresholds fall below the applicable floor.
