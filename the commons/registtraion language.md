@@ -1,6 +1,6 @@
 ## Community Champion – Signup Blurb
 
-> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Proposed economic amendments do not establish adopted terms, operational authorization, a current license or a contractual commitment. Historical changelog entries are retained.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding; financial functions require applicable legal and operational clearance.
 
 H4H acknowledges [Active Southern West Virginia's Community Captain program](https://activeswv.org/community-captains/) as an original influence on Community Champions and recognition practices, including founder-reported permission for notebook adaptation. This is historical attribution, not a current partnership or authority to republish proprietary materials.
 

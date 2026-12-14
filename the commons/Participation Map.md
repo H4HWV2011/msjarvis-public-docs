@@ -1,6 +1,6 @@
 # Participation Map — Roles and Documents
 
-> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Proposed economic amendments do not establish adopted terms, operational authorization, a current license or a contractual commitment. Historical changelog entries are retained.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding; financial functions require applicable legal and operational clearance.
 *(Draft for Discussion – Not Legal Advice)*
 
 > **Program Notices**
@@ -296,7 +296,7 @@ Online sellers and purchasers are distinct from Phase 2+ POS merchants. Outside 
 - Not an ultimate authority or owner of any system component, treasury asset, or governance process.
 - Not able to unilaterally change rules, mint tokens, or override legal constraints or human governance decisions.
 - Not granted ownership interest in Harmony for Hope, the MountainShares DAO, or any underlying assets.
-- Not a financial intermediary, broker, investment advisor, or money transmitter. Money-services activities associated with MountainShares are operated by the **MountainShares DAO/DUNA** as licensee of record; Ms. Allis is a monitoring and advisory layer only.
+- Not a financial intermediary, broker, investment advisor, or money transmitter. Money-services activities associated with MountainShares are operated by the **MountainShares DAO/DUNA** as intended licensee subject to approval; Ms. Allis is a monitoring and advisory layer only.
 - Her wallet participation cannot be used to override, capture, or unduly influence governance — caps, clawback conditions, and audit requirements ensure this.
 
 ---

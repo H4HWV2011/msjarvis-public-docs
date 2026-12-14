@@ -1,6 +1,6 @@
 # Polymathmatic Commons Context — The Commons as the Primary Entangled Subject Space
 
-> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Proposed economic amendments do not establish adopted terms, operational authorization, a current license or a contractual commitment. Historical changelog entries are retained.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding; financial functions require applicable legal and operational clearance.
 
 The Commons is the primary entangled subject space for these Community Guidelines: a **social–economic–digital** commons where behavior, speech, and creative work become data, and that data returns as geometry — feeds, flags, sanctions, EMS rewards, and governance surfaces that residents can see, contest, and reshape.
 

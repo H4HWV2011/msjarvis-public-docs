@@ -1,6 +1,6 @@
 # Champion Code of Conduct
 
-> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Proposed economic amendments do not establish adopted terms, operational authorization, a current license or a contractual commitment. Historical changelog entries are retained.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding; financial functions require applicable legal and operational clearance.
 *(Draft – Supplements Community Guidelines and Champion Agreements)*
 
 This Code of Conduct sets extra expectations for **Community Champions** and **Safety Champions** ("Champions") in addition to:

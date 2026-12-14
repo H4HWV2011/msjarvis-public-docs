@@ -1,6 +1,6 @@
 # The Commons Gamification: The Daily Life Game
 
-> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Proposed economic amendments do not establish adopted terms, operational authorization, a current license or a contractual commitment. Historical changelog entries are retained.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding; financial functions require applicable legal and operational clearance.
 
 > **Disciplinary Context: Appalachian Economic Commons**
 > This document instantiates Polymathmatic Geography principles P1, P9, and P16:
@@ -9,7 +9,7 @@
 > - **P16 – Power accountable to place:** Quest categories, seasonal campaigns, and regional challenges are proposed and governed by community participants — not designed by distant platform teams and imposed on the community.
 
 **Version:** 1.1 (Draft)
-**Date:** March 12, 2026
+**Date:** December 13, 2026
 **Status:** Design Document
 **Scope:** The Commons App — West Virginia Pilot (Phase 0 through Phase 3)
 **Related documents:** [MountainShares Gamification: The Contribution Game](../mountainshares-dao/MountainShares%20Gamification%3A%20The%20Contribution%20Game.md), [Program Rules](../mountainshares-dao/MountainShares%20Program%20Rules(Draft).md), [KPI Specification](../mountainshares-dao/MountainShares%20KPI%20Specification.md), [Phase 1 Economic Safety Specification](../mountainshares-dao/MountainShares%20Phase%201%3A%20Economic%20Safety%20Specification.md)
@@ -152,7 +152,7 @@ Streaks reward consistent participation over time. They are visible on the parti
 
 Permanent recognition is a nonfinancial PNG/GIF or equivalent visual record; no redemption or extra vote. Badges are distinct from monetary credit issuance.
 
-Badges in The Commons follow the same visual design language as the MountainShares contribution game. See [MountainShares Gamification: The Contribution Game](../mountainshares-dao/MountainShares%20Gamification%3A%20The%20Contribution%20Game.md) Section 5 for the full design principles.
+Badges in The Commons follow the same visual design language as the MountainShares contribution game. A badge is nonfinancial; eligibility for new EMS is verified separately. See [MountainShares Gamification: The Contribution Game](../mountainshares-dao/MountainShares%20Gamification%3A%20The%20Contribution%20Game.md) Section 5 for the full design principles.
 
 ### Phase 0 Founding Badges (Iron/Charcoal — Permanent)
 

@@ -1,6 +1,6 @@
 # University Commons Node Partnership Overview
 
-> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Proposed economic amendments do not establish adopted terms, operational authorization, a current license or a contractual commitment. Historical changelog entries are retained.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding; financial functions require applicable legal and operational clearance.
 *(Draft for Discussion – Not Legal Advice)*
 
 This document describes how a university (the “University Partner”) could realistically participate in **The Commons** ecosystem as a **Commons Node Operator** and research collaborator. It is intended as a technical–policy overview for inclusion in public documentation and as a starting point for formal MOUs or agreements.
@@ -281,7 +281,7 @@ These terms should be reflected explicitly in the Node Operations MOU and any li
 
 ## 9. Benefits and ROI for Each Party
 
-See [Program Rules – Parameter Tables](../mountainshares-dao/Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) for proposed fees, eligible treasury and net-receipt allocation. December research establishes neither realized returns, universal participation targets nor actual capital needs. Phase 2 $10 and Phase 3 activation-date IS/DGI volunteer-time value require all qualification conditions, including 300%/500% prospective dollar coverage and separate PMS backing.
+See [Program Rules – Parameter Tables](../mountainshares-dao/Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) for revised fees, eligible treasury and net-receipt allocation. December research establishes neither realized returns, universal participation targets nor actual capital needs. Phase 2 $10 and Phase 3 activation-date IS/DGI volunteer-time value require all qualification conditions, including 300%/500% prospective dollar coverage and separate PMS backing.
 
 ### 9.1 For Communities and Participants
 

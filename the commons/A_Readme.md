@@ -1,13 +1,13 @@
 # The Commons
 
-> **Institutional review amendment — December 13, 2026:** Phase 0 development proceeds within available resources and lawful limits. Proposed economic amendments do not establish adopted terms, operational authorization, a current license or a contractual commitment. Historical changelog entries are retained.
+> **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding; financial functions require applicable legal and operational clearance.
 
 > *"The body is not a single institution but a distributed network of people and places, learning to think together about their own entangled space."*
 > — Use Cases, Ms. Allis Project
 
 The Commons is the **community platform** of the Ms. Allis system — the place where participants interact daily with MountainShares, with each other, and with the broader infrastructure of community governance. It is built on Principles P6 (Lived experience is non-negotiable evidence), P7 (Stories and symbols are infrastructures), and P8 (Commons are real spatial institutions).
 
-This folder contains the complete platform documentation: architecture, legal terms, privacy policy, community guidelines, gamification design, participant onboarding, partnership frameworks, and the safety systems that make participation trustworthy for people whose economic circumstances require extra care.
+This folder contains the platform design and institutional review documentation: architecture, legal terms, privacy policy, community guidelines, gamification design, participant onboarding, partnership frameworks, and the safety systems that make participation trustworthy for people whose economic circumstances require extra care.
 
 ---
 
@@ -66,7 +66,7 @@ The Commons is not a social media platform. It is a **governed community infrast
 
 ## How to Read This Folder
 
-The April 2026 Sources of Funds PDF is retained as a historical business plan, not current financial or contractual authority. See [Program Rules – Parameter Tables](../mountainshares-dao/Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) for proposed fees, eligible treasury and net-receipt allocation. December research establishes neither realized returns, universal participation targets nor actual capital needs. Phase 2 $10 and Phase 3 activation-date IS/DGI volunteer-time value require all qualification conditions, including 300%/500% prospective dollar coverage and separate PMS backing.
+The April 2026 Sources of Funds PDF is retained as a historical business plan, not current financial or contractual authority. See [Program Rules – Parameter Tables](../mountainshares-dao/Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) for revised fees, eligible treasury and net-receipt allocation. December research establishes neither realized returns, universal participation targets nor actual capital needs. Phase 2 $10 and Phase 3 activation-date IS/DGI volunteer-time value require all qualification conditions, including 300%/500% prospective dollar coverage and separate PMS backing.
 
 **If you are a community member or prospective participant**, start with:
 1. [registtraion language.md](./registtraion%20language.md) — what you are agreeing to, in plain language
