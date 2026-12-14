@@ -2,8 +2,6 @@
 
 > **Revision — December 13, 2026:** Institutional review edition. Phase 0 development is proceeding. Later financial functions require applicable qualification, legal authority and operational clearance.
 
-**Prospective reserve test:** `E_p = r_p × (outstanding ordinary EMS + outstanding founder EMS) + outstanding PMS principal`; `F_2 = 3 × E_2` at $10/EMS; `F_3 = 5 × E_3` at the Phase 3 activation-date FVSR. Eligible liquid treasury excludes separately protected PMS backing, held bond security and loan principal; maintain 100% PMS principal backing separately. Treasury solvency is eligible treasury divided by the applicable dollar exposure, not a sum of hours and dollars. Operating liquidity and statutory permissible-investment tests remain separate; legal definitions and zero-exposure handling require approval.
-
 > **Disciplinary Context: Appalachian Economic Commons**
 > This document instantiates Polymathmatic Geography principles P1, P9, P16, and related axioms for the Appalachian economic commons:
 > - **P1 – Every where is entangled / Leakage and enclosure:** Sections 2–7 and 10 treat eligibility, EMS/PMS design, phase mechanics, and regional parameters as one coupled system that shapes how value and obligations move through specific Appalachian places.
@@ -142,7 +140,7 @@ Operational Reserve Ratio = Treasury USDC Reserve / Total Outstanding Spendable 
 ### 3.2 Earned MountainShares (EMS)
 
 - EMS are credited as rewards for documented and verified community contributions — volunteering, mutual aid, education, cultural work, historic preservation, governance participation, data stewardship, community connectivity node stewardship, and other qualifying activities defined in Section 4.
-- EMS are first recorded in an **unlimited recognition ledger** (the EMS vault), then converted into spendable M$ subject to the applicable Phase Specification (base rates, per-user caps, and reserve-ratio-gated limits).
+- EMS are recorded within verified daily issuance limits, with lifetime history preserved separately. EMS remains vaulted in Phase 0/1; voluntary conversion begins no earlier than qualified Phase 2, subject to applicable caps and reserve conditions.
 - **EMS is subject to the phase-based, reserve-gated, participant-elected conversion mechanics in Section 3.3, and confers no equity, ownership, or profit-sharing interest.** Phase-based buying-power expansion is conditional, deferred, and subject to automatic reversion. The securities-law treatment of EMS and the conversion mechanism is under review by securities counsel; this document makes no representation as to whether it is or is not a security or investment contract.
 - The Treasury Reserve Solvency Ratio governs EMS buying-power expansion:
 
@@ -151,6 +149,8 @@ Treasury Reserve Solvency Ratio = eligible liquid Treasury Reserve / prospective
 ```
 
 ### 3.3 EMS Buying-Power Expansion Schedule (Phase-Gated)
+
+**Prospective reserve test:** `E_p = r_p × (outstanding ordinary EMS + outstanding founder EMS) + outstanding PMS principal`; `F_2 = 3 × E_2` at $10/EMS; `F_3 = 5 × E_3` at the Phase 3 activation-date FVSR. Eligible liquid treasury excludes separately protected PMS backing, held bond security and loan principal; maintain 100% PMS principal backing separately. Treasury solvency is eligible treasury divided by the applicable dollar exposure, not a sum of hours and dollars. Operating liquidity and statutory permissible-investment tests remain separate; legal definitions and zero-exposure handling require approval.
 
 | Phase | EMS Buying-Power Rate | Activation Gate | Reversion Trigger |
 |---|---|---|---|
