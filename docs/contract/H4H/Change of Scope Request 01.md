@@ -20,7 +20,7 @@ The original scope of work between Kidd's Technical Services and Harmony for Hop
 
 ## 2. Reason for Change
 
-During the course of the engagement, the operational and geographic conditions in Mount Hope, WV were determined to be sufficient to support a **live, physical deployment** of the Artificial Learning & Location Intelligence System (ALLIS) — the technology layer underlying the MountainShares / The Commons program. Specifically:
+During the course of the engagement, the operational and geographic conditions in Mount Hope, WV were determined to be sufficient to support a **live, physical deployment** of the Administrative Learning and Location Intelligence System (ALLIS) — the technology layer underlying the MountainShares / The Commons program. Specifically:
 
 - The H4H program office at **704 Main Street** provides a KTS-controlled deployment point requiring no third-party negotiation.
 - The existing Mount Hope Historic Walking Trail trailhead kiosk on the adjacent bank parking lot provides a natural public-facing heritage node location, consistent with the trail's existing Clio app integration and NPS-recognized interpretive infrastructure.
