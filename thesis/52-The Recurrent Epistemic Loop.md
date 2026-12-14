@@ -22,12 +22,12 @@
 ## What This Chapter Is About
 
 The recurrent epistemic loop is the **scheduled self-check and maintenance
-cycle** that helps Ms. Jarvis keep her safeguards, memory, and measurements
+cycle** that helps ALLIS keep her safeguards, memory, and measurements
 aligned with what has actually been built.
 
 The core question for rural developers is:
 
-> "How does Ms. Jarvis keep checking that her own safeguards are still
+> "How does ALLIS keep checking that her own safeguards are still
 > working — without claiming to be all-knowing or sentient?"
 
 The answer is a bounded, scheduled set of recurring tasks that re-test
@@ -515,7 +515,7 @@ It claims:
 ## 52.15 Closing Statement
 
 The recurrent epistemic loop is the heartbeat of scheduled self-checking in
-Ms. Jarvis.
+ALLIS.
 
 It does not make the system infallible or self-aware in a human sense, but it
 ensures that key safeguards, retention policies, measurement routines, and
