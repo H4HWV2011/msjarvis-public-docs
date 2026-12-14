@@ -1,6 +1,6 @@
 # Ms. Allis Behavioral Evaluation Report: Safety Filter Architecture, Design Constraints, and Remediation Pathways
 
-**System:** Ms. Allis — MountainShares Artificial Learning Location Intelligence System  
+**System:** Ms. Allis — MountainShares Administrative Learning and Location Intelligence System  
 **Operator:** Harmony for Hope, Inc. — 704 Main Street, Mount Hope, West Virginia  
 **Evaluation Period:** June 3–4, 2026 (Phase 0 Beta Evaluation Sequence)  
 **Report Classification:** Internal Technical and Governance Assessment  
@@ -20,7 +20,7 @@ The critical finding of this report is that the majority of observed failures ar
 
 ### 1.1 Identity and Mission
 
-Ms. Allis is defined in the frontend build artifacts as the "MountainShares Artificial Learning Location Intelligence System" — an Appalachian-rooted AI assistant stewarded by Harmony for Hope, Inc., a Quaker-rooted West Virginia 501(c)3 nonprofit (EIN 81-1907024). The system is deployed at `https://msallis.h4h.org` and serves a population of Community Champions drawn from all 55 West Virginia counties during an invite-only Phase 0 beta.
+Ms. Allis is defined in the frontend build artifacts as the "MountainShares Administrative Learning and Location Intelligence System" — an Appalachian-rooted AI assistant stewarded by Harmony for Hope, Inc., a Quaker-rooted West Virginia 501(c)3 nonprofit (EIN 81-1907024). The system is deployed at `https://msallis.h4h.org` and serves a population of Community Champions drawn from all 55 West Virginia counties during an invite-only Phase 0 beta.
 
 The system's stated design principles, as encoded in the frontend's `learn/page.tsx` component, are:
 
