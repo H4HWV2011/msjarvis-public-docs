@@ -7,7 +7,7 @@
 
 ## 41.1 Purpose of the Test Harness
 
-This chapter explains how Ms. Jarvis keeps itself honest over time by exercising a **test harness** rather than relying only on one-off proofs. The goal is to show that key governance behaviors keep working after restarts, schema changes, image promotions, and new code, not just once during development.
+This chapter explains how ALLIS keeps itself honest over time by exercising a **test harness** rather than relying only on one-off proofs. The goal is to show that key governance behaviors keep working after restarts, schema changes, image promotions, and new code, not just once during development.
 
 For rural developers, a test harness is simply a repeatable set of scripts and checks that you can run to answer a practical question: “Is the system still behaving the way the thesis says it should?” Continuous validation means those scripts are used whenever the system changes, not just when it is first set up.
 
@@ -659,7 +659,7 @@ When reading or using this chapter, rural developers can follow this checklist:
 
 ## 41.18 Closing
 
-A test harness is the system’s way of practicing accountability. The **Runtime Governance Behavioral Tests, July 26, 2026** and the **BBB, Guardian, Master, and EEG Compatibility Smoke Tests, August 17, 2026** show that Ms. Jarvis can check itself for correct governance behavior on demand.
+A test harness is the system’s way of practicing accountability. The **Runtime Governance Behavioral Tests, July 26, 2026** and the **BBB, Guardian, Master, and EEG Compatibility Smoke Tests, August 17, 2026** show that ALLIS can check itself for correct governance behavior on demand.
 
 By naming the tests, stating their expected outcomes, recording failure modes, preserving rollback paths, and treating them as continuous validation tools, this chapter keeps the thesis tied to observable, rerunnable behavior rather than one-time assertions.
 
