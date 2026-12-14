@@ -66,7 +66,7 @@ KTS is structurally separate from H4H and the Commons. Any appreciating founder 
 
 The MountainShares stack includes, at a minimum:
 
-- **ALLIS (Artificial Learning Location Intelligence System)** — the core AI and geospatial reasoning engine.
+- **ALLIS (Administrative Learning and Location Intelligence System)** — the core AI and geospatial reasoning engine.
 - **GBIM (Geobelief Information Model)** — the structured belief and feature store used to represent geospatial and community knowledge.
 - **Microservices and containerized services** — deployed via container orchestration, supporting APIs, background processing, and integrations.
 - **Data stores** — including relational databases (e.g., PostgreSQL/PostGIS), object storage, and specialized indices for vector search and geospatial analytics.
