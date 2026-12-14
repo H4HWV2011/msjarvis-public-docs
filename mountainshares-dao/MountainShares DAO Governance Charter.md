@@ -1,5 +1,7 @@
 # MountainShares DAO Governance Charter
 
+> **Institutional review — December 13, 2026:** Proposed amendments for board, counsel, financial and technical review. No adoption, license, operational activation or contractual amendment is represented. Phase 0 development proceeds within available resources and lawful limits; financial permissions remain separately gated. Historical changelog entries are retained.
+
 ## Harmony for Hope, Inc.  
 ### MountainShares Commons / DUNA Governance Framework
 
@@ -23,6 +25,8 @@ This Charter is intended to ensure that governance authority over the commons is
 ---
 
 ## 1. Governance Structure
+
+Phase 4 is the intended independent member-governance handover; formation, governing instruments, control of funds and licensed operator arrangements require documented approval. Before handover, H4H retains its lawful oversight and the existing monitor safeguards.
 
 ### 1.1 The MountainShares Commons
 
@@ -54,7 +58,7 @@ H4H does not own participant EMS balances, resident mutual-credit balances, or c
 
 ### 1.3 Role of MountainShares DAO/DUNA as Money-Services Licensee
 
-The MountainShares DAO/DUNA is the licensee of record for money-services activities associated with MountainShares, including the West Virginia Money Transmitter License (WV MTL), the FinCEN MSB registration, the required surety bond, BSA/AML compliance program obligations, and the cash-out rails. All payment flows, fund custody, and regulatory money-services obligations run through the MountainShares DAO/DUNA as licensee. Users and counterparties should direct money-services inquiries to the DAO/DUNA compliance function.
+The MountainShares DAO/DUNA is the intended licensee, subject to approval for money-services activities associated with MountainShares, including the West Virginia Money Transmitter License (WV MTL), the FinCEN MSB registration, the required surety bond, BSA/AML compliance program obligations, and the cash-out rails. All payment flows, fund custody, and regulatory money-services obligations run through the MountainShares DAO/DUNA as licensee. Users and counterparties should direct money-services inquiries to the DAO/DUNA compliance function.
 
 ### 1.4 Role of Kidd's Technical Services
 
@@ -152,7 +156,7 @@ Eligibility may be based on:
 
 ### 4.2 Voting Weight
 
-Voting weight may reflect contribution, verified participation, activity, or role-based formulas established by the Program Rules.
+Contribution, verified participation, activity and roles may establish eligibility or Jubilee participation weight under Program Rules. Each eligible natural person has one governance vote, independent of balances or rank. Institutional roles do not multiply personal votes. Preserve applicable quorum, supermajority and recusal rules.
 
 No voting formula may be used to convert governance participation into equity ownership or a private extraction right from the Commons.
 

@@ -1,5 +1,9 @@
 # MountainShares Phase 1: Economic Safety Specification
 
+> **Institutional review — December 13, 2026:** Proposed amendments for board, counsel, financial and technical review. No adoption, license, operational activation or contractual amendment is represented. Phase 0 development proceeds within available resources and lawful limits; financial permissions remain separately gated. Historical changelog entries are retained.
+
+> **Economic cross-reference:** Proposed fee incidence and six-account net-receipt allocation in [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §4. Existing legacy fee, connectivity allocation and base-rate examples remain historical until reconciled; do not implement them as parallel tariffs. Existing restricted-fund obligations remain protected.
+
 > **Disciplinary Context: Appalachian Economic Commons**
 > This document instantiates Polymathmatic Geography principles P1, P9, P16, and related axioms for the Appalachian economic commons:
 > - **P1 – Every where is entangled / Leakage and enclosure:** Sections 1–3 and 7–11 treat recognition, time credits, prepaid value, reserve ratios, and phase transitions as a single coupled system, explicitly tying minting and circulation to backing assets and regional program realities.
@@ -14,13 +18,13 @@
 **Scope:** West Virginia Pilot (Phase 1)
 **Related documents:** Phase 0 Specification, Program Rules, Program Rules – Parameter Tables, DAO Governance Charter, MountainShares Gamification: The Contribution Game, KPI Specification v3.0, FA-001 Fee Amendment, EMS Securities Treatment — Counsel Prep, Money-Services Entity Relocation Map
 
-> **Entity Status Notice:** Kidd's Technical Services ("KTS") is not yet a registered West Virginia LLC and has no EIN. References to "KTS" in this document mean Carrie Ann Kidd personally, operating under that trade name. Formation of the WV LLC is the gating step before founder equity, ALLIS IP holding, and KTS-side capitalization instruments take legal effect.
+ > **Entity Status Notice:** June 2026 records describe KTS as an individual trade name. The December public portfolio identifies separate KTS corporate records. Current formation, assignment and executed license status require documentary confirmation; no entity formation or transfer of rights is presumed.
 
 > **Server Location Notice:** The operational server cluster and Ms. Allis / ALLIS node for H4H and MountainShares Commons is located at **704 Main Street, Mount Hope, West Virginia 25880** (Fayette County Community Arts Center).
 
-> **Money-Services Notice:** The **MountainShares DAO / DUNA is the licensee of record** for money transmission (WV Money Transmitter License) and FinCEN Money Services Business registration; it holds the surety bond, runs the BSA/AML program, and operates the PMS cash-out / ATM withdrawal rails. **Harmony for Hope, Inc. is not the money transmitter.** This structure is contingent on counsel confirming a license is required and that the WV Division of Financial Institutions will license the DUNA directly; otherwise a separate DUNA-controlled licensed entity substitutes for "DUNA." Threshold question for counsel: whether Phase 1 PMS cash-out at current volumes requires licensing at all, or qualifies for a closed-loop / prepaid-access exemption.
+ > **Money-Services Notice:** MountainShares, through the intended DUNA or approved regulated entity, is the proposed money-services operator, not H4H. Licensing, registration, custody, bond, AML and processor approval must be verified before regulated use; no present license or live cash-out is asserted.
 
-> **EMS Conversion — Governing Rule:** Community EMS maintains a stable baseline exchange value throughout Phase 0 and Phase 1. Buying-power expansion schedules are **inactive** unless and until the Treasury Reserve achieves the applicable solvency threshold (300% of total EMS + M$ outstanding at Phase 2; 500% at Phase 3), all Treasury Reserve-funded transition and formation costs have been paid, and no reversion event has occurred. If the reserve metric falls below the applicable threshold, the system automatically reverts to prior-phase specifications to maintain continuity of service. These rates are conditional, revocable, and not vested; no resident holds a vested or guaranteed right to any buying-power rate. EMS confers no equity, ownership, membership interest, or profit-sharing interest in H4H, the DUNA, KTS, or any entity. **The securities-law treatment of EMS, M$, and the phase-based conversion mechanism is under review by securities counsel; this document makes no representation as to whether any of these is or is not a security or investment contract.** Any appreciating founder-side instrument exists exclusively on the KTS side under separate, counsel-reviewed documentation.
+> **EMS Conversion — Governing Rule:** Community EMS maintains a stable baseline exchange value throughout Phase 0 and Phase 1. Buying-power expansion schedules are **inactive** unless and until the Treasury Reserve achieves the applicable solvency threshold (300% of prospective dollar exposure (Parameter Tables §2.1) at Phase 2; 500% at Phase 3), all Treasury Reserve-funded transition and formation costs have been paid, and no reversion event has occurred. If the reserve metric falls below the applicable threshold, the system automatically reverts to prior-phase specifications to maintain continuity of service. These rates are conditional, revocable, and not vested; no resident holds a vested or guaranteed right to any buying-power rate. EMS confers no equity, ownership, membership interest, or profit-sharing interest in H4H, the DUNA, KTS, or any entity. **The securities-law treatment of EMS, M$, and the phase-based conversion mechanism is under review by securities counsel; this document makes no representation as to whether any of these is or is not a security or investment contract.** Any appreciating founder-side instrument exists exclusively on the KTS side under separate, counsel-reviewed documentation.
 
 ---
 
@@ -31,7 +35,7 @@ This specification operates within the three-box entity structure governing Moun
 | Entity | Role | Phase 1 Relevance |
 |---|---|---|
 | Harmony for Hope, Inc. (H4H) | 501(c)(3) charitable anchor; program sponsor | Holds operational infrastructure at 704 Main Street; receives 30% of fee revenue for operations; maintains **its own** nonprofit compliance. **Not the money transmitter.** |
-| MountainShares Commons / DUNA | Community-owned mutual-credit ledger and governance layer **and licensed money-services function** | EMS recognition ledger, UEIs, Community Champions, PMS prepaid system, DAO governance; **licensee of record for WV MTL + FinCEN MSB; holds the surety bond and BSA/AML program; operates the PMS cash-out / ATM rails** |
+| MountainShares Commons / DUNA | Community-owned mutual-credit ledger and governance layer **and proposed regulated money-services function** | EMS recognition ledger, UEIs, Community Champions, PMS prepaid system, DAO governance; **intended licensee for WV MTL + FinCEN MSB; would hold the required surety bond and BSA/AML program; would operate authorized Phase 2+ PMS cash-out / ATM rails** |
 | Kidd's Technical Services (KTS) | To-be-formed for-profit LLC/PBC; founder-owned commercial engine | Ms. Allis / ALLIS deployment; founder-side rights documented separately; no equity path through EMS; holds no money-services license |
 
 No Phase 1 mechanism may create a path by which founder value is realized through H4H or community EMS. Any such path found in operation or testing is a Critical finding requiring immediate resolution.
@@ -82,7 +86,7 @@ All **time credits (EMS hours)** logged during Phase 0 carry forward permanently
 
 **EMS Buying-Power Is Inactive in Phase 1:**
 
-Community EMS holds a stable baseline value in Phase 1. The buying-power expansion schedule is inactive at this stage because the Treasury Reserve has not reached the Phase 2 activation threshold (300% of total EMS + M$ outstanding, with all formation and transition fees paid). No Phase 1 participant holds a vested conversion right. EMS balances are stable-value time credits logged to the recognition ledger. The securities-law treatment of EMS and the conversion mechanism is under review by securities counsel; this document makes no representation as to whether it is or is not a security or investment contract.
+Community EMS holds a stable baseline value in Phase 1. The buying-power expansion schedule is inactive at this stage because the Treasury Reserve has not reached the Phase 2 activation threshold (300% of prospective dollar exposure (Parameter Tables §2.1), with all formation and transition fees paid). No Phase 1 participant holds a vested conversion right. EMS balances are stable-value time credits logged to the recognition ledger. The securities-law treatment of EMS and the conversion mechanism is under review by securities counsel; this document makes no representation as to whether it is or is not a security or investment contract.
 
 If at any future point the reserve metric falls below an applicable threshold after a higher-phase expansion has activated, the system automatically reverts to prior-phase specifications — no resident loses their principal EMS balance, but expanded buying power is suspended until the threshold is restored for two consecutive quarters.
 
@@ -107,7 +111,7 @@ MountainShares operates two parallel systems through a unified interface:
 | System | How Acquired | Phase 1 Status | Legal Character | Cash-Out |
 |---|---|---|---|---|
 | **EMS (Earned MountainShares) — Time Bank Credits** | Logged for verified community service hours | **Vaulted and locked** — visible on recognition ledger, not convertible to prepaid value in Phase 1 | **Community time-bank credits** — designed as reciprocal service recognition, not wages; tax and benefits treatment under counsel review | **No** — vaulted until Phase 2+ user opt-in, contingent on reserve threshold |
-| **PMS (Personal MountainShares) — Prepaid Stored Value** | Purchased with USD via Stripe Payment Gateway; minted 1:1 at time of deposit | **Spendable immediately** in The Commons | **Prepaid stored-value account balance** — not a bank account, not a savings account | **Yes** — via ATM withdrawal under the DUNA's licensed money-services rails, with $1.25 fee, 500 PMS daily limit |
+| **PMS (Personal MountainShares) — Prepaid Stored Value** | Purchased with USD via Stripe Payment Gateway; minted 1:1 at time of deposit | **Spendable immediately** in The Commons | **Prepaid stored-value account balance** — not a bank account, not a savings account | **No routine ATM cash-out in Phase 1** — Phase 2+ only after approvals; lawful refund and error resolution rights remain |
 
 ### 3.2 Phase 1 Economic Flow (Time Bank Model)
 
@@ -124,10 +128,10 @@ MountainShares operates two parallel systems through a unified interface:
 **Prepaid spending in The Commons:**
 - User spends 50 PMS at Nicholas Pharmacy
 - Pharmacy receives 50 PMS in their prepaid account
-- Transaction fee (1.80%) collected: 0.9 PMS
-- Fee split: 30% Treasury Reserve, 30% H4H Operations, 15% Platform Development, 15% Community Connectivity – Operations, 10% Community Connectivity – Infrastructure
+- Proposed online transaction fee (2.55%) on 50 PMS: 1.275 PMS equivalent before rounding; 0.275 direct reserve, 1.00 standard before costs.
+- Net shared receipts allocated per proposed Parameter Tables §4.3; reserve assessment separate.
 
-**Cash-out (ATM withdrawal):**
+**Future Phase 2 cash-out illustration (not a Phase 1 permission):**
 - User requests $25 cash-out
 - 25 PMS deducted from prepaid balance; $1.25 withdrawal fee deducted
 - Treasury pays $23.75 USDC to user's linked bank account
@@ -174,6 +178,10 @@ Participants receiving means-tested public benefits (SNAP, Medicaid, SSI, WV WOR
 
 ### 4.1 Reserve Ratio and Treasury Management
 
+**Proposed prospective reserve test:** `E_p = r_p × (outstanding ordinary EMS + outstanding founder EMS) + outstanding PMS principal`; `F_2 = 3 × E_2` at $10/EMS; `F_3 = 5 × E_3` at the Phase 3 activation-date FVSR. Eligible liquid treasury excludes separately protected PMS backing, held bond security and loan principal; maintain 100% PMS principal backing separately. Treasury solvency is eligible treasury divided by the applicable dollar exposure, not a sum of hours and dollars. Operating liquidity and statutory permissible-investment tests remain separate; legal definitions and zero-exposure handling require approval.
+
+Proposed shared income and fee incidence: [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §4. No POS or routine ATM in Phase 1; preserve statutory refunds.
+
 Two reserve metrics govern the system:
 
 **Operational Reserve Ratio (Phase 1 continuity):**
@@ -187,7 +195,7 @@ This ratio governs day-to-day phase management and hard trigger enforcement duri
 **Treasury Reserve Solvency Ratio (Conversion Gate):**
 
 ```
-Treasury Reserve Solvency Ratio = Treasury Reserve / (Total Outstanding EMS + Total Outstanding M$)
+Treasury Reserve Solvency Ratio = eligible liquid Treasury Reserve / prospective dollar exposure (see Parameter Tables §2.1)
 ```
 
 This ratio governs whether buying-power expansion is permitted to activate at all. It is the primary top-of-dashboard metric in the KPI Specification v3.0. No conversion gate may open unless this ratio satisfies the applicable threshold and all formation/transition fees have been paid.
@@ -209,8 +217,8 @@ This ratio governs whether buying-power expansion is permitted to activate at al
    - 15% → Community Connectivity – Operations
    - 10% → Community Connectivity – Infrastructure
    - +0.55% supplemental treasury reserve on gross transaction volume
-3. **Phase 1 PMS-only spending:** Only ATM withdrawals drain treasury USDC; internal spending recirculates
-4. **ATM withdrawal processing:** $1.25 standard withdrawal fee; 500 PMS daily limit; processed by WITHDRAWALPROCESSORROLE under the DUNA's licensed rails
+3. **Phase 1 PMS-only online spending:** Seller settlement, refunds and approved costs affect liquidity; merchant recirculation is not assumed or guaranteed. No routine ATM withdrawals.
+4. **Future Phase 2 ATM processing:** $1.25 proposed direct reserve receipt; limits, rights and provider authority require approval.
 5. **Additional revenue:** CLIO NFT heritage revenue (50% creator / 30% platform / 20% treasury), DAO-approved grants, business verification flows
 
 **What does NOT count as treasury backing:**
@@ -225,7 +233,7 @@ The Phase Management Controller enforces operational economic phases driven by t
 | Operational Reserve Ratio | Active Band | EMS Status | PMS Spending | PMS Cash-Out | Promo Bonuses |
 |---|---|---|---|---|---|
 | **< 0.75** | Emergency Floor | Vaulted | **Restricted** — daily caps reduced to 20–40 PMS/user | **Paused** | Frozen |
-| **0.75 – 0.99** | Phase 1 (Conservative) | Vaulted | Normal — monthly loading caps enforced | Active — $1.25 fee, 500 PMS daily limit | Paused |
+| **0.75 – 0.99** | Phase 1 (Conservative) | Vaulted | Normal — monthly loading caps enforced | Disabled until Phase 2 | Paused |
 | **1.0 – 1.24** | Phase 1 (Healthy) | Vaulted | Increased caps possible via DAO vote (max 750/1,500 PMS) | Active | Enabled |
 | **≥ 1.25 sustained** | Phase 2 transition candidate | Per Treasury Reserve Solvency Ratio — see Section 4.1 | Full circulation | Active | Enabled |
 | **≥ 1.50 sustained** | Phase 3 transition candidate | Per Treasury Reserve Solvency Ratio — see Section 4.1 | Full circulation | Active | Enabled |
@@ -272,6 +280,8 @@ The Phase Management Controller enforces operational economic phases driven by t
 ---
 
 ## 6. Time Bank Service Categories
+
+Maximum new EMS issuance: 12 verified physical hours and 8 verified digital hours per person per day, combined 20; WV only until separate state activation. Lifetime service history remains uncapped.
 
 All categories log time credits to the recognition ledger at stable baseline value. One hour of any category = one time credit. No Phase 1 EMS balance carries a vested conversion right.
 
@@ -406,7 +416,7 @@ Phase 0 graduated to Phase 1 when the Pre-Launch Audit Report was finalized, all
 **Transition to Phase 2 only when ALL of the following hold:**
 
 - Operational reserve ratio stable ≥ 1.25 for 60+ consecutive days (no dips below threshold)
-- **Treasury Reserve Solvency Ratio ≥ 300% of total EMS + M$ outstanding for 2+ consecutive quarters**
+- **Treasury Reserve Solvency Ratio ≥ 300% of prospective dollar exposure (Parameter Tables §2.1) for 2+ consecutive quarters**
 - **All Treasury Reserve-funded formation and transition fees (including KTS formation, DUNA structuring, money-services licensure and capitalization, legal counsel) fully paid from the reserve**
 - Monthly processed volume ≥ 200k USD
 - Active UEIs ≥ 2,000
@@ -428,15 +438,7 @@ Phase 0 graduated to Phase 1 when the Pre-Launch Audit Report was finalized, all
 
 ### 10.3 Phase 2 → Phase 3 Graduation Criteria
 
-**Transition to Phase 3 only when ALL of the following hold:**
-
-- Operational reserve ratio stable ≥ 1.50 for 60+ consecutive days
-- **Treasury Reserve Solvency Ratio ≥ 500% of total EMS + M$ outstanding for 2+ consecutive quarters**
-- Monthly processed volume ≥ 500k USD
-- Active UEIs ≥ 5,000
-- Phase 2 EMS conversion opt-in rate ≥ 20%
-- Zero systemic fraud or reserve-threatening exploits
-- DAO governance participation ≥ 40% quorum on key votes
+Phase 3 entry is governed by Phase 2 Regional Growth Specification §11, including 500% prospective exposure coverage for two quarters, 3.0 operational ratio for 90 days without dips below 2.5, $2M statewide monthly volume, 10,000 active identities across at least 10 counties and all other readiness checks. The prior 20% voluntary EMS conversion opt-in requirement is an unresolved policy decision, not a basis for forced conversion. Until formally reconciled, retain the more protective applicable requirements.
 
 **Phase 3 Changes (contingent on threshold conditions above):**
 - EMS buying-power advances to the Independent Sector / Do Good Institute Value of Volunteer Time (BLS-derived, not a federal or IRS rate) in effect on the Phase 3 activation date (1 EMS = the FVSR; 2026: $36.14)
@@ -535,7 +537,7 @@ Every UEI can see (updated daily):
 
 - **PMS (Personal MountainShares) — Prepaid Stored Value:** Digital prepaid account balance funded by participant USD deposits. Backed 1:1 by USDC in treasury. Spendable in The Commons; cash-out via ATM under the DUNA's licensed rails with $1.25 fee and 500 PMS daily limit.
 
-- **Treasury Reserve Solvency Ratio:** Treasury Reserve ÷ (Total Outstanding EMS + Total Outstanding M$). Primary conversion-gate metric. Phase 2 threshold: ≥ 300%. Phase 3 threshold: ≥ 500%. Reversion triggers: < 300% (Phase 2 reverts) / < 500% (Phase 3 reverts).
+- **Treasury Reserve Solvency Ratio:** eligible liquid Treasury Reserve ÷ prospective dollar exposure (see Parameter Tables §2.1). Primary conversion-gate metric. Phase 2 threshold: ≥ 300%. Phase 3 threshold: ≥ 500%. Reversion triggers: < 300% (Phase 2 reverts) / < 500% (Phase 3 reverts).
 
 - **Operational Reserve Ratio:** Treasury USDC Reserve ÷ Total Outstanding Spendable PMS. Governs day-to-day continuity of service. EMS not included in denominator.
 
