@@ -206,7 +206,7 @@ Until entity formation occurs, the preferred contracting and explanatory usage i
 
 Where shorthand is necessary, “KTS” may be used as a practical label, provided the document does not imply that a legally formed LLC already exists unless that statement is factually true at the time of execution.
 
-Documents should also use the current system naming convention **Ms. Allis / ALLIS** rather than outdated Jarvis or Egeria references, except where historical reference is required for continuity or repository cleanup.
+Documents should also use the current system naming convention **Ms. Allis / ALLIS** rather than outdated ALLIS or Egeria references, except where historical reference is required for continuity or repository cleanup.
 
 ---
 
