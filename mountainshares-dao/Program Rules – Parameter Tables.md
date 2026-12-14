@@ -265,7 +265,7 @@ BSA is voluntary and private; no safe-harbor benefit claim. Permanent recognitio
 
 | Parameter | Phase 1 | Phase 2 | Phase 3 | Description |
 |---|---|---|---|---|
-| Governance eligibility | 10 EMS hours + 30 days | 10 EMS hours + 30 days | 10 EMS hours + 30 days | To obtain 1 UEI vote (per DAO Governance Charter) |
+| Governance eligibility | 10 EMS hours + 30 days | 10 EMS hours + 30 days | 10 EMS hours + 30 days | Existing delegated program voting eligibility, not a Phase 4 membership requirement; one eligible person, one vote. See [Phase 4 DUNA Transition Specification](MountainShares%20Phase%204%20-%20DUNA%20Transition%20Specification.md). |
 | Quorum for key proposals | 30% of eligible UEIs | 35% of eligible UEIs | 40% of eligible UEIs | For rate/cap changes, phase transitions |
 | Simple majority | 50%+1 | 50%+1 | 50%+1 | Standard DAO confirmation votes |
 | Super-majority threshold | 66% | 66% | 66% | For structural or high-impact changes |
@@ -328,7 +328,7 @@ Controlling phase references: Phase 1 §10.2 for Phase 2 entry; Phase 2 §11 for
 - **EMS Recognition Bonus:** A voluntary permanent nonfinancial PNG/GIF badge and service-history entry, separate from outstanding convertible EMS, with no redemption right. Election in lieu of monetary benefits requires informed consent and lawful treatment; no automatic surrender or guaranteed benefit exclusion.
 - **Hard Trigger:** A system rule enforced automatically by Ms. Allis and the Phase Management Controller that cannot be overridden by any DAO vote at any threshold. Hard triggers protect the structural integrity of the commons.
 - **Stage 3 Full Commerce:** Amazon-style full-commerce feature set of The Commons platform, unlocked when Operational Reserve Ratio ≥ 3.0 for 30+ consecutive days. Locks automatically if ratio drops below 2.0 for 7 consecutive days.
-- **WV Money Transmitter License (MTL) / FinCEN MSB Registration:** The state license and federal registration for money transmission; held by the MountainShares DAO / DUNA, not H4H.
+- **WV Money Transmitter License (MTL) / FinCEN MSB Registration:** Distinct state licensing and federal registration requirements as applicable to the actual operator. The intended DUNA may assume the regulated role only after qualification; no present license is asserted.
 
 ---
 
