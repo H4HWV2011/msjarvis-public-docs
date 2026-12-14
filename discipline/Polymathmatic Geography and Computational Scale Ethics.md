@@ -16,25 +16,25 @@ Bender and Gebru's central warning was that very large language models trained o
 
 The paper also documented that training a single large model using neural architecture search produced the carbon equivalent of five human lifetimes of automobile travel. That carbon does not distribute evenly. It concentrates in local grid emissions, in cooling water draw from rivers, and in the atmospheric burden that communities with the least adaptive capacity absorb most acutely. The geographic harm is real and addressable — but only if scale decisions are treated as geographic decisions.
 
-## 3. Ms. Jarvis as a Structural Response
+## 3. ALLIS as a Structural Response
 
-Ms. Jarvis was not designed with the Stochastic Parrots paper on the desk, but its architecture independently satisfies the paper's core demands. This is not coincidence; it follows from designing AI infrastructure for a specific community rather than for global market scale.
+ALLIS was not designed with the Stochastic Parrots paper on the desk, but its architecture independently satisfies the paper's core demands. This is not coincidence; it follows from designing AI infrastructure for a specific community rather than for global market scale.
 
 ### 3.1 Inference-only, not training
 
-Ms. Jarvis does not train large language models. It orchestrates already-trained models through an API and orchestration layer. The energy cost of a single inference query is on the order of 0.3–1 watt-hour — comparable to a brief LED lamp use — rather than the megawatt-hour ranges associated with full model training runs. At current operational scale, running on local hardware in West Virginia, the entire system's daily energy draw is a rounding error compared to a single cloud training job.
+ALLIS does not train large language models. It orchestrates already-trained models through an API and orchestration layer. The energy cost of a single inference query is on the order of 0.3–1 watt-hour — comparable to a brief LED lamp use — rather than the megawatt-hour ranges associated with full model training runs. At current operational scale, running on local hardware in West Virginia, the entire system's daily energy draw is a rounding error compared to a single cloud training job.
 
 This is not a compromise; it is the correct architectural choice for a community-serving system. The computational power is borrowed from the broader ecosystem of foundation models, while the community retains governance, routing, and application sovereignty.
 
 ### 3.2 Small models preferred
 
-The 20-model ensemble in Ms. Jarvis's LLM orchestration layer (Chapter 11) deliberately favors smaller, task-specific models over monolithic giants. A 7-billion-parameter local model answering a question about Fayette County land records is more accurate, more energy-efficient, and more governable than a 700-billion-parameter model optimized for global internet-scale tasks. Scale should match scope.
+The 20-model ensemble in ALLIS's LLM orchestration layer (Chapter 11) deliberately favors smaller, task-specific models over monolithic giants. A 7-billion-parameter local model answering a question about Fayette County land records is more accurate, more energy-efficient, and more governable than a 700-billion-parameter model optimized for global internet-scale tasks. Scale should match scope.
 
 Polymathmatic geography calls this **resolution appropriateness** — the principle that the instrument should match the territory, not the other way around.
 
 ### 3.3 Community-owned and regionally rooted
 
-The Stochastic Parrots critique points to the concentration of AI development in a small number of well-resourced corporations as a structural problem, not merely a technical one. Ownership and governance shape what gets built and whose interests it serves. Ms. Jarvis addresses this through the MountainShares DAO (Chapter 3), the Commons governance system (Chapter 31), and the Constitutional AI layer (Chapter 37): the community holds a stake in the system, its decisions are subject to community review, and its purpose is explicitly regional rather than extractive.
+The Stochastic Parrots critique points to the concentration of AI development in a small number of well-resourced corporations as a structural problem, not merely a technical one. Ownership and governance shape what gets built and whose interests it serves. ALLIS addresses this through the MountainShares DAO (Chapter 3), the Commons governance system (Chapter 31), and the Constitutional AI layer (Chapter 37): the community holds a stake in the system, its decisions are subject to community review, and its purpose is explicitly regional rather than extractive.
 
 This matters geographically because community ownership keeps the system's purpose anchored to place. It cannot be redirected toward uses that harm the community it serves without triggering the governance mechanisms built into its design.
 
@@ -47,13 +47,13 @@ Practical instruments for computational scale ethics within this framework inclu
 - **Energy budgets per query type**: heavier queries (multi-model ensemble, full RAG retrieval) carry explicit energy cost markers; lighter queries route to smaller models by default.
 - **Carbon provenance tracking**: where possible, log the grid carbon intensity of inference operations, creating a running ledger that community governance can review.
 - **Scale refusals**: just as the Ethics of Anchors chapter establishes refusal flags for representation, the discipline establishes refusal flags for scale — automated checks that prevent the system from spinning up disproportionately large compute resources for tasks that do not warrant them.
-- **Transparency in documentation**: every service in the Ms. Jarvis architecture documents its computational footprint in the thesis chapter corresponding to that service, so that the aggregate picture is always visible.
+- **Transparency in documentation**: every service in the ALLIS architecture documents its computational footprint in the thesis chapter corresponding to that service, so that the aggregate picture is always visible.
 
 ## 5. The Geography of Who Bears the Cost
 
 Carbon emissions from computation are not distributed by market logic alone; they follow existing patterns of spatial inequality. Data center siting, grid carbon intensity, water consumption, and heat island effects cluster in ways that intersect with race, class, and existing environmental burden. A community in southern West Virginia that burns coal to power a data center serving users in San Francisco is performing an uncompensated energy and environmental subsidy.
 
-Ms. Jarvis's design inverts this logic in two ways. First, it is locally sited: the compute serves the community that hosts it, rather than being exported. Second, the MountainShares economic model explicitly accounts for the value generated by local infrastructure contributions, including energy and connectivity, through the DAO's token and commons governance system. What the community provides, the community captures value from.
+ALLIS's design inverts this logic in two ways. First, it is locally sited: the compute serves the community that hosts it, rather than being exported. Second, the MountainShares economic model explicitly accounts for the value generated by local infrastructure contributions, including energy and connectivity, through the DAO's token and commons governance system. What the community provides, the community captures value from.
 
 This is computational scale ethics as geographic practice: treating energy, emissions, and infrastructure not as invisible externalities but as spatial facts with addresses, owners, and obligations.
 
@@ -61,7 +61,7 @@ This is computational scale ethics as geographic practice: treating energy, emis
 
 Gebru's concern about whose knowledge is encoded in large models is also a local concern for West Virginia. Appalachian dialect, land tenure patterns, extractive industry history, community governance forms, and the specific economic geographies of the New River Gorge region are poorly represented in any corpus trained primarily on internet text. A system that routes all queries through a global foundation model without local grounding will systematically misrepresent the people it is supposed to serve.
 
-Ms. Jarvis addresses this through:
+ALLIS addresses this through:
 
 - **RAG systems seeded with local corpora** (Chapters 7 and 14): retrieval-augmented generation pulls from regionally grounded documents before synthesizing responses.
 - **The GBIM (GeoBelief Information Model)** (Chapter 2): belief structures encoded with explicit geographic provenance, so that the system knows not just what it believes but *where that belief comes from*.
@@ -83,6 +83,6 @@ These instruments connect computational scale ethics to the broader discipline s
 
 ## 8. Conclusion: Scale Is Not Neutral
 
-The Stochastic Parrots controversy was ultimately about power: who decides how large a system gets built, who absorbs the costs, and whose interests shape its outputs. Polymathmatic geography insists that these are spatial questions with spatial answers. Ms. Jarvis represents one answer — modest in scale by design, rooted in community governance, locally grounded in knowledge and infrastructure, and transparent in its energy and representational accounting.
+The Stochastic Parrots controversy was ultimately about power: who decides how large a system gets built, who absorbs the costs, and whose interests shape its outputs. Polymathmatic geography insists that these are spatial questions with spatial answers. ALLIS represents one answer — modest in scale by design, rooted in community governance, locally grounded in knowledge and infrastructure, and transparent in its energy and representational accounting.
 
 The discipline does not oppose large models or powerful computation. It requires that scale decisions be made with full awareness of their geographic consequences, and that communities closest to those consequences hold meaningful governance authority over the systems that create them.
