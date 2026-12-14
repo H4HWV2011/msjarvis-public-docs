@@ -26,7 +26,7 @@ This Charter is intended to ensure that governance authority over the commons is
 
 ## 1. Governance Structure
 
-Phase 4 is the intended independent member-governance handover; formation, governing instruments, control of funds and licensed operator arrangements require documented approval. Before handover, H4H retains its lawful oversight and the existing monitor safeguards.
+Phase 4 is the intended independent member-governance handover; formation, governing instruments, control of funds and licensed operator arrangements require documented approval. Before handover, H4H retains its lawful oversight and the existing monitor safeguards. The handover record must establish the authorized successor, governing instrument adoption, member voting register, independently reconciled assets and obligations, authorized custody and signing controls, related-party agreements, continuity and recovery arrangements, and required regulatory approvals. Transfer only the rights and assets lawfully authorized for transfer; preserve restricted funds, participant records and existing contractual obligations. No calendar date, technical milestone or founder instruction alone transfers governance authority.
 
 ### 1.1 The MountainShares Commons
 
@@ -214,7 +214,7 @@ Such reserve use must be disclosed, approved, and accounted for under adopted go
 
 No founder, steward, administrator, or insider has a private ownership claim on the treasury by virtue of role, authorship, technical contribution, or governance position.
 
-No founder-only EMS conversion path, special vault, private reserve carveout, or similar mechanism may be created through governance unless expressly authorized by a later governing document that preserves the non-equity character of the Commons and does not route private founder equity through the community system.
+The Founder Pre-Launch EMS Recognition and Governance Schedule establishes an additional lock and restricted 60-qualifying-month release after Phase 3, not a preferential conversion path or private reserve carveout. No founder-only rate, accelerated cash-out or mechanism routing private founder equity through the community system is authorized. Preserve existing lawful contracts, related-party review and the schedule's amendment requirements.
 
 ---
 
