@@ -15,9 +15,9 @@
 
 ## Preamble
 
-This document establishes the recognition, governance, and program-participation treatment of pre-launch Earned MountainShares (EMS) hours associated with the founding UEI of Carrie Ann Kidd / Kidd's Technical Services, LLC (KTS) prior to Phase 0 activation.
+This document establishes the recognition, governance, and program-participation treatment of pre-launch Earned MountainShares (EMS) hours associated with the founding personal UEI of Carrie Ann Kidd prior to Phase 0 activation; any separate KTS entity rights require verified formation and written assignment.
 
-As of May 14, 2026, 6,067.5 hours of technical infrastructure work are logged in FTIS-001 at a fair-market rate of $300/hour. These hours were earned before the MountainShares program opened to any external participant, under conditions of sole founder contribution with no external capital, no external staffing, and no venture investment of any kind.
+The historical May 14, 2026 record reports 6,067.5 technical infrastructure hours. FTIS-001 specifies an internal $300/hour tracking rate split equally between charitable in-kind contribution and separate deferred private-side value. The stated hours and current cumulative totals require reconciliation with original timesheets; neither the tracking rate nor this schedule establishes an independently appraised value, payable debt or equity grant. These hours were earned before the MountainShares program opened to any external participant, under conditions of sole founder contribution with no external capital, no external staffing, and no venture investment of any kind.
 
 This schedule exists to:
 
@@ -35,7 +35,7 @@ This document is incorporated by reference into the MountainShares DAO Governanc
 
 Verified qualifying pre-launch EMS, distinct from FTIS-001 technical capital hours, are:
 
-- **Fully recorded** in the MountainShares recognition ledger with complete date, hour, task, and milestone metadata.
+- **Required to be recorded and verified** in the MountainShares recognition ledger with complete date, hour, task, and milestone metadata. Reconcile each qualifying contribution to its source record and avoid duplicate recognition or payment of the same economic claim across EMS and FTIS-001; any distinct treatment must have documented authority.
 - **Counted in full** for governance participation and participation-weight calculations as described in the Governance Charter and Phase 3 Surplus Distribution Specification.
 - **Designated as founder pre-launch EMS**, separately tagged for audit, reserve exposure and restricted release.
 
@@ -139,7 +139,7 @@ The report will not present founder EMS as equity or as an ownership stake. It i
 
 All participants are informed that:
 
-- The founder contributed substantial pre-launch hours that are fully documented and recognized in the EMS ledger.
+- The founder reports substantial pre-launch contributions; verified EMS totals must be established through source-ledger reconciliation before financial activation.
 - Founder EMS has the same valuation and safety mechanisms as community EMS, with an additional locked release schedule; no private capitalization through EMS.
 - Founder capital or equity, if any, resides in separate instruments outside EMS and is not part of the community mutual-credit system.
 
