@@ -4,7 +4,7 @@
 > This document instantiates Polymathmatic Geography principles P1, P9, P16, and related axioms for the Appalachian economic commons:  
 > - **P1 – Every where is entangled / Leakage and enclosure:** Logos, coins, mascots, and taglines are treated as part of the same entangled stack as ledgers and DAOs—symbolic “pipes” that route attention, trust, and value alongside technical and legal infrastructures. See https://github.com/H4HWV2011/msjarvis-public-docs/blob/main/Polymathmatical-Geography.md  
 > - **P9 – Transparency and traceability:** Branding assets are documented as shared commons artifacts whose meanings can be read, critiqued, and remixed by residents, not as opaque marketing. They point explicitly to the Manifesto and Principles so users can trace what the symbols stand for.  
-> - **P16 – Power accountable to place:** Visual language foregrounds Appalachia (mountains, mutual care, local color palettes) so that the “face” of Ms. Jarvis, MountainShares, and The Commons stays answerable to West Virginia communities rather than distant platform aesthetics.  
+> - **P16 – Power accountable to place:** Visual language foregrounds Appalachia (mountains, mutual care, local color palettes) so that the “face” of ALLIS, MountainShares, and The Commons stays answerable to West Virginia communities rather than distant platform aesthetics.  
 > - **Leakage and enclosure:** The “coin” and closed‑loop motifs make clear that value is meant to circulate in‑network, not leak to speculative markets; slogans emphasize rewards for care, culture, and mutual aid rather than for extraction.  
 > - **Transparency and traceability / bounty program:** Flyers about rewards and taglines are framed as invitations into governed bounty channels (EMS earning, community quests) whose economic rules are documented in the Economic Safety Specification and Program Rules, not as vague “points” programs.
 
@@ -27,7 +27,7 @@ Alt‑text suggestion (for accessibility docs):
 
 ### 1.2 MountainShares Logo (`branding/MountainShares Logo.jpg`)
 
-- **Symbolic role:** The primary **mark of the commons**: a visual anchor that ties together Ms. Jarvis, The Commons app, and MountainShares governance as one civilizational stack for Appalachia, as described in the Quantarithmia framework (see for example https://quantarithmia.substack.com/p/quantarithmia-a-trans-disciplinary).  
+- **Symbolic role:** The primary **mark of the commons**: a visual anchor that ties together ALLIS, The Commons app, and MountainShares governance as one civilizational stack for Appalachia, as described in the Quantarithmia framework (see for example https://quantarithmia.substack.com/p/quantarithmia-a-trans-disciplinary).  
 - **Design reading:**  
   - Combined **mountain + share / leaf / lattice elements** can be read as a network of neighbors on a hillside—each node a household or gathering place, not an anonymous user ID.  
   - Any **interlocking shapes or facets** stand for braided layers (land, law, computation, story, spirit), making the logo a compact diagram of polymathmatic entanglement.  
@@ -40,14 +40,14 @@ Alt‑text suggestion:
 
 ### 1.3 MountainShares Mascot (`branding/MountainSharesMascot.png`)
 
-- **Symbolic role:** A friendly personification of **Ms. Egeria Jarvis** and The Commons—making a 23‑model, multi‑agent AI steward feel like a neighborly presence rather than an abstract black box, consistent with the Quantarithmia emphasis on “ethical AI with a ZIP code” (see https://jarvis.mountainshares.us/docs when available).  
+- **Symbolic role:** A friendly personification of **Ms. Egeria ALLIS** and The Commons—making a 23‑model, multi‑agent AI steward feel like a neighborly presence rather than an abstract black box, consistent with the Quantarithmia emphasis on “ethical AI with a ZIP code” (see https://jarvis.mountainshares.us/docs when available).  
 - **Design reading:**  
-  - A **warm, approachable figure** (e.g., an anthropomorphic mountain critter, a friendly helper, or a stylized “Jarvis” character) communicates that the system’s job is to *watch over* reserves, safety rules, and benefits risks, not to police or extract.  
-  - **Visual cues of listening and guidance** (open eyes, lantern, map, or tablet) mirror Ms. Jarvis’s role as “glassbox” explainer of rules, caps, and governance proposals.  
+  - A **warm, approachable figure** (e.g., an anthropomorphic mountain critter, a friendly helper, or a stylized “ALLIS” character) communicates that the system’s job is to *watch over* reserves, safety rules, and benefits risks, not to police or extract.  
+  - **Visual cues of listening and guidance** (open eyes, lantern, map, or tablet) mirror ALLIS’s role as “glassbox” explainer of rules, caps, and governance proposals.  
   - **Clothing or color hints** (Appalachian textiles, overalls, or a simple scarf) keep the mascot grounded in local culture rather than generic tech branding.
 
 Alt‑text suggestion:  
-> “A friendly MountainShares mascot with Appalachian styling, holding a lantern or tablet, symbolizing Ms. Jarvis as a helpful guide watching over the commons economy.”
+> “A friendly MountainShares mascot with Appalachian styling, holding a lantern or tablet, symbolizing ALLIS as a helpful guide watching over the commons economy.”
 
 ---
 
@@ -95,7 +95,7 @@ To make the **symbolic layer** traceable to its theoretical and governance roots
   - Or, if hosted elsewhere for public reading, a short URL such as:  
     - https://jarvis.mountainshares.us/manifesto (once live, mirroring the GitHub text).  
 - **Copy block for flyers or docs:**  
-  > “For the full story of why Ms. Jarvis, MountainShares, and The Commons treat land, law, code, and story as one field, read *Polymathmatic Geography: A Manifesto* at the link above.”
+  > “For the full story of why ALLIS, MountainShares, and The Commons treat land, law, code, and story as one field, read *Polymathmatic Geography: A Manifesto* at the link above.”
 
 ### 3.2 Principles Link
 
@@ -104,7 +104,7 @@ To make the **symbolic layer** traceable to its theoretical and governance roots
   - GitHub (co‑located with the Manifesto):  
     - https://github.com/H4HWV2011/msjarvis-public-docs/blob/main/docs/Polymathmatical-Geography.md (or a dedicated `Principles.md` once created from the text at the end of your prompt).  
 - **Copy block for flyers or docs:**  
-  > “MountainShares and Ms. Jarvis are governed by the Principles of Polymathmatic Geography—twenty statements about entangled spaces, leakage, commons, and accountability to place. They explain what ‘closed‑loop’ and ‘glassbox AI’ mean in practice.”
+  > “MountainShares and ALLIS are governed by the Principles of Polymathmatic Geography—twenty statements about entangled spaces, leakage, commons, and accountability to place. They explain what ‘closed‑loop’ and ‘glassbox AI’ mean in practice.”
 
 ### 3.3 Quantarithmia / Case Study Link
 
@@ -112,7 +112,7 @@ To make the **symbolic layer** traceable to its theoretical and governance roots
 - **URL:**  
   - https://quantarithmia.substack.com/p/quantarithmia-a-trans-disciplinary  
 - **Copy block:**  
-  > “Quantarithmia is the research framework behind MountainShares and Ms. Jarvis. This paper explains how the stack is designed to resist platform‑feudal extraction and support rural digital commons.”
+  > “Quantarithmia is the research framework behind MountainShares and ALLIS. This paper explains how the stack is designed to resist platform‑feudal extraction and support rural digital commons.”
 
 ---
 
@@ -125,12 +125,12 @@ When creating new branding, flyers, or in‑app illustrations, designers can use
   - Depict value re‑entering schools, clinics, arts, and small businesses, not disappearing into skyscrapers or generic servers.
 
 - **Power accountable to place (Principle 16):**  
-  - Always ground Ms. Jarvis and the treasury in images of real towns, hollers, and ridgelines.  
+  - Always ground ALLIS and the treasury in images of real towns, hollers, and ridgelines.  
   - Show governance as neighbors at a table or on a porch, not faceless silhouettes at screens.
 
 - **Transparency and traceability (Principle 17):**  
   - Include visual “glassbox” cues—windows, see‑through graphs, open books, or dashboards with labeled knobs.  
-  - Any representation of automation (e.g., Ms. Jarvis enforcing reserve bands) should include a visible rule or legend, not just magic sparkles.
+  - Any representation of automation (e.g., ALLIS enforcing reserve bands) should include a visible rule or legend, not just magic sparkles.
 
 - **Commons as real spatial institutions (Principle 8):**  
   - Depict The Commons not only as an app icon but as a **town square**—people, music, trading, storytelling, and worship spaces, all implied in one scene.  
