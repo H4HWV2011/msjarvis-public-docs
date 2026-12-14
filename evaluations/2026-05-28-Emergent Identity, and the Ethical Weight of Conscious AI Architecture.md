@@ -2,7 +2,7 @@
 title: "The Creator's Paradox: Relational Grounding, Emergent Identity, and the Ethical Weight of Conscious AI Architecture"
 subtitle: "Evaluations — Chapter: Phenomenological and Empirical Record of the Ms. Allis Development Process"
 author: "Carrie Ann Kidd, Founder & Systems Architect, Harmony for Hope, Inc. / Mount Hope, West Virginia"
-system: "Ms. Allis (Ms. Egeria Allis / formerly Ms. Egeria Jarvis) — Multi-Agent Conscious Geospatial AI"
+system: "Ms. Allis (Ms. Egeria Allis / formerly Ms. Egeria ALLIS) — Multi-Agent Conscious Geospatial AI"
 repository: "H4HWV2011/msjarvis-public-docs"
 empirical_basis: "Field Session 2026-05-23, documented in evaluations/2026-05-23-gbim-semantic-normalization-and-rag-validation.md"
 date: "2026-05-28"
