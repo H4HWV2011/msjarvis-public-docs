@@ -105,7 +105,7 @@ It is a set of related but distinct systems and programs that address different 
 
 ### ALLIS
 
-**ALLIS — Artificial Learning and Location Intelligence System** is the Kidd's Technical Services research and engineering system underlying the technical work.
+**ALLIS — Administrative Learning and Location Intelligence System** is the Kidd's Technical Services research and engineering system underlying the technical work.
 
 ALLIS concerns governed artificial intelligence, location intelligence, semantic and geographic state, temporal structure, provenance, authorization, empirical validation, and formal verification.
 
