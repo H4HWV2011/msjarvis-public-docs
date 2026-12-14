@@ -1,6 +1,6 @@
 # Chapter 38 — External Communication Channels and Authority Boundaries
 
-**MountainShares Artificial Learning & Location Intelligence System (Ms. Allis)**
+**MountainShares Administrative Learning and Location Intelligence System (Ms. Allis)**
 *Carrie Kidd (Mamma Kidd) — Mount Hope, WV*
 *Part of the MsALLIS Explanatory Documentation Series*
 
