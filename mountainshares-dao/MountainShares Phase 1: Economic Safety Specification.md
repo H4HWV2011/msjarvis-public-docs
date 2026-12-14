@@ -532,7 +532,7 @@ Every UEI can see (updated daily):
 
 - **Treasury Reserve Solvency Ratio:** eligible liquid Treasury Reserve ÷ prospective dollar exposure (see Parameter Tables §2.1). Primary conversion-gate metric. Phase 2 threshold: ≥ 300%. Phase 3 threshold: ≥ 500%. Reversion triggers: < 300% (Phase 2 reverts) / < 500% (Phase 3 reverts).
 
-- **Operational Reserve Ratio:** Treasury USDC Reserve ÷ Total Outstanding Spendable PMS. Governs day-to-day continuity of service. EMS not included in denominator.
+- **Operational Reserve Ratio:** eligible operating liquidity ÷ outstanding spendable PMS (USD equivalent), per Parameter Tables §2.1; reconcile backing and treasury separately. Governs day-to-day continuity of service. EMS not included in denominator.
 
 - **Community Connectivity Nodes:** MountainShares free public internet nodes (Wi-Fi and LoRa community mesh) deployed at trailheads, civic sites, libraries, and community anchors across West Virginia. Funded by fee-allocation Bucket 4 (operations) and Bucket 5 (buildout); kept open to the public as a public good, never metered or paywalled.
 
