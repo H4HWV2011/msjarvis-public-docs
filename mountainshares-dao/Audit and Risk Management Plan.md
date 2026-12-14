@@ -26,7 +26,7 @@
 > **Reserve Metrics — Governing Definitions:**
 > Two distinct metrics govern risk thresholds throughout this Plan. Both are calculated daily by Ms. Allis and published on the dashboard.
 >
-> **Operational Reserve Ratio** = Treasury USDC Reserve ÷ Total Outstanding Spendable PMS (M$)
+> **Operational Reserve Ratio** = eligible operating liquidity ÷ outstanding spendable PMS (USD equivalent), per Parameter Tables §2.1; reconcile backing and treasury separately.
 >
 > **Treasury Reserve Solvency Ratio** = eligible liquid Treasury Reserve ÷ prospective dollar exposure (Parameter Tables §2.1)
 >
@@ -393,7 +393,7 @@ Any material changes are documented with version numbers, dates, and a brief cha
 
 ## Appendix A: Definitions
 
-- **Operational Reserve Ratio:** Treasury USDC Reserve ÷ Total Outstanding Spendable PMS (M$). Governs day-to-day transaction safety, per-user caps, and commerce features.
+- **Operational Reserve Ratio:** eligible operating liquidity ÷ outstanding spendable PMS (USD equivalent), per Parameter Tables §2.1; no double counting of backing or treasury assets. Governs day-to-day transaction safety, per-user caps, and commerce features.
 - **Treasury Reserve Solvency Ratio:** eligible liquid Treasury Reserve ÷ prospective dollar exposure (Parameter Tables §2.1). Governs EMS buying-power expansion and is the primary phase gate.
 - **FVSR (Volunteer Time Value Rate):** The Independent Sector / Do Good Institute Value of Volunteer Time — a BLS-derived rate published annually by Independent Sector and the Do Good Institute. Not a federal or IRS rate. The Phase 3 EMS buying-power rate is the FVSR in effect on Phase 3 activation — not at document publication. The current rate (2026) is $36.14.
 - **Community Connectivity Buckets:** Fee buckets 4 (Community Connectivity – Operations, 15%) and 5 (Community Connectivity – Infrastructure, 10%), together representing 25% of fee revenue dedicated to public-good connectivity programs and infrastructure permanently available to all participants and never paywalled.
