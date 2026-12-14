@@ -138,7 +138,7 @@ The other answers: *Is the treasury strong enough to support a higher recognitio
 
 ## 5. The Three Phases
 
-Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 in-person POS and discretionary ATM only after authorization; Phase 3 conditional FVSR, founder release and Jubilee; Phase 4 intended independent member governance. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding. Founder EMS locked until Phase 3 and scheduled for release over 60 qualifying months; private KTS capital separate.
+Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 conditional participant-elected ordinary EMS conversion at $10, and in-person POS and discretionary ATM only after applicable authorization; Phase 3 conditional FVSR, founder release and Jubilee; Phase 4 intended independent member governance. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding. Founder EMS locked until Phase 3 and scheduled for release over 60 qualifying months; private KTS capital separate.
 
 MountainShares scales through three governed phases. Each phase adds capacity, but only when reserve conditions are met.
 
@@ -381,14 +381,14 @@ That is what makes it ambitious, but also what makes the documents and boundarie
 
 - **PMS / M$:** Purchased MountainShares; spendable network balance issued when USD is loaded into the system.
 - **EMS:** Earned MountainShares; recognition credits for verified community contribution. Conditional, reserve-gated, participant-elected conversion; not vested; confers no equity or ownership. Securities treatment under counsel review.
-- **Operational Reserve Ratio:** Treasury USDC Reserve ÷ Total Outstanding Spendable PMS (M$).
+- **Operational Reserve Ratio:** eligible operating liquidity ÷ outstanding spendable PMS (USD equivalent), per Parameter Tables §2.1; reconcile backing and treasury separately.
 - **Treasury Reserve Solvency Ratio:** eligible liquid Treasury Reserve ÷ prospective dollar exposure (Parameter Tables §2.1).
 - **FVSR (Volunteer Time Value Rate):** The Independent Sector / Do Good Institute Value of Volunteer Time — a BLS-derived rate published annually by Independent Sector and the Do Good Institute. Not a federal or IRS rate. The Phase 3 EMS buying-power rate is the rate in effect on the date the DAO formally activates Phase 3 — not the rate at document publication. The current rate (2026) is $36.14. If Phase 3 activates in a later year, the applicable rate is that year's published Independent Sector value.
 - **UEI:** Unique Economic Identity; each participant's persistent identity in the system and governance structure.
 - **Benefits-Sensitive Account:** An account with enhanced protections for participants receiving or potentially receiving means-tested public benefits.
 - **EMS Recognition Bonus:** Voluntary permanent nonfinancial PNG/GIF recognition and separate service history, not additional redeemable EMS. No assurance of tax or benefit exclusion; no automatic monetary award or surrender.
 - **Participation Weight (PW):** The score used in Phase 3 to determine a participant's share of the surplus distribution pool.
-- **Community Connectivity Nodes:** MountainShares free public internet nodes (Wi-Fi and LoRa community mesh) deployed at trailheads, civic sites, libraries, and community anchors across West Virginia. Funded by fee-allocation Bucket 4 (operations) and Bucket 5 (buildout); kept open to the public as a public good, never metered or paywalled.
+- **Community Connectivity Nodes:** MountainShares free public internet nodes (Wi-Fi and LoRa community mesh) deployed at trailheads, civic sites, libraries, and community anchors across West Virginia. Historical dedicated Bucket 4/5 funding and restricted commitments are preserved pending approved funding reconciliation under Parameter Tables §4.3; public nodes remain free, never metered or paywalled.
 - **Reversion Cascade:** The automatic return to prior-phase buying-power rules when reserve thresholds fall below the applicable floor.
 - **Hard Trigger:** An automatic system rule that governance cannot override.
 - **WV Money Transmitter License (MTL) / FinCEN MSB Registration:** The state license and federal registration for money transmission; held by the MountainShares DAO / DUNA, not H4H.
