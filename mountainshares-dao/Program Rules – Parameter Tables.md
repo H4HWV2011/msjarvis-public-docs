@@ -69,7 +69,9 @@ Ms. Allis recalculates the reserve ratio daily and applies the appropriate band 
 
 Issuance is separate: maximum 12 verified physical and 8 verified digital hours per person per day (20 EMS combined). Tier caps govern eligible spendable conversion, not lifetime recognition. Phase 0/1 EMS remains vaulted; listed legacy base-rate bands are not independent monetary conversion authority. Reconcile their relationship to $10/FVSR before deployment.
 
-#### Phase 1
+#### Phase 1 — Historical planning caps; no EMS conversion
+
+The following figures are retained for traceability and do not authorize Phase 1 monetary conversion.
 
 | Tier | Description | Monthly Cap (M$) | Weekly Guidance | Daily Guidance |
 |---|---|---|---|---|
@@ -92,7 +94,7 @@ Issuance is separate: maximum 12 verified physical and 8 verified digital hours 
 | **Tier 2** | Verified EMS, caregiving, high-need community roles (geo+UEI validated) | 240 M$ | 60 hrs | 12 hrs |
 | **Tier 3** | Regional Champion, governance leadership, data stewardship anchor (DAO-confirmed) | 360 M$ | 90 hrs | 18 hrs |
 
-> Weekly and daily values are guidelines derived from the current base rate ceiling and may be applied as separate hard caps where specified in the applicable Phase Specification.
+> Weekly and daily hour values are historical guidance derived from legacy base rates, not valid conversions at $10 or FVSR. Before monetary activation, approve a single cap specification covering monetary limits, hour equivalents, rounding, aggregation across channels, BSA restrictions and founder installments. Until approval, do not enable conversion on the basis of these tables alone. No cap changes the daily issuance ceiling or erases lifetime contribution history.
 
 ---
 
@@ -115,7 +117,7 @@ Separately reconcile customer principal and eligible treasury; no double-counted
 Treasury Reserve Solvency Ratio = eligible liquid Treasury Reserve / applicable prospective dollar exposure
 ```
 
-Both metrics are calculated daily by Ms. Allis, published on the dashboard with green/amber/red bands, and enforced by the Phase Management Controller.
+Both metrics are specified for daily calculation by Ms. Allis, dashboard publication and Phase Management Controller enforcement, subject to implementation qualification. A zero denominator is reported as undefined/not applicable, not as proof of phase eligibility; approved zero-exposure handling and all other qualification gates are required before activation. Reconcile ordinary EMS, locked and released founder EMS, permanent recognition, spendable PMS principal, eligible treasury, operating liquidity and restricted funds separately at each measurement.
 
 ### 2.2 Phase 1 Band Table
 
@@ -314,7 +316,7 @@ Controlling phase references: Phase 1 §10.2 for Phase 2 entry; Phase 2 §11 for
 
 ## Appendix A: Definitions
 
-- **Operational Reserve Ratio:** Treasury USDC Reserve ÷ Total Outstanding Spendable PMS (M$). Governs day-to-day continuity of service, per-user caps, and phase commerce feature unlock.
+- **Operational Reserve Ratio:** eligible operating liquidity ÷ outstanding spendable PMS (USD equivalent), as defined in §2.1; separately reconcile customer backing and treasury assets without double counting. Governs day-to-day continuity of service, per-user caps, and phase commerce feature unlock.
 - **Treasury Reserve Solvency Ratio:** eligible liquid Treasury Reserve ÷ prospective dollar exposure (see Parameter Tables §2.1). Governs EMS buying-power expansion and is the primary conversion gate.
 - **FVSR (Volunteer Time Value Rate):** The Independent Sector / Do Good Institute Value of Volunteer Time — a BLS-derived rate published annually by Independent Sector and the Do Good Institute. Not a federal or IRS rate. The Phase 3 EMS buying-power rate is the rate in effect on the date the DAO formally activates Phase 3 — not the rate at document publication. The current rate (2026) is $36.14. If Phase 3 activates in a later year, the applicable rate is that year's published Independent Sector value. Ms. Allis surfaces the current rate on the dashboard each calendar year. The DAO does not vote on this rate — it is an externally published, BLS-derived figure.
 - **EMS Buying-Power Expansion:** The conditional, reserve-gated schedule by which 1 EMS hour carries increasing USD-equivalent buying power as the commons matures through phases. Conditional, revocable, and not vested; subject to automatic reversion cascade. Securities treatment under counsel review.
