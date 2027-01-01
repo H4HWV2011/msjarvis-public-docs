@@ -22,7 +22,7 @@ The purpose of this Agreement is to define the founder-capital portion of the Fo
 
 A. The Founder designed, built, and operated substantial technical infrastructure, software systems, geospatial systems, databases, documentation, governance architecture, and related project assets before Phase 0 activation of MountainShares.
 
-B. The controlled contribution record reflects the Founder's documented pre-launch technical contribution at the agreed founder valuation framework in effect as of July 6, 2025.
+B. The controlled contribution record reflects the Founder's estimated pre-launch technical contribution at the agreed founder valuation framework in effect as of July 6, 2025.
 
 C. The controlled contribution allocation assigns **$150/hour** as charitable in-kind contribution value to Harmony for Hope, Inc. and **$150/hour** as deferred founder capital allocated to KTS, contingent on completion of the Phase 4 handover to the DUNA and phased over time, not as a lump sum.
 
@@ -32,13 +32,13 @@ D. This Agreement governs only the founder-capital side of that allocation.
 
 For purposes of this Agreement:
 
-- **Founder Capital Hours** means the portion of the Founder's documented logged hours allocated to founder capital rather than charitable in-kind contribution, initially calculated using the **$150/hour** founder-capital allocation.
-- **Founder Capital Value** means the dollar value of the Founder Capital Hours, calculated from the documented hour total and the founder-capital rate in effect under the controlled contribution record and valuation framework in effect as of July 6, 2025, as subsequently formalized in **FTIS-001 §5** (adopted June 2026) or any later approved controlled-document update.
+- **Founder Capital Hours** means the portion of the Founder's logged hours, as estimated in the founder's timesheet, allocated to founder capital rather than charitable in-kind contribution, initially calculated using the **$150/hour** founder-capital allocation.
+- **Founder Capital Value** means the dollar value of the Founder Capital Hours, calculated from the estimated hour total and the founder-capital rate in effect under the controlled contribution record and valuation framework in effect as of July 6, 2025, as subsequently formalized in **FTIS-001 §5** (adopted June 2026) or any later approved controlled-document update.
 - **Company Instrument** means the private capital right created by this Agreement, whether documented as a capital account, profits interest, membership units, restricted units, phantom equity, revenue participation right, subordinated founder note, or another counsel-approved instrument under applicable law.
 
 ## 5. Grant of founder-capital instrument
 
-Subject to the Company's formation and formal approval under its organizational documents, the Company shall issue to the Founder a private founder-capital instrument in an initial amount equal to the documented Founder Capital Value arising from the Founder's pre-launch logged hours.
+Subject to the Company's formation and formal approval under its organizational documents, the Company shall issue to the Founder a private founder-capital instrument in an initial amount equal to the estimated Founder Capital Value arising from the Founder's pre-launch logged hours.
 
 Based on the controlled contribution record as maintained by the Founder and to be reconciled into the final company books upon formation, the initial Founder Capital Value shall be calculated from the documented Founder Capital Hours and the founder-capital rate documented in the controlled contribution record as of July 6, 2025, subsequently formalized in **FTIS-001 §5** (adopted June 2026).
 

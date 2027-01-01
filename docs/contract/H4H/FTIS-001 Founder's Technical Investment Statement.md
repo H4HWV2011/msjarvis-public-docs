@@ -90,7 +90,7 @@ This statement does not authorize lump-sum conversion of the private-side portio
 
 ## 6. Logged Work and Value Recognition
 
-The [detailed timesheet](../../KTS-detailed_timesheet_2025-2026.md) reports **9,303 hours** from March 23, 2025 through December 10, 2026. The total continues to grow. The fullest and most recent timesheet controls. It replaces the earlier count of 6,067.5 hours through May 14, 2026. The 1,408 hours after September 10, 2026 are founder-reported and await corroboration.
+The [detailed timesheet](../../KTS-detailed_timesheet_2025-2026.md) estimates **9,303 hours** from March 23, 2025 through December 10, 2026. The total continues to grow. The hours are an estimate based on a usual 16-hour schedule, not clocked times. The fullest and most recent timesheet controls. It replaces the earlier count of 6,067.5 hours through May 14, 2026. The 1,408 hours after September 10, 2026 are founder-reported and await corroboration.
 
 | Share of each hour | Rate | Hours | Tracking value |
 |---|---:|---:|---:|

@@ -603,11 +603,11 @@ Targeted grant programs aligned with phase progression:
 - National Endowment for the Arts (resident artist program, FCCAC)
 - Private foundations (Benedum, WV Community Foundation, Claude Worthington Benedum)
 
-The founder's documented in-kind investment serves as non-dilutable grant match across all applications. Grant match uses the charitable in-kind portion ($150/hour donated to H4H) only — not the private founder-capital half.
+The founder's estimated in-kind investment serves as non-dilutable grant match across all applications. Grant match uses the charitable in-kind portion ($150/hour donated to H4H) only — not the private founder-capital half.
 
 **Stream 4: Founder's Technical Investment Match**
 
-The founder's documented in-kind technical labor (9,303 hours through 2026-12-10 and still growing, tracked at $1,395,450 at the charitable $150/hour rate) may serve as non-dilutable grant match where a funder accepts it. The 1,408 hours after 2026-09-10 are founder-reported and await corroboration. The private-side half, the founder's investment of $150/hour ($1,395,450 for the same hours), is separately documented on the KTS side and does not flow through H4H or the reserve. Formation of KTS as a WV LLC is the gating step for founder-side capitalization instruments.
+The founder's estimated in-kind technical labor (9,303 hours through 2026-12-10 and still growing, tracked at $1,395,450 at the charitable $150/hour rate) may serve as non-dilutable grant match where a funder accepts it. The 1,408 hours after 2026-09-10 are founder-reported and await corroboration. The private-side half, the founder's investment of $150/hour ($1,395,450 for the same hours), is separately documented on the KTS side and does not flow through H4H or the reserve. Formation of KTS as a WV LLC is the gating step for founder-side capitalization instruments.
 
 **Combined Reserve Trajectory**
 
