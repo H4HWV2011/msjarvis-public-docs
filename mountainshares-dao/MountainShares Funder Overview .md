@@ -47,7 +47,7 @@ H4H is responsible for:
 
 - **Program operations and partnerships:** Managing relationships with local merchants, nonprofits, and public entities participating in MountainShares and The Commons. Coordinating on-the-ground programs, events, and outreach connecting the digital system to real community needs across West Virginia. Serving as the primary point of contact for funders, regulators, and institutional partners.
 
-- **Annual Regulatory Compliance Budget:** Filing an Annual Regulatory Compliance Budget with the DAO each year. Budget covers legal, regulatory, compliance, and KTS-related transition costs. Individual draws from the Treasury Reserve for approved budget items follow the governance process defined in Section 7A of the applicable Phase Specification.
+- **Annual Regulatory Compliance Budget:** Filing an Annual Regulatory Compliance Budget with the DAO each year. Budget covers legal, regulatory, and compliance costs of the program. No Treasury Reserve or H4H funds pay to form, set up, or capitalize KTS. KTS pays its own costs. Individual draws from the Treasury Reserve for approved budget items follow the governance process defined in Section 7A of the applicable Phase Specification.
 
 H4H is not a bank, credit union, investment advisor, or money transmitter. It operates MountainShares as a community rewards and prepaid-value program within a closed loop, under nonprofit governance and legal constraints. Any employee benefits, tax treatment, or related claims associated with MountainShares participation are under benefits-counsel review; no MountainShares-specific Private Letter Ruling (PLR) has been obtained.
 

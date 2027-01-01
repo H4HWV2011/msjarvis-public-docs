@@ -323,7 +323,6 @@ Phase 0 establishes the operational foundation for everything that follows. The 
 - BSA architecture validated against real benefit-recipient scenarios (Q4 2026).
 - Founding badges issued to Phase 0 contributors.
 - First NPS/ARC grant application submitted for FCCAC restoration (Q3 2026).
-- KTS entity formation and EIN procurement initiated; Treasury Reserve-funded where applicable and authorized (Q3–Q4 2026).
 
 **Historical June 2026 illustration — Phase 0 (superseded assumptions)**
 
@@ -344,7 +343,7 @@ Phase 0 establishes the operational foundation for everything that follows. The 
 
 > **Historical allocation note:** The illustration above uses the June five-account split. The revised six-account net-receipt design is defined in Parameter Tables §4; existing public connectivity and restricted-fund commitments remain protected.
 
-Phase 0 is not designed to be revenue-positive. Operations are primarily funded by the founder's in-kind technical investment and the Year 1 Seed Ask of $30,000. Where lawfully authorized, procurement and formation costs (including KTS entity formation, legal counsel, and system procurement) may draw on the Treasury Reserve.
+Phase 0 is not designed to be revenue-positive. Operations are primarily funded by the founder's in-kind technical investment and the Year 1 Seed Ask of $30,000. Where lawfully authorized, program procurement and DUNA formation costs (including legal counsel and system procurement) may draw on the Treasury Reserve. No Treasury Reserve or H4H funds pay to form, set up, or capitalize KTS. KTS pays its own costs.
 
 ---
 

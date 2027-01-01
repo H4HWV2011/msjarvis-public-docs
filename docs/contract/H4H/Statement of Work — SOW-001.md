@@ -220,7 +220,7 @@ The parties acknowledge the following structural principles governing the servic
 - Community EMS and M$ are closed-loop community instruments that confer no equity, ownership, membership interest, or profit-sharing interest in H4H, the DUNA, KTS, or any entity; the securities-law treatment of community EMS is under review by securities counsel and this document makes no representation as to whether it is or is not a security.
 - Any appreciating founder instrument belongs, if at all, on the KTS side under separate private documentation.
 - The founder's role with respect to the Commons is steward, not owner.
-- Phase 2 transition costs relating to DUNA and KTS formation may later be funded from the Treasury Reserve under separately adopted rules and approvals.
+- Phase 2 transition costs relating to DUNA formation may later be funded from the Treasury Reserve under separately adopted rules and approvals. No Treasury Reserve or H4H funds pay to form, set up, or capitalize KTS. KTS pays its own costs.
 
 Nothing in this SOW shall be interpreted to alter those structural boundaries.
 

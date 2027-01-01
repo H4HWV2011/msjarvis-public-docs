@@ -202,13 +202,12 @@ The Treasury Reserve shall maintain designated reserve protections and operation
 The Treasury Reserve may include allocations for Phase 2 transition costs, including:
 
 - DUNA formation and legal structuring,
-- KTS formation and organizational setup,
 - legal counsel,
 - valuation work,
 - compliance review,
 - and ongoing filings directly related to the lawful transition into the next operating phase.
 
-Such reserve use must be disclosed, approved, and accounted for under adopted governance procedures.
+Such reserve use must be disclosed, approved, and accounted for under adopted governance procedures. No Treasury Reserve or H4H funds pay to form, set up, or capitalize KTS. KTS pays its own costs.
 
 ### 5.3 No Private Founder Claim on Treasury
 

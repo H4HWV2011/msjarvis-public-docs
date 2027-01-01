@@ -248,7 +248,7 @@ Consistent with P9 (Transparency and traceability):
 | [Phase 1 Economic Safety Specification](MountainShares%20Phase%201%3A%20Economic%20Safety%20Specification.md) | Phase 0 graduation criteria must be met before Phase 1 activates |
 | [Program Rules (Draft)](MountainShares%20Program%20Rules(Draft).md) | Phase 0 EMS earning rules incorporated by reference from Section 4 |
 | [KPI Specification v3.0](MountainShares%20KPI%20Specification.md) | Phase 0 does not count toward Phase 1 KPI targets; KPI measurement begins at Phase 1 public launch; Treasury Reserve Solvency KPI tracked from Phase 0 close |
-| [FA-001 Fee Amendment](../contract/H4H/Fee%20Amendment%20-%20FA001.md) | Establishes three-box structure, 704 Main Street correction, KTS entity status, and Treasury Reserve formation-cost funding |
+| [FA-001 Fee Amendment](../contract/H4H/Fee%20Amendment%20-%20FA001.md) | Establishes three-box structure, 704 Main Street correction, KTS entity status, and limits on Treasury Reserve transition-cost funding |
 | [Security Overview](../security/SECURITY-OVERVIEW.md) | Responsible disclosure process and security architecture |
 | [Terms and Conditions](Terms%20and%20Conditions.md) | Phase 0 participants bound by Terms; no public offering during Phase 0 |
 | [Pre-Launch Audit Report Template](MountainShares%20Phase%200%20Pre-Launch%20Audit%20Report%20Template.md) | Companion document; completed before Phase 1 launch |

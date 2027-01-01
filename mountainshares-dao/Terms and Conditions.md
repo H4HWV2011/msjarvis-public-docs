@@ -159,13 +159,12 @@ The Treasury Reserve is maintained to support system safety, operational continu
 The Treasury Reserve may fund approved Phase 2 transition costs, including:
 
 - DUNA formation and structuring,
-- KTS formation and setup,
 - legal counsel,
 - valuation and compliance work,
 - filing costs,
 - and related transition expenses necessary for lawful program evolution.
 
-Such use must be disclosed, tracked, and authorized under the governing rules.
+Such use must be disclosed, tracked, and authorized under the governing rules. No Treasury Reserve or H4H funds pay to form, set up, or capitalize KTS. KTS pays its own costs.
 
 ### 6.3 Phase-Based Limits
 
