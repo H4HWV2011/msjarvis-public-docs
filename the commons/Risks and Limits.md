@@ -78,7 +78,7 @@ There is no promise that any participant will be able to realize Phase 2 or Phas
 
 See [Program Rules – Parameter Tables](../mountainshares-dao/Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) for revised fees, eligible treasury and net-receipt allocation. December research establishes neither realized returns, universal participation targets nor actual capital needs. Phase 2 $10 and Phase 3 activation-date IS/DGI volunteer-time value require all qualification conditions, including 300%/500% prospective dollar coverage and separate PMS backing.
 
-Founder EMS remains locked through Phase 2 and is scheduled for release over 60 qualifying Phase 3 months; reported units require verification. Private KTS capital is separate. Reserve shortfalls, rail costs, operating cash gaps and weak demand may suspend qualification; scenarios are not forecasts.
+Founder EMS remains locked through Phase 3. It is released only after the Phase 4 handover to the DUNA is complete, over time and limited to a set share of each year's newly funded hours (25% proposed, pending H4H Board approval); reported units require verification. Private KTS capital is separate. Reserve shortfalls, rail costs, operating cash gaps and weak demand may suspend qualification; scenarios are not forecasts.
 
 ### 2.1 EMS Recognition and Employment Classification
 
@@ -103,7 +103,7 @@ The Founder Pre-Launch EMS Recognition and Governance Schedule governs the addit
 - Community EMS — earned by all participants through verified community contribution — is governed by the Program Rules, the applicable Phase Specification, and this document. Community EMS confers no equity or ownership interest; the securities-law treatment of community EMS is under review by securities counsel and this document makes no representation as to whether it is or is not a security. No vesting schedule creates separate conversion rights for community EMS that deviate from the phase-threshold-gated framework described throughout this document.
 - Founder-side rights — if any — exist exclusively on the KTS side of the three-box structure (H4H / Commons / KTS), under separate counsel-reviewed documentation that is not part of the community EMS system. Those rights do not activate before KTS is formed as a WV LLC with an EIN. No founder-side instrument reaches participants through H4H or community EMS.
 
-The founder schedule establishes a protective release over 60 qualifying Phase 3 months, not a preferential rate, immediate cash-out or private capital entitlement. Its restrictions and applicable amendment requirements remain in force. If you have questions about how this affects a specific document you have received, contact H4H at 704 Main Street, Mount Hope, WV 25880.
+The founder schedule keeps founder EMS locked until the Phase 4 handover to the DUNA is complete, then releases it over time under a set yearly share (25% proposed). It is not a preferential rate, immediate cash-out or private capital entitlement. Its restrictions and applicable amendment requirements remain in force. If you have questions about how this affects a specific document you have received, contact H4H at 704 Main Street, Mount Hope, WV 25880.
 
 ### 2.3 Phases Are Design Intentions, Not Fixed Legal Guarantees
 

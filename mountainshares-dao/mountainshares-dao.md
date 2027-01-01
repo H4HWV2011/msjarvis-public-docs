@@ -13,7 +13,7 @@ MountainShares is a DAO‑based economic and governance system intended to keep 
 
 ## Purpose
 
-Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 in-person POS and discretionary ATM only after authorization; Phase 3 conditional FVSR, founder release and Jubilee; Phase 4 intended independent member governance. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding.
+Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 in-person POS and discretionary ATM only after authorization; Phase 3 conditional FVSR and Jubilee; Phase 4 intended independent member governance, followed by the phased founder release. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding.
 
 Conditional community surplus benefits may be available only under lawful approved Jubilee rules, not as investment yield. December 2026 Economic Outlook and Institutional Review and December 11 public information portfolio inform these revisions. Conditional financial model outcomes are not a probability of success, an established participation threshold, or a minimum Phase 0 funding requirement. Actual demand, net margins, operating cash, task supply and legal qualification must be verified.
 

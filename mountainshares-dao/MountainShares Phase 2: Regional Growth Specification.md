@@ -127,7 +127,7 @@ The commons cannot function unless both legal-standing obligations are maintaine
 
 ### 3.1 Phase 2 EMS Buying-Power Expansion (Conditionally Active)
 
-Ordinary eligible EMS may convert voluntarily at $10 only with all gates met. Founder pre-launch EMS remains locked and included in prospective exposure until Phase 3. In-person POS and routine ATM access begin no earlier than this phase and require separate authorization.
+Ordinary eligible EMS may convert voluntarily at $10 only with all gates met. Founder pre-launch EMS remains locked until the Phase 4 handover is complete and remains included in prospective exposure. In-person POS and routine ATM access begin no earlier than this phase and require separate authorization.
 
 EMS buying-power expansion is conditionally active in Phase 2 at a 10× rate (1 EMS = $10 USD equivalent), subject to the reversion conditions in Section 2.2. No resident holds a vested right to this expanded buying power — conversion is user-initiated, optional, and incremental. The treasury funds only authorized, participant-elected conversions. Vaulted ordinary and founder EMS must remain included in prospective dollar exposure under Parameter Tables §2.1, irrespective of whether conversion is presently permitted. Financial-statement recognition and classification require independent accounting review; permanent nonfinancial recognition creates no convertible EMS obligation.
 

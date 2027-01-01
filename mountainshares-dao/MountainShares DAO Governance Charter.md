@@ -214,7 +214,7 @@ Such reserve use must be disclosed, approved, and accounted for under adopted go
 
 No founder, steward, administrator, or insider has a private ownership claim on the treasury by virtue of role, authorship, technical contribution, or governance position.
 
-The Founder Pre-Launch EMS Recognition and Governance Schedule establishes an additional lock and restricted 60-qualifying-month release after Phase 3, not a preferential conversion path or private reserve carveout. No founder-only rate, accelerated cash-out or mechanism routing private founder equity through the community system is authorized. Preserve existing lawful contracts, related-party review and the schedule's amendment requirements.
+The Founder Pre-Launch EMS Recognition and Governance Schedule establishes an additional lock until the Phase 4 handover is complete, followed by a restricted release over time under a set yearly share (25% proposed), not a preferential conversion path or private reserve carveout. No founder-only rate, accelerated cash-out or mechanism routing private founder equity through the community system is authorized. Preserve existing lawful contracts, related-party review and the schedule's amendment requirements.
 
 ---
 

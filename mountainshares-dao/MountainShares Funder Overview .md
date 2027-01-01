@@ -141,7 +141,7 @@ Reserve receipts depend on actual net payment margins, seller settlement, operat
 
 Eligible liquid treasury divided by prospective dollar exposure: outstanding ordinary and locked founder EMS multiplied by the applicable rate, plus outstanding PMS principal. Separate 100% PMS backing; held bond security and loan principal excluded from eligible liquid treasury. Phase 2 $10/EMS and 300%; Phase 3 activation-date IS/DGI volunteer-time reference and 500%. Operating liquidity is a separate test.
 
-Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 in-person POS and discretionary ATM only after authorization; Phase 3 conditional FVSR, founder release and Jubilee; Phase 4 intended independent member governance. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding.
+Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 in-person POS and discretionary ATM only after authorization; Phase 3 conditional FVSR and Jubilee; Phase 4 intended independent member governance, followed by the phased founder release. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding.
 
 ### 3.1 The Two Reserve Metrics
 
@@ -253,12 +253,12 @@ The Phase 3 dividend inverts the Central Appalachian extraction model. Wealth ge
 
 ## 5. Founder's Technical Investment and Capacity Evidence
 
-The December 11 portfolio reports 9,303 H4H contribution hours through December 10, including recent work awaiting corroboration; $1,395,450 is a charitable tracking reference at $150/hour, not cash, audited assets or approved match. The overlapping KTS corporate record reports 6,067.5 hours without an assigned valuation; do not add records. The reported 1.3 million founder EMS is a separate unverified research input, scheduled for release over 60 qualifying Phase 3 months. Private KTS capital is separate; its draft Phase 2 trigger conflicts with the December direction and requires contract reconciliation.
+The founder's timesheet reports 9,303 hours from March 23, 2025 through December 10, 2026, and the total continues to grow. The 1,408 hours after September 10 are founder-reported and await corroboration. At the founder's $300/hour rate, each hour is split equally: $150 is a charitable contribution to H4H ($1,395,450) and $150 is the founder's private investment ($1,395,450). These are tracking values, not cash, audited assets, approved match or a present debt. The founder has agreed to wait until Phase 4, after the DUNA takes over. Founder EMS is released only after the Phase 4 handover to the DUNA is complete, over time and limited to a set share of each year's newly funded hours (25% proposed, pending H4H Board approval). The private investment is separate. Any return on it comes only from KTS, begins no earlier than the completed Phase 4 handover, and is paid as a set percentage over time under an executed agreement.
 
-The historical May 2026 technical-service record includes:
+The founder's technical-service record includes:
 
-- **6,067.5 hours** of senior geospatial, AI, and systems architecture work from March 23, 2025 through May 14, 2026
-- At the historical $150/hour reference, $910,125 in tracked value, not a verified cash contribution or current payable
+- **9,303 hours** of geospatial, AI, systems architecture, documentation and community-capacity work from March 23, 2025 through December 10, 2026
+- At $150/hour, $1,395,450 in tracked charitable value and $1,395,450 in tracked founder investment; neither is a verified cash contribution or current payable
 - Detailed timesheets, monthly roll-ups, and milestone logs are available to support grant audits and due diligence
 - Infrastructure development records provide evidence of technical work; current deployment and production status require separate verification
 
@@ -323,7 +323,7 @@ MountainShares is a community-governed, nonprofit-operated rewards and prepaid-v
 - Keeps value and decision-making rooted in West Virginia communities, beginning with Mount Hope
 - Uses explicit safety math — two distinct reserve metrics, automatic reversion cascades, and non-overridable hard triggers — to balance community recognition with conservative financial commitments
 - Channels program revenue to H4H operations, treasury reserves, infrastructure, and community connectivity programs (the last two categories together representing 25% of fee revenue, always publicly available, never paywalled) rather than to outside investors
-- Leverages a substantial, documented founder's technical investment ($910,125) and a transparent AI assistant (Ms. Allis) to deliver glass-box governance and operations
+- Leverages a substantial, documented founder's technical investment ($1,395,450 through December 10, 2026) and a transparent AI assistant (Ms. Allis) to deliver glass-box governance and operations
 - Provides a clear, reservation-tested path toward Phase 2 ($10 EMS buying power) and Phase 3 (Independent Sector volunteer time value rate) buying-power expansion — conditional, deferred, and reversion-protected, not speculative
 - Ends with a Phase 3 community surplus distribution designed to return genuine wealth to the people who built the commons — weighted by participation, protected for benefits-sensitive residents, and impossible to activate before the treasury is structurally strong enough to sustain it
 - Treats the securities-law status of EMS as a matter under review by securities counsel; this document makes no representation as to whether EMS is or is not a security

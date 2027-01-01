@@ -3,9 +3,9 @@
 ## Kidd's Technical Services / Carrie Ann Kidd
 
 **Document Type:** Draft private founder-capital instrument
-**Version:** 1.4
+**Version:** 1.5
 **Date:** July 6, 2025
-**Amended:** June 19, 2026
+**Amended:** June 19, 2026; January 1, 2027
 **Status:** Draft for counsel review; adopted only upon entity formation and execution
 
 ## 1. Parties and status
@@ -24,7 +24,7 @@ A. The Founder designed, built, and operated substantial technical infrastructur
 
 B. The controlled contribution record reflects the Founder's documented pre-launch technical contribution at the agreed founder valuation framework in effect as of July 6, 2025.
 
-C. The controlled contribution allocation assigns **$150/hour** as charitable in-kind contribution value to Harmony for Hope, Inc. and **$150/hour** as deferred founder capital allocated to KTS, contingent on Phase 2 and phased over time, not as a lump sum.
+C. The controlled contribution allocation assigns **$150/hour** as charitable in-kind contribution value to Harmony for Hope, Inc. and **$150/hour** as deferred founder capital allocated to KTS, contingent on completion of the Phase 4 handover to the DUNA and phased over time, not as a lump sum.
 
 D. This Agreement governs only the founder-capital side of that allocation.
 
@@ -74,6 +74,8 @@ Deferred founder capital is contingent, phased over time, and not payable as a l
 
 The final executed version shall incorporate the following principles:
 
+- No payment before the Phase 4 handover to the DUNA is complete. The Founder has agreed to this wait.
+- Payment as a set percentage over a period of time. The executed version states the percentage, what it is measured against and the payment period.
 - No lump-sum extraction.
 - No payment sourced from participant EMS balances.
 - No payment sourced from H4H charitable assets.
@@ -170,6 +172,7 @@ Date: __________________
 | 1.2 | June 19, 2026 | **Amendment G:** §4 `Founder Capital Value` definition — replaced "the Canonical Facts Sheet or any later approved controlled-document update" with "FTIS-001 §5 or any later approved controlled-document update." §5 second paragraph — replaced "the controlling contribution schedule" with "FTIS-001 §5." §13 condition 4 — added explicit FTIS-001 §5 citation alongside "company records." |
 | 1.3 | June 19, 2026 | **Date-anachronism correction:** §4, §5, and §13 condition 4 — reworked FTIS-001 §5 citations to accurately reflect that FTIS-001 was adopted June 2026, not extant at the July 6, 2025 document date; body now reads "controlled contribution record and valuation framework in effect as of July 6, 2025, as subsequently formalized in FTIS-001 §5 (adopted June 2026)" so the July 2025 instrument no longer implies a forward reference to a document that did not yet exist. |
 | 1.4 | June 19, 2026 | **Polish:** §3C and §4 — rate notation standardized to "$150/hour" to match FTIS-001 §5 notation (was "150 per hour"). §10 — generic "documented conflict-of-interest and recusal procedures" resolved to the **Conflict-of-Interest and Recusal Policy** (adopted June 2026) by name. §13 condition 5 — same named-document cross-reference added. |
+| 1.5 | January 1, 2027 | **Payment timing:** §3C and §7 — moved the trigger from Phase 2 to completion of the Phase 4 handover to the DUNA and added payment as a set percentage over time. The source of payment in §8 is unchanged. |
 
 ---
 
@@ -178,4 +181,4 @@ Date: __________________
 
 ---
 
-**End of Founder Capital Instrument Agreement v1.4**
+**End of Founder Capital Instrument Agreement v1.5**

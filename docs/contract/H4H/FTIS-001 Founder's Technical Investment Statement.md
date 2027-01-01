@@ -4,9 +4,9 @@
 ### Carrie Ann Kidd d/b/a Kidd's Technical Services
 
 **Document Number:** FTIS-001
-**Version:** 1.1
+**Version:** 1.2
 **Date:** July 6, 2025
-**Amended:** June 19, 2026
+**Amended:** June 19, 2026; January 1, 2027
 **Status:** Draft — Internal Structural Alignment and Counsel Review
 **Related Documents:** Master Services Agreement, SOW-000, SOW-001, KTS Relationship and Status Memorandum, Founder Capital Instrument Agreement, Fee Amendment FA-001
 
@@ -90,11 +90,15 @@ This statement does not authorize lump-sum conversion of the private-side portio
 
 ## 6. Logged Work and Value Recognition
 
-As of the current tracking cut-off reflected in the controlling internal facts record, logged technical hours total **6,067.5 hours**.
+The [detailed timesheet](../../KTS-detailed_timesheet_2025-2026.md) reports **9,303 hours** from March 23, 2025 through December 10, 2026. The total continues to grow. The fullest and most recent timesheet controls. It replaces the earlier count of 6,067.5 hours through May 14, 2026. The 1,408 hours after September 10, 2026 are founder-reported and await corroboration.
 
-At the charitable in-kind rate of **$150 per hour**, the charitable contribution value recognized for tracking purposes is **$910,125**.
+| Share of each hour | Rate | Hours | Tracking value |
+|---|---:|---:|---:|
+| Founder's private investment | $150 | 9,303 | **$1,395,450** |
+| Charitable in-kind contribution to H4H | $150 | 9,303 | **$1,395,450** |
+| Total technical rate | $300 | 9,303 | $2,790,900 |
 
-That charitable figure may be used, where proper, for:
+The charitable figure may be used, where proper, for:
 
 - internal accounting support,
 - grant-match support,
@@ -132,6 +136,8 @@ That private-side portion:
 - belongs on the founder-private or KTS side of the structure,
 - may become the subject of later capitalization, licensing, equity, or commercial arrangements only through separate valid instruments,
 - and remains outside H4H unless and until lawfully addressed through arm's-length agreements.
+
+The founder has agreed to wait until the Phase 4 handover to the DUNA is complete before any return on this portion begins. Any return is a set percentage paid over time, never a lump sum, and comes only from KTS-side sources under an executed Founder Capital Instrument Agreement.
 
 At the present stage, because KTS is not yet a formed entity, this private-side position remains personal to Carrie Ann Kidd.
 
@@ -269,6 +275,7 @@ Date: __________________
 |---|---|---|
 | 1.0 | July 6, 2025 | Initial draft |
 | 1.1 | June 19, 2026 | **Amendment A:** Removed "non-appreciating closed-loop community instrument" characterization from §9; replaced with no-equity disclaimer + "securities-law treatment under review by securities counsel; this document makes no representation as to whether it is or is not a security." §13 "the Commons remains non-equity" and §15 "securities rights" retained as structural/scope language, not securities-law assertions. |
+| 1.2 | January 1, 2027 | §6 — updated the record to 9,303 hours through December 10, 2026 and stated both $150/hour halves. §8 — recorded the founder's agreement to wait until the completed Phase 4 handover, then receive a set percentage over time from KTS-side sources. |
 
 ---
 
@@ -277,4 +284,4 @@ Date: __________________
 
 ---
 
-**End of FTIS-001 v1.1**
+**End of FTIS-001 v1.2**

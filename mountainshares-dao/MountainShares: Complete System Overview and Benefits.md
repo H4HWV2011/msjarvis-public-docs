@@ -138,7 +138,7 @@ The other answers: *Is the treasury strong enough to support a higher recognitio
 
 ## 5. The Three Phases
 
-Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 conditional participant-elected ordinary EMS conversion at $10, and in-person POS and discretionary ATM only after applicable authorization; Phase 3 conditional FVSR, founder release and Jubilee; Phase 4 intended independent member governance. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding. Founder EMS locked until Phase 3 and scheduled for release over 60 qualifying months; private KTS capital separate.
+Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 conditional participant-elected ordinary EMS conversion at $10, and in-person POS and discretionary ATM only after applicable authorization; Phase 3 conditional FVSR and Jubilee; Phase 4 intended independent member governance, followed by the phased founder release. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding. Founder EMS is locked until Phase 4 and is released only after the Phase 4 handover to the DUNA is complete, over time and limited to a set share of each year's newly funded hours (25% proposed, pending H4H Board approval); private KTS capital separate.
 
 MountainShares scales through three governed phases. Each phase adds capacity, but only when reserve conditions are met.
 
