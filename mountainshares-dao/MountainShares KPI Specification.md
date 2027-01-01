@@ -111,7 +111,7 @@ Targets are provisional and must be revisited after 6 to 12 months of production
 
 ## Phase Architecture
 
-Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 conditional participant-elected ordinary EMS conversion at $10, and in-person POS and discretionary ATM only after applicable authorization; Phase 3 conditional FVSR, founder release and Jubilee; Phase 4 intended independent member governance. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding.
+Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 conditional participant-elected ordinary EMS conversion at $10, and in-person POS and discretionary ATM only after applicable authorization; Phase 3 conditional FVSR and Jubilee; Phase 4 intended independent member governance, followed by the phased founder release. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding.
 
 Historical year-numbered projections are illustrative, not activation criteria or forecasts. Revised economic parameters: loads and online purchases 2.55% each (2.00% standard + 0.55% direct reserve); in-person POS 1.85% from Phase 2; internal transfers 0.25% when enabled; ATM $1.25 direct reserve receipt before costs from Phase 2. Shared net receipts after applicable external costs: H4H 30%, MSDUNA treasury 30%, development 14.75%, developer 0.25%, community programs 10%, community projects 15%. Protected principal, seller proceeds and restricted funds are excluded. Existing connectivity obligations require express reconciliation before reallocating dedicated funds. See [Parameter Tables](./Program%20Rules%20%E2%80%93%20Parameter%20Tables.md) §§2–4.
 
@@ -133,7 +133,7 @@ The December study establishes no universal participant threshold. Outcomes depe
 
 ## 1. Monetary Health KPIs
 
-Track gross merchandise volume, net receipts, merchant settlement, costs, account runway, eligible treasury, ordinary/founder EMS and qualifying founder release months.
+Track gross merchandise volume, net receipts, merchant settlement, costs, account runway, eligible treasury, ordinary/founder EMS and founder release against the Phase 4 yearly share.
 
 Monetary health KPIs assess whether MountainShares circulate actively within the local economy and whether transaction activity is broadly distributed, rather than concentrated in a small number of accounts.
 
@@ -323,7 +323,6 @@ Phase 0 establishes the operational foundation for everything that follows. The 
 - BSA architecture validated against real benefit-recipient scenarios (Q4 2026).
 - Founding badges issued to Phase 0 contributors.
 - First NPS/ARC grant application submitted for FCCAC restoration (Q3 2026).
-- KTS entity formation and EIN procurement initiated; Treasury Reserve-funded where applicable and authorized (Q3–Q4 2026).
 
 **Historical June 2026 illustration — Phase 0 (superseded assumptions)**
 
@@ -344,7 +343,7 @@ Phase 0 establishes the operational foundation for everything that follows. The 
 
 > **Historical allocation note:** The illustration above uses the June five-account split. The revised six-account net-receipt design is defined in Parameter Tables §4; existing public connectivity and restricted-fund commitments remain protected.
 
-Phase 0 is not designed to be revenue-positive. Operations are primarily funded by the founder's in-kind technical investment and the Year 1 Seed Ask of $30,000. Where lawfully authorized, procurement and formation costs (including KTS entity formation, legal counsel, and system procurement) may draw on the Treasury Reserve.
+Phase 0 is not designed to be revenue-positive. Operations are primarily funded by the founder's in-kind technical investment and the Year 1 Seed Ask of $30,000. Where lawfully authorized, program procurement and DUNA formation costs (including legal counsel and system procurement) may draw on the Treasury Reserve. No Treasury Reserve or H4H funds pay to form, set up, or capitalize KTS. KTS pays its own costs.
 
 ---
 
@@ -604,11 +603,11 @@ Targeted grant programs aligned with phase progression:
 - National Endowment for the Arts (resident artist program, FCCAC)
 - Private foundations (Benedum, WV Community Foundation, Claude Worthington Benedum)
 
-The founder's documented in-kind investment serves as non-dilutable grant match across all applications. Grant match uses the charitable in-kind portion ($150/hour donated to H4H) only — not the private founder-capital half.
+The founder's estimated in-kind investment serves as non-dilutable grant match across all applications. Grant match uses the charitable in-kind portion ($150/hour donated to H4H) only — not the private founder-capital half.
 
 **Stream 4: Founder's Technical Investment Match**
 
-The founder's documented in-kind technical labor (currently approximately 6,067.5 hours through 2026-05-14, valued at $910,125 at the charitable $150/hour rate) serves as non-dilutable grant match. The private-side half of the contribution is separately documented on the KTS side and does not flow through H4H or the reserve. Formation of KTS as a WV LLC is the gating step for founder-side capitalization instruments.
+The founder's estimated in-kind technical labor (9,303 hours through 2026-12-10 and still growing, tracked at $1,395,450 at the charitable $150/hour rate) may serve as non-dilutable grant match where a funder accepts it. The 1,408 hours after 2026-09-10 are founder-reported and await corroboration. The private-side half, the founder's investment of $150/hour ($1,395,450 for the same hours), is separately documented on the KTS side and does not flow through H4H or the reserve. Formation of KTS as a WV LLC is the gating step for founder-side capitalization instruments.
 
 **Combined Reserve Trajectory**
 

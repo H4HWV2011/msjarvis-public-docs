@@ -202,19 +202,18 @@ The Treasury Reserve shall maintain designated reserve protections and operation
 The Treasury Reserve may include allocations for Phase 2 transition costs, including:
 
 - DUNA formation and legal structuring,
-- KTS formation and organizational setup,
 - legal counsel,
 - valuation work,
 - compliance review,
 - and ongoing filings directly related to the lawful transition into the next operating phase.
 
-Such reserve use must be disclosed, approved, and accounted for under adopted governance procedures.
+Such reserve use must be disclosed, approved, and accounted for under adopted governance procedures. No Treasury Reserve or H4H funds pay to form, set up, or capitalize KTS. KTS pays its own costs.
 
 ### 5.3 No Private Founder Claim on Treasury
 
 No founder, steward, administrator, or insider has a private ownership claim on the treasury by virtue of role, authorship, technical contribution, or governance position.
 
-The Founder Pre-Launch EMS Recognition and Governance Schedule establishes an additional lock and restricted 60-qualifying-month release after Phase 3, not a preferential conversion path or private reserve carveout. No founder-only rate, accelerated cash-out or mechanism routing private founder equity through the community system is authorized. Preserve existing lawful contracts, related-party review and the schedule's amendment requirements.
+The Founder Pre-Launch EMS Recognition and Governance Schedule establishes an additional lock until the Phase 4 handover is complete, followed by a restricted release over time under a set yearly share (25% proposed), not a preferential conversion path or private reserve carveout. No founder-only rate, accelerated cash-out or mechanism routing private founder equity through the community system is authorized. Preserve existing lawful contracts, related-party review and the schedule's amendment requirements.
 
 ---
 

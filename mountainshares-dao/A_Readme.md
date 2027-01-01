@@ -19,7 +19,7 @@ Active SWV deserves recognition for this original influence. Its subsequent well
 
 ## What MountainShares Is
 
-Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 in-person POS and discretionary ATM only after authorization; Phase 3 conditional FVSR, founder release and Jubilee; Phase 4 intended independent member governance. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding.
+Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 in-person POS and discretionary ATM only after authorization; Phase 3 conditional FVSR and Jubilee; Phase 4 intended independent member governance, followed by the phased founder release. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding.
 
 MountainShares is the intended membership institution; MountainShares Commons is its public-facing application.
 

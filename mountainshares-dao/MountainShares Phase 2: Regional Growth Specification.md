@@ -68,7 +68,7 @@ Phase 2 requires a demonstrated, community-validated foundation from Phase 1 at 
 - A DAO with demonstrated quorum and a governance track record
 - Benefits-Sensitive Account protections under benefits-counsel review (final confirmation pending, given the phase-based conversion rates)
 - Confirmed buying-power expansion gate logic: Phase 2 gate opens only after the Treasury Reserve Solvency Ratio meets the 300% threshold with all formation fees paid
-- All applicable approved KTS formation and H4H/DUNA transition costs paid from the Treasury Reserve before Phase 2 activation, and actual operator money-services authorization and capitalization in place before Phase 2 cash-out. Formation and qualified handover remain separate under the [Phase 4 DUNA Transition Specification](MountainShares%20Phase%204%20-%20DUNA%20Transition%20Specification.md)
+- All applicable approved H4H/DUNA transition costs paid from the Treasury Reserve before Phase 2 activation, and actual operator money-services authorization and capitalization in place before Phase 2 cash-out. Formation and qualified handover remain separate under the [Phase 4 DUNA Transition Specification](MountainShares%20Phase%204%20-%20DUNA%20Transition%20Specification.md)
 
 All EMS hours, ranks, and badges from Phase 0 and Phase 1 carry forward permanently at stable baseline value. Groundbreaker and Phase 1 founding badges are locked. The founding governance record is permanently anchored in the Phase 0 Pre-Launch Audit Report.
 
@@ -127,7 +127,7 @@ The commons cannot function unless both legal-standing obligations are maintaine
 
 ### 3.1 Phase 2 EMS Buying-Power Expansion (Conditionally Active)
 
-Ordinary eligible EMS may convert voluntarily at $10 only with all gates met. Founder pre-launch EMS remains locked and included in prospective exposure until Phase 3. In-person POS and routine ATM access begin no earlier than this phase and require separate authorization.
+Ordinary eligible EMS may convert voluntarily at $10 only with all gates met. Founder pre-launch EMS remains locked until the Phase 4 handover is complete and remains included in prospective exposure. In-person POS and routine ATM access begin no earlier than this phase and require separate authorization.
 
 EMS buying-power expansion is conditionally active in Phase 2 at a 10× rate (1 EMS = $10 USD equivalent), subject to the reversion conditions in Section 2.2. No resident holds a vested right to this expanded buying power — conversion is user-initiated, optional, and incremental. The treasury funds only authorized, participant-elected conversions. Vaulted ordinary and founder EMS must remain included in prospective dollar exposure under Parameter Tables §2.1, irrespective of whether conversion is presently permitted. Financial-statement recognition and classification require independent accounting review; permanent nonfinancial recognition creates no convertible EMS obligation.
 

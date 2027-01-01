@@ -136,14 +136,13 @@ Where applicable and lawfully authorized under governing MountainShares and H4H 
 These may include, as applicable:
 
 - DUNA formation and structuring costs,
-- KTS formation costs,
 - legal and securities counsel costs,
 - valuation and appraisal work,
 - filing and compliance costs,
 - licensing and procurement costs related to transition architecture,
 - and other approved formation or implementation expenses necessary to move from the current H4H-operated structure into the later arm's-length configuration.
 
-This Treasury Reserve concept applies to transition and procurement costs only where properly authorized. It does not create founder ownership rights inside the community system.
+This Treasury Reserve concept applies to transition and procurement costs only where properly authorized. It does not create founder ownership rights inside the community system. No Treasury Reserve or H4H funds pay to form, set up, or capitalize KTS. KTS pays its own costs.
 
 ---
 

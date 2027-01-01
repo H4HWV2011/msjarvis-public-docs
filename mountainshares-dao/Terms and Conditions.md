@@ -107,7 +107,7 @@ Participation in MountainShares is a conditional program right, not a property r
 
 One EMS per verified qualifying WV hour, at most 12 physical and 8 digital hours per person per day, 20 combined. No double counting or automatic credit for screen time; lifetime history remains uncapped. Outside-WV earning requires separate state onboarding. Permanent PNG/GIF recognition does not create a redeemable balance.
 
-Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 in-person POS and discretionary ATM only after authorization; Phase 3 conditional FVSR, founder release and Jubilee; Phase 4 intended independent member governance. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding.
+Phase 0 is committed commissioning with EMS vaulted and only authorized online PMS testing; Phase 1 online commerce; Phase 2 in-person POS and discretionary ATM only after authorization; Phase 3 conditional FVSR and Jubilee; Phase 4 intended independent member governance, followed by the phased founder release. Outside customers may purchase online from authorized Phase 0 tests; EMS earning remains WV-only until state onboarding.
 
 ### 5.1 EMS Recognition
 
@@ -159,13 +159,12 @@ The Treasury Reserve is maintained to support system safety, operational continu
 The Treasury Reserve may fund approved Phase 2 transition costs, including:
 
 - DUNA formation and structuring,
-- KTS formation and setup,
 - legal counsel,
 - valuation and compliance work,
 - filing costs,
 - and related transition expenses necessary for lawful program evolution.
 
-Such use must be disclosed, tracked, and authorized under the governing rules.
+Such use must be disclosed, tracked, and authorized under the governing rules. No Treasury Reserve or H4H funds pay to form, set up, or capitalize KTS. KTS pays its own costs.
 
 ### 6.3 Phase-Based Limits
 

@@ -410,7 +410,7 @@ Phase 0 graduated to Phase 1 when the Pre-Launch Audit Report was finalized, all
 
 - Operational reserve ratio stable ≥ 1.25 for 60+ consecutive days (no dips below threshold)
 - **Treasury Reserve Solvency Ratio ≥ 300% of prospective dollar exposure (Parameter Tables §2.1) for 2+ consecutive quarters**
-- **All Treasury Reserve-funded formation and transition fees (including KTS formation, DUNA structuring, money-services licensure and capitalization, legal counsel) fully paid from the reserve**
+- **All Treasury Reserve-funded formation and transition fees (including DUNA structuring, money-services licensure and capitalization, legal counsel) fully paid from the reserve**
 - Monthly processed volume ≥ 200k USD
 - Active UEIs ≥ 2,000
 - Zero systemic fraud or reserve-threatening exploits

@@ -190,11 +190,11 @@ No document should imply that this transition has already happened before those 
 
 ## 11. Treasury and Phase 2 Clarification
 
-Later transition work associated with the separation of the Commons, DUNA formalization, KTS formation, counsel engagement, valuation, and ongoing filings may be funded from the Treasury Reserve if and when such funding is lawfully authorized under the governing MountainShares structure.
+Later transition work associated with the separation of the Commons, DUNA formalization, counsel engagement, valuation, and ongoing filings may be funded from the Treasury Reserve if and when such funding is lawfully authorized under the governing MountainShares structure.
 
 That future funding concept does not change the present legal reality that KTS is not yet formed and that current contract obligations remain personal to Carrie Ann Kidd unless otherwise documented.
 
-No Treasury Reserve funding mechanism should be construed as creating founder ownership rights inside the community system.
+No Treasury Reserve or H4H funds pay to form, set up, or capitalize KTS. KTS pays its own costs. No Treasury Reserve funding mechanism should be construed as creating founder ownership rights inside the community system.
 
 ---
 

@@ -5,9 +5,9 @@
 ## Kidd's Technical Services, LLC / Carrie Ann Kidd
 ### MountainShares DAO — Harmony for Hope, Inc.
 
-**Version:** 1.1
-**Date:** December 13, 2026
-**Amended:** June 19, 2026
+**Version:** 1.2
+**Date:** January 1, 2027
+**Amended:** June 19, 2026; January 1, 2027
 **Status:** Draft — For Board and DAO Governance Review Prior to Phase 0 Activation
 **Related Documents:** Founder's Technical Investment Statement (FTIS-001), MountainShares DAO Governance Charter, Program Rules – Parameter Tables, MountainShares Phase 1 Economic Safety Specification, MountainShares Phase 3 Surplus Distribution Specification, Risks and Limits, Conflict-of-Interest and Recusal Policy (COI-001)
 
@@ -17,7 +17,7 @@
 
 This document establishes the recognition, governance, and program-participation treatment of pre-launch Earned MountainShares (EMS) hours associated with the founding personal UEI of Carrie Ann Kidd prior to Phase 0 activation; any separate KTS entity rights require verified formation and written assignment.
 
-The historical May 14, 2026 record reports 6,067.5 technical infrastructure hours. FTIS-001 specifies an internal $300/hour tracking rate split equally between charitable in-kind contribution and separate deferred private-side value. The stated hours and current cumulative totals require reconciliation with original timesheets; neither the tracking rate nor this schedule establishes an independently appraised value, payable debt or equity grant. These hours were earned before the MountainShares program opened to any external participant, under conditions of sole founder contribution with no external capital, no external staffing, and no venture investment of any kind.
+The founder's timesheet estimates 9,303 hours from March 23, 2025 through December 10, 2026, and the total continues to grow. The hours are an estimate based on a usual 16-hour schedule, not clocked times. It replaces the earlier count of 6,067.5 hours through May 14, 2026. The 1,408 hours after September 10, 2026 are founder-reported and await corroboration. FTIS-001 specifies an internal $300/hour tracking rate split equally between charitable in-kind contribution and separate deferred private-side value. The stated hours and current cumulative totals require reconciliation with original timesheets; neither the tracking rate nor this schedule establishes an independently appraised value, payable debt or equity grant. These hours were earned before the MountainShares program opened to any external participant, under conditions of sole founder contribution with no external capital, no external staffing, and no venture investment of any kind.
 
 This schedule exists to:
 
@@ -48,7 +48,7 @@ Founder EMS is **not a special treasury liability** and does not receive any pre
 Specifically:
 
 - Founder EMS is included in the same outstanding EMS figures used for treasury and safety calculations, on the same basis as other participants' EMS.
-- Founder EMS is separately tagged and locked; no private capital, shadow liability or preferential rate is created. The reported 1.3 million units are a research input pending independent ledger reconciliation, not a verified balance or debt.
+- Founder EMS is separately tagged and locked; no private capital, shadow liability or preferential rate is created. The founder estimates 9,303 hours through December 10, 2026. This figure replaces the earlier unverified research input of 1.3 million units. It is pending independent ledger reconciliation and is not a verified balance or debt.
 - All EMS balances, including founder balances, are governed by Phase 0/1/2/3 rules, reserve-ratio floors, and safety mechanisms defined in the Program Rules.
 
 MountainShares EMS is closed-loop community mutual credit within the DUNA. No EMS balance, including founder balances, creates equity or ownership in H4H, the DUNA, KTS, or any other entity. The securities-law treatment of EMS is under review by securities counsel; this document makes no representation as to whether EMS is or is not a security.
@@ -83,7 +83,7 @@ Founder EMS confers no equity, ownership, or profit-participation rights and is 
 
 Upon Phase 2 activation:
 
-- Founder pre-launch EMS remains locked throughout Phase 2 and remains included in prospective reserve exposure.
+- Founder pre-launch EMS remains locked throughout Phase 2 and Phase 3 and remains included in prospective reserve exposure.
 - Any adjustments to founder roles in Phase 2 (e.g., additional stewardship responsibilities, conflict-of-interest procedures, or recusal requirements) are defined in the Governance Charter, COI-001, and related governance documents — not via special EMS economics.
 
 The DAO may adopt additional safeguards or role definitions for the founder, but it may not grant special equity-like rights, appreciation, or privileged conversion mechanics to founder EMS.
@@ -92,10 +92,18 @@ The DAO may adopt additional safeguards or role definitions for the founder, but
 
 Upon Phase 3 activation:
 
-- Verified founder EMS becomes eligible for release in equal installments over 60 qualifying Phase 3 months, at the same approved FVSR as other eligible EMS. Release and actual voluntary conversion are distinct; no lump sum, no accelerated or privileged cash-out. Final cap interaction, benefits elections, reserve safety and related-party approval require documented review before monetary activation.
-- If the reserve ratio falls below the Phase 3 floor, founder conversions pause on the same basis and timeline as all other participants.
+- Founder pre-launch EMS remains locked. No release or conversion occurs in Phase 3.
 
-No lump sum or preferential rate. Release clock pauses whenever Phase 3 qualification or required operating safeguards fail and resumes only after approved recovery; no catch-up acceleration. Private KTS capital remains governed by its separate executed instruments and cannot be paid through EMS.
+### 2.4 Phase 4
+
+The founder has agreed to wait until the DUNA takes over. After the Phase 4 handover is complete:
+
+- Verified founder EMS is released over time, limited to a set share of each year's newly funded hours. The proposed share is **25%**, pending H4H Board approval.
+- Founder EMS uses the same approved FVSR, conversion caps and benefits elections as other eligible EMS. Release and actual voluntary conversion are distinct.
+- DUNA members approve the release, and the founder abstains from that vote.
+- If the reserve ratio falls below the applicable floor, founder releases and conversions pause on the same basis and timeline as all other participants.
+
+No lump sum, preferential rate or accelerated cash-out. Releases pause whenever phase qualification or required operating safeguards fail and resume only after approved recovery; no catch-up acceleration. The same economic claim cannot be paid under both EMS and FTIS-001. Private KTS capital remains governed by its separate executed instruments and cannot be paid through EMS.
 
 ---
 
@@ -182,6 +190,7 @@ In descending order of authority for matters covered by this document:
 |---|---|---|
 | 1.0 | April 18, 2026 | Initial draft |
 | 1.1 | June 19, 2026 | **Amendment A — four "non-appreciating" instances removed** (§1.1, §1.2, §2.1, §4); replaced with "closed-loop community mutual credit … confers no equity or ownership … securities-law treatment under review by securities counsel; this document makes no representation as to whether EMS is or is not a security." **Amendment B — COI-001 added** to Related Documents, §2.2 cross-reference, §3 cross-reference, and §7 Governing Documents Hierarchy (inserted as item 5). **Amendment C — Document renamed** from "Founder's EMS Vesting Schedule" to "Founder Pre-Launch EMS Recognition and Governance Schedule" to accurately reflect substance (no vesting schedule exists; document governs recognition and governance treatment only). |
+| 1.2 | January 1, 2027 | **Founder-proposed amendment.** Updated the hour record to 9,303 hours through December 10, 2026 and replaced the 1.3 million research input. Moved the founder release from Phase 3 (60 months) to after the completed Phase 4 handover, as a set share of newly funded hours paid over time (25% proposed). The founder agreed to this change. H4H Board ratification and the DAO approval required by §6 are pending. |
 
 ---
 
@@ -193,4 +202,4 @@ In descending order of authority for matters covered by this document:
 
 ---
 
-**End of Founder Pre-Launch EMS Recognition and Governance Schedule v1.1**
+**End of Founder Pre-Launch EMS Recognition and Governance Schedule v1.2**
